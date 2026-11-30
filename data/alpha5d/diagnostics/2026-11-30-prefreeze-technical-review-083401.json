@@ -1,0 +1,167 @@
+{
+  "schema": "alpha5d-prefreeze-diagnostic",
+  "forecast_date": "2026-11-30",
+  "previous_session": "2026-11-27",
+  "sessions": [
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04"
+  ],
+  "checked_at": "2026-11-30T08:34:01+08:00",
+  "planned_cutoff": "2026-11-30T08:50:00+08:00",
+  "cutoff_reached": false,
+  "formal_publication": false,
+  "is_0850_live_prediction": false,
+  "run_kind": "prefreeze_review",
+  "ranker": "V8.0-bootstrap-1",
+  "source_repo_commit": "fff04ae8570dcf2fe2dfb80fec9413c30d4ce852",
+  "run_id": "20261127T154321",
+  "generated_at": "2026-11-27T15:50:48.617491+08:00",
+  "input_sha256": "76cadc0bc92c78582a1eeda62fc744168ddd897cdc888d6a68d8801de9c59145",
+  "source_blobs": {
+    "receipt": "2f672d8dace99a4133cf517475a88c103e43ee0f",
+    "review": "22a61a140a03cfcba2bc129d0a712698cf820805",
+    "ranking": "b8729f242f0244872c3bc003c641792173234ebf",
+    "market_summary": "1d32a2223cded0fbb4dc557a89259384e58fef0d"
+  },
+  "coverage": {
+    "raw": 5223,
+    "sh_pages": 24,
+    "sz_pages": 30,
+    "missing_pages": 0,
+    "verified_samples": 20,
+    "history": 5029,
+    "history_missing": 0,
+    "necessary_industry": 5012,
+    "covered_industry": 5012,
+    "eligible": 3698
+  },
+  "technical_status": "COMPLETE_AWAITING_EVIDENCE_REVIEW",
+  "ranking_readback": "blob SHA returned but full content not readable; receipt and review top5 exactly agree",
+  "top5": [
+    [
+      "sz002579",
+      "中京电子",
+      21.1,
+      89.55051512
+    ],
+    [
+      "sz002771",
+      "真视通",
+      21.1,
+      88.77008385
+    ],
+    [
+      "sz301391",
+      "卡莱特",
+      68.8,
+      88.7687314
+    ],
+    [
+      "sz300324",
+      "旋极信息",
+      6.05,
+      88.76575602
+    ],
+    [
+      "sz002642",
+      "荣联科技",
+      9.16,
+      88.39058696
+    ]
+  ],
+  "market_preview": {
+    "score": 84,
+    "weighted_sum": 83.85,
+    "factors": [
+      85,
+      95,
+      83,
+      80,
+      65
+    ],
+    "weights": [
+      0.2,
+      0.25,
+      0.2,
+      0.25,
+      0.1
+    ],
+    "confidence": "medium",
+    "risk_budget": "60% reference",
+    "light": "GREEN",
+    "regime": "Uncertain; broad rebound with concentrated tech leadership; persistence unverified",
+    "raw_breadth": {
+      "up": 5024,
+      "down": 181,
+      "flat": 18,
+      "median_pct": 6.747,
+      "amount_cny": 1999159000026
+    },
+    "basis": [
+      "index_turnover: broad index surge and volume expansion, single session only",
+      "breadth: 5024/5223 rising",
+      "sentiment: broad positive median, risk of reversal after extreme rally",
+      "sector_capital: tech-led expansion, direct net flows not verified",
+      "external: US stocks rose but rates remain elevated"
+    ],
+    "sources": [
+      "https://www.21jingji.com/article/20261130/herald/077724593047f40ca1944b8e0b446bad.html",
+      "https://www.nbd.com.cn/articles/2026-11-29/4662213.html",
+      "https://www.sse.com.cn/aboutus/mediacenter/hotandd/c/c_20261122_10838649.shtml",
+      "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-27/",
+      "https://finance.eastmoney.com/a/202611273941645430.html"
+    ]
+  },
+  "heat": {
+    "H_prev": "UNVERIFIED",
+    "H_forecast": "UNVERIFIED",
+    "B_raw_proxy": 96.36224392111814,
+    "P_raw_proxy": 100,
+    "missing": "strict Heat universe, comparable turnover median, extremes and complete verified SW closing breadth"
+  },
+  "evaluation": {
+    "cohort": "data/alpha5d/cohorts/2026-11-23-late-092919.json",
+    "run_kind": "late_research",
+    "price_only_from_previous_close": true,
+    "not_formal_0850_or_post_publication_return": true,
+    "corporate_action_adjustment_missing": true,
+    "raw_close_pairs": [
+      [
+        9.66,
+        9.5
+      ],
+      [
+        10.87,
+        10.55
+      ],
+      [
+        9.9,
+        9.57
+      ],
+      [
+        11.9,
+        11.46
+      ],
+      [
+        13.66,
+        13.46
+      ]
+    ],
+    "mean_pct": -2.6190276225542664,
+    "median_pct": -2.943882244710194,
+    "true_winners": "INCOMPLETE",
+    "source_pages": [
+      "data/universe_pages/sh_a_001.json",
+      "data/universe_pages/sh_a_003.json",
+      "data/universe_pages/sh_a_007.json",
+      "data/universe_pages/sh_a_010.json"
+    ]
+  },
+  "publication_latest_observed": "2026-11-23 late; not current",
+  "pipeline_latest_observed": "2026-11-28 NOT_TRADING_DAY; recovered current forecast from immutable Friday after-close run",
+  "model_changed": false,
+  "private_holdings_in_public": false
+}
