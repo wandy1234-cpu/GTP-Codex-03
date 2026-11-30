@@ -1,9 +1,9 @@
 {
   "schema_version": "2.6.0",
-  "generated_at_beijing": "2026-11-30T21:09:51.959913+08:00",
-  "run_id": "46425300236",
-  "commit": "823385cf725bef3da547b0bc16d42b202b9c3f64",
-  "market_phase": "CLOSED",
+  "generated_at_beijing": "2026-12-01T00:26:34.144424+08:00",
+  "run_id": "46461833220",
+  "commit": "3115bad425b84851cd4e48271d928e74bb25731c",
+  "market_phase": "PREOPEN",
   "personal_candidate_gates": {},
   "watch_candidate_gates": {
     "hk01530": {
@@ -11,105 +11,9 @@
       "reason": "HK_adapter_validation_required",
       "true_5m_15m_ohlc_time_verified": false
     },
-    "sh513500": {
-      "health": "NOT_LIVE",
-      "market_phase": "CLOSED",
-      "minute_gate": {
-        "security_date": "20261130",
-        "last_continuous_minute": "2026-11-30T15:00:00+08:00",
-        "fresh_for_live": false,
-        "vwap": 2.54688573,
-        "volume_unit": "lot_100_shares",
-        "amount_unit": "CNY",
-        "excluded_out_of_session_rows": [
-          "1506",
-          "1507",
-          "1508",
-          "1509",
-          "1510",
-          "1511",
-          "1512",
-          "1513",
-          "1514",
-          "1515",
-          "1516",
-          "1517",
-          "1518",
-          "1519",
-          "1520",
-          "1521",
-          "1522",
-          "1523",
-          "1524",
-          "1525",
-          "1526",
-          "1527",
-          "1528",
-          "1529",
-          "1530"
-        ],
-        "anomalies": [],
-        "sampled_prices_are_not_true_intraminute_ohlc": true
-      },
-      "independent_quote_agrees": false,
-      "true_5m_15m_ohlc_ready": false,
-      "daily_sequence_ready": true,
-      "live_action_allowed": false,
-      "official_iopv_verified": false,
-      "premium_action_allowed": false,
-      "true_5m_15m_ohlc_time_verified": false
-    },
-    "sh589720": {
-      "health": "NOT_LIVE",
-      "market_phase": "CLOSED",
-      "minute_gate": {
-        "security_date": "20261130",
-        "last_continuous_minute": "2026-11-30T15:00:00+08:00",
-        "fresh_for_live": false,
-        "vwap": 0.7398944,
-        "volume_unit": "lot_100_shares",
-        "amount_unit": "CNY",
-        "excluded_out_of_session_rows": [
-          "1506",
-          "1507",
-          "1508",
-          "1509",
-          "1510",
-          "1511",
-          "1512",
-          "1513",
-          "1514",
-          "1515",
-          "1516",
-          "1517",
-          "1518",
-          "1519",
-          "1520",
-          "1521",
-          "1522",
-          "1523",
-          "1524",
-          "1525",
-          "1526",
-          "1527",
-          "1528",
-          "1529",
-          "1530"
-        ],
-        "anomalies": [],
-        "sampled_prices_are_not_true_intraminute_ohlc": true
-      },
-      "independent_quote_agrees": false,
-      "true_5m_15m_ohlc_ready": false,
-      "daily_sequence_ready": true,
-      "live_action_allowed": false,
-      "official_iopv_verified": null,
-      "premium_action_allowed": null,
-      "true_5m_15m_ohlc_time_verified": false
-    },
     "sh518880": {
       "health": "NOT_LIVE",
-      "market_phase": "CLOSED",
+      "market_phase": "PREOPEN",
       "minute_gate": {
         "security_date": "20261130",
         "last_continuous_minute": "2026-11-30T15:00:00+08:00",
@@ -155,14 +59,14 @@
       "premium_action_allowed": false,
       "true_5m_15m_ohlc_time_verified": false
     },
-    "sz300779": {
+    "sh513500": {
       "health": "NOT_LIVE",
-      "market_phase": "CLOSED",
+      "market_phase": "PREOPEN",
       "minute_gate": {
         "security_date": "20261130",
         "last_continuous_minute": "2026-11-30T15:00:00+08:00",
         "fresh_for_live": false,
-        "vwap": 28.30254516,
+        "vwap": 2.54688573,
         "volume_unit": "lot_100_shares",
         "amount_unit": "CNY",
         "excluded_out_of_session_rows": [
@@ -196,7 +100,55 @@
         "sampled_prices_are_not_true_intraminute_ohlc": true
       },
       "independent_quote_agrees": false,
-      "true_5m_15m_ohlc_ready": false,
+      "true_5m_15m_ohlc_ready": true,
+      "daily_sequence_ready": true,
+      "live_action_allowed": false,
+      "official_iopv_verified": false,
+      "premium_action_allowed": false,
+      "true_5m_15m_ohlc_time_verified": false
+    },
+    "sh589720": {
+      "health": "NOT_LIVE",
+      "market_phase": "PREOPEN",
+      "minute_gate": {
+        "security_date": "20261130",
+        "last_continuous_minute": "2026-11-30T15:00:00+08:00",
+        "fresh_for_live": false,
+        "vwap": 0.7398944,
+        "volume_unit": "lot_100_shares",
+        "amount_unit": "CNY",
+        "excluded_out_of_session_rows": [
+          "1506",
+          "1507",
+          "1508",
+          "1509",
+          "1510",
+          "1511",
+          "1512",
+          "1513",
+          "1514",
+          "1515",
+          "1516",
+          "1517",
+          "1518",
+          "1519",
+          "1520",
+          "1521",
+          "1522",
+          "1523",
+          "1524",
+          "1525",
+          "1526",
+          "1527",
+          "1528",
+          "1529",
+          "1530"
+        ],
+        "anomalies": [],
+        "sampled_prices_are_not_true_intraminute_ohlc": true
+      },
+      "independent_quote_agrees": false,
+      "true_5m_15m_ohlc_ready": true,
       "daily_sequence_ready": true,
       "live_action_allowed": false,
       "official_iopv_verified": null,
@@ -205,7 +157,7 @@
     },
     "sh688331": {
       "health": "NOT_LIVE",
-      "market_phase": "CLOSED",
+      "market_phase": "PREOPEN",
       "minute_gate": {
         "security_date": "20261130",
         "last_continuous_minute": "2026-11-30T15:00:00+08:00",
@@ -253,14 +205,14 @@
       "premium_action_allowed": null,
       "true_5m_15m_ohlc_time_verified": false
     },
-    "sh600299": {
+    "sz300779": {
       "health": "NOT_LIVE",
-      "market_phase": "CLOSED",
+      "market_phase": "PREOPEN",
       "minute_gate": {
         "security_date": "20261130",
         "last_continuous_minute": "2026-11-30T15:00:00+08:00",
         "fresh_for_live": false,
-        "vwap": 7.76649763,
+        "vwap": 28.30254516,
         "volume_unit": "lot_100_shares",
         "amount_unit": "CNY",
         "excluded_out_of_session_rows": [
@@ -301,9 +253,57 @@
       "premium_action_allowed": null,
       "true_5m_15m_ohlc_time_verified": false
     },
+    "sh600299": {
+      "health": "NOT_LIVE",
+      "market_phase": "PREOPEN",
+      "minute_gate": {
+        "security_date": "20261130",
+        "last_continuous_minute": "2026-11-30T15:00:00+08:00",
+        "fresh_for_live": false,
+        "vwap": 7.76649763,
+        "volume_unit": "lot_100_shares",
+        "amount_unit": "CNY",
+        "excluded_out_of_session_rows": [
+          "1506",
+          "1507",
+          "1508",
+          "1509",
+          "1510",
+          "1511",
+          "1512",
+          "1513",
+          "1514",
+          "1515",
+          "1516",
+          "1517",
+          "1518",
+          "1519",
+          "1520",
+          "1521",
+          "1522",
+          "1523",
+          "1524",
+          "1525",
+          "1526",
+          "1527",
+          "1528",
+          "1529",
+          "1530"
+        ],
+        "anomalies": [],
+        "sampled_prices_are_not_true_intraminute_ohlc": true
+      },
+      "independent_quote_agrees": false,
+      "true_5m_15m_ohlc_ready": true,
+      "daily_sequence_ready": true,
+      "live_action_allowed": false,
+      "official_iopv_verified": null,
+      "premium_action_allowed": null,
+      "true_5m_15m_ohlc_time_verified": false
+    },
     "sz002838": {
       "health": "NOT_LIVE",
-      "market_phase": "CLOSED",
+      "market_phase": "PREOPEN",
       "minute_gate": {
         "security_date": "20261130",
         "last_continuous_minute": "2026-11-30T15:00:00+08:00",
@@ -342,7 +342,7 @@
         "sampled_prices_are_not_true_intraminute_ohlc": true
       },
       "independent_quote_agrees": false,
-      "true_5m_15m_ohlc_ready": false,
+      "true_5m_15m_ohlc_ready": true,
       "daily_sequence_ready": true,
       "live_action_allowed": false,
       "official_iopv_verified": null,
@@ -939,5 +939,5 @@
   "iopv_verified": false,
   "actual_agent_execution_not_proved_by_relay": true,
   "raw_shard_count": 54,
-  "finalized_at_beijing": "2026-11-30T21:09:56.378666+08:00"
+  "finalized_at_beijing": "2026-12-01T00:26:34.348633+08:00"
 }
