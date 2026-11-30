@@ -1,8 +1,8 @@
 {
   "adapter_version": "alpha5d-pipeline-1.1.2",
-  "run_id": "20261130T152558",
-  "stage": "cross_source_samples",
-  "started_at": "2026-11-30T15:25:58.412125+08:00",
+  "run_id": "20261201T042945",
+  "stage": "evidence_review",
+  "started_at": "2026-12-01T04:29:45.267549+08:00",
   "forecast_date": "2026-12-01",
   "previous_session": "2026-11-30",
   "sessions": [
@@ -13,8 +13,25 @@
     "2026-12-07"
   ],
   "calendar_source": "https://www.sse.com.cn/disclosure/dealinstruc/closed/c/c_20251222_10802510.shtml",
-  "status": "INCOMPLETE",
-  "run_kind": "late_research",
+  "status": "COMPLETE",
+  "run_kind": "scheduled",
+  "market_snapshot_audit": {
+    "security_date": "2026-11-30",
+    "captured_at": "2026-11-30T21:08:32.007959+08:00",
+    "sha256": "055b0156a7dbf07614858c197e05a7fb1b9c26543dc511fc1f765de6541efd83",
+    "frozen_samples_verified": 20,
+    "source": "data/universe_latest.json",
+    "recovered_attempts_backed_by_identical_raw_shards": [
+      {
+        "node": "sz_a",
+        "page": 5,
+        "original_errors": [
+          "URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>"
+        ],
+        "verified_recovery_from": "data/universe_pages/sz_a_005.json"
+      }
+    ]
+  },
   "raw_count": 5223,
   "coverage": {
     "sh_a": {
@@ -75,30 +92,30 @@
         18
       ],
       "source_urls": [
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sh_a&page=1&num=100&sort=symbol&asc=1",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sh_a&page=2&num=100&sort=symbol&asc=1",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sh_a&page=3&num=100&sort=symbol&asc=1",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sh_a&page=4&num=100&sort=symbol&asc=1",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sh_a&page=5&num=100&sort=symbol&asc=1",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sh_a&page=6&num=100&sort=symbol&asc=1",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sh_a&page=7&num=100&sort=symbol&asc=1",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sh_a&page=8&num=100&sort=symbol&asc=1",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sh_a&page=9&num=100&sort=symbol&asc=1",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sh_a&page=10&num=100&sort=symbol&asc=1",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sh_a&page=11&num=100&sort=symbol&asc=1",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sh_a&page=12&num=100&sort=symbol&asc=1",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sh_a&page=13&num=100&sort=symbol&asc=1",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sh_a&page=14&num=100&sort=symbol&asc=1",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sh_a&page=15&num=100&sort=symbol&asc=1",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sh_a&page=16&num=100&sort=symbol&asc=1",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sh_a&page=17&num=100&sort=symbol&asc=1",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sh_a&page=18&num=100&sort=symbol&asc=1",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sh_a&page=19&num=100&sort=symbol&asc=1",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sh_a&page=20&num=100&sort=symbol&asc=1",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sh_a&page=21&num=100&sort=symbol&asc=1",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sh_a&page=22&num=100&sort=symbol&asc=1",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sh_a&page=23&num=100&sort=symbol&asc=1",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sh_a&page=24&num=100&sort=symbol&asc=1"
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=1&num=100&sort=symbol&asc=1&node=sh_a",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=2&num=100&sort=symbol&asc=1&node=sh_a",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=3&num=100&sort=symbol&asc=1&node=sh_a",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=4&num=100&sort=symbol&asc=1&node=sh_a",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=5&num=100&sort=symbol&asc=1&node=sh_a",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=6&num=100&sort=symbol&asc=1&node=sh_a",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=7&num=100&sort=symbol&asc=1&node=sh_a",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=8&num=100&sort=symbol&asc=1&node=sh_a",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=9&num=100&sort=symbol&asc=1&node=sh_a",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=10&num=100&sort=symbol&asc=1&node=sh_a",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=11&num=100&sort=symbol&asc=1&node=sh_a",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=12&num=100&sort=symbol&asc=1&node=sh_a",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=13&num=100&sort=symbol&asc=1&node=sh_a",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=14&num=100&sort=symbol&asc=1&node=sh_a",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=15&num=100&sort=symbol&asc=1&node=sh_a",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=16&num=100&sort=symbol&asc=1&node=sh_a",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=17&num=100&sort=symbol&asc=1&node=sh_a",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=18&num=100&sort=symbol&asc=1&node=sh_a",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=19&num=100&sort=symbol&asc=1&node=sh_a",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=20&num=100&sort=symbol&asc=1&node=sh_a",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=21&num=100&sort=symbol&asc=1&node=sh_a",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=22&num=100&sort=symbol&asc=1&node=sh_a",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=23&num=100&sort=symbol&asc=1&node=sh_a",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=24&num=100&sort=symbol&asc=1&node=sh_a"
       ]
     },
     "sz_a": {
@@ -171,36 +188,36 @@
         5
       ],
       "source_urls": [
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=1&num=100&sort=symbol&asc=1",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=2&num=100&sort=symbol&asc=1",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=3&num=100&sort=symbol&asc=1",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=4&num=100&sort=symbol&asc=1",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=5&num=100&sort=symbol&asc=1",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=6&num=100&sort=symbol&asc=1",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=7&num=100&sort=symbol&asc=1",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=8&num=100&sort=symbol&asc=1",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=9&num=100&sort=symbol&asc=1",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=10&num=100&sort=symbol&asc=1",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=11&num=100&sort=symbol&asc=1",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=12&num=100&sort=symbol&asc=1",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=13&num=100&sort=symbol&asc=1",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=14&num=100&sort=symbol&asc=1",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=15&num=100&sort=symbol&asc=1",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=16&num=100&sort=symbol&asc=1",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=17&num=100&sort=symbol&asc=1",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=18&num=100&sort=symbol&asc=1",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=19&num=100&sort=symbol&asc=1",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=20&num=100&sort=symbol&asc=1",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=21&num=100&sort=symbol&asc=1",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=22&num=100&sort=symbol&asc=1",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=23&num=100&sort=symbol&asc=1",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=24&num=100&sort=symbol&asc=1",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=25&num=100&sort=symbol&asc=1",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=26&num=100&sort=symbol&asc=1",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=27&num=100&sort=symbol&asc=1",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=28&num=100&sort=symbol&asc=1",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=29&num=100&sort=symbol&asc=1",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=30&num=100&sort=symbol&asc=1"
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=1&num=100&sort=symbol&asc=1&node=sz_a",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=2&num=100&sort=symbol&asc=1&node=sz_a",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=3&num=100&sort=symbol&asc=1&node=sz_a",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=4&num=100&sort=symbol&asc=1&node=sz_a",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=5&num=100&sort=symbol&asc=1&node=sz_a",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=6&num=100&sort=symbol&asc=1&node=sz_a",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=7&num=100&sort=symbol&asc=1&node=sz_a",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=8&num=100&sort=symbol&asc=1&node=sz_a",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=9&num=100&sort=symbol&asc=1&node=sz_a",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=10&num=100&sort=symbol&asc=1&node=sz_a",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=11&num=100&sort=symbol&asc=1&node=sz_a",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=12&num=100&sort=symbol&asc=1&node=sz_a",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=13&num=100&sort=symbol&asc=1&node=sz_a",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=14&num=100&sort=symbol&asc=1&node=sz_a",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=15&num=100&sort=symbol&asc=1&node=sz_a",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=16&num=100&sort=symbol&asc=1&node=sz_a",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=17&num=100&sort=symbol&asc=1&node=sz_a",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=18&num=100&sort=symbol&asc=1&node=sz_a",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=19&num=100&sort=symbol&asc=1&node=sz_a",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=20&num=100&sort=symbol&asc=1&node=sz_a",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=21&num=100&sort=symbol&asc=1&node=sz_a",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=22&num=100&sort=symbol&asc=1&node=sz_a",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=23&num=100&sort=symbol&asc=1&node=sz_a",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=24&num=100&sort=symbol&asc=1&node=sz_a",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=25&num=100&sort=symbol&asc=1&node=sz_a",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=26&num=100&sort=symbol&asc=1&node=sz_a",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=27&num=100&sort=symbol&asc=1&node=sz_a",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=28&num=100&sort=symbol&asc=1&node=sz_a",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=29&num=100&sort=symbol&asc=1&node=sz_a",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=30&num=100&sort=symbol&asc=1&node=sz_a"
       ]
     }
   },
@@ -209,7 +226,7 @@
     "source_urls": [
       "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_CUSTOM_SUSPEND_DATA_INTERFACE&columns=ALL&pageNumber=1&pageSize=500&source=WEB&client=WEB&filter=%28MARKET%3D%22%E5%85%A8%E9%83%A8%22%29%28DATETIME%3D%272026-11-30%27%29"
     ],
-    "rows": 6,
+    "rows": 11,
     "provider_rows": [
       {
         "SECURITY_CODE": "688121",
@@ -220,7 +237,7 @@
         "SUSPEND_REASON": "刊登重要公告",
         "TRADE_MARKET": "上交所科创板",
         "SUSPEND_START_DATE": "2026-10-29 00:00:00",
-        "PREDICT_RESUME_DATE": "2026-12-04 00:00:00",
+        "PREDICT_RESUME_DATE": null,
         "TRADE_MARKET_CODE": "069001001006",
         "SECURITY_TYPE_CODE": "058001001",
         "SECUCODE": "688121.SH"
@@ -240,6 +257,20 @@
         "SECUCODE": "603213.SH"
       },
       {
+        "SECURITY_CODE": "300663",
+        "SECURITY_NAME_ABBR": "科蓝软件",
+        "SUSPEND_START_TIME": "2026-12-01 09:30:00",
+        "SUSPEND_END_TIME": "2026-12-01 15:00:00",
+        "SUSPEND_EXPIRE": "停牌一天",
+        "SUSPEND_REASON": "刊登重要公告",
+        "TRADE_MARKET": "深交所创业板",
+        "SUSPEND_START_DATE": "2026-12-01 00:00:00",
+        "PREDICT_RESUME_DATE": "2026-12-02 00:00:00",
+        "TRADE_MARKET_CODE": "069001002002",
+        "SECURITY_TYPE_CODE": "058001001",
+        "SECUCODE": "300663.SZ"
+      },
+      {
         "SECURITY_CODE": "688496",
         "SECURITY_NAME_ABBR": "*ST清越",
         "SUSPEND_START_TIME": "2026-09-11 09:30:00",
@@ -252,6 +283,20 @@
         "TRADE_MARKET_CODE": "069001001006",
         "SECURITY_TYPE_CODE": "058001001",
         "SECUCODE": "688496.SH"
+      },
+      {
+        "SECURITY_CODE": "300366",
+        "SECURITY_NAME_ABBR": "ST创意",
+        "SUSPEND_START_TIME": "2026-12-01 09:30:00",
+        "SUSPEND_END_TIME": "2026-12-01 15:00:00",
+        "SUSPEND_EXPIRE": "停牌一天",
+        "SUSPEND_REASON": "刊登重要公告",
+        "TRADE_MARKET": "深交所风险警示板",
+        "SUSPEND_START_DATE": "2026-12-01 00:00:00",
+        "PREDICT_RESUME_DATE": "2026-12-02 00:00:00",
+        "TRADE_MARKET_CODE": "069001002005",
+        "SECURITY_TYPE_CODE": "058001001",
+        "SECUCODE": "300366.SZ"
       },
       {
         "SECURITY_CODE": "603398",
@@ -282,6 +327,20 @@
         "SECUCODE": "600381.SH"
       },
       {
+        "SECURITY_CODE": "688059",
+        "SECURITY_NAME_ABBR": "华锐精密",
+        "SUSPEND_START_TIME": "2026-12-01 09:30:00",
+        "SUSPEND_END_TIME": null,
+        "SUSPEND_EXPIRE": "连续停牌",
+        "SUSPEND_REASON": "拟筹划重大资产重组",
+        "TRADE_MARKET": "上交所科创板",
+        "SUSPEND_START_DATE": "2026-12-01 00:00:00",
+        "PREDICT_RESUME_DATE": null,
+        "TRADE_MARKET_CODE": "069001001006",
+        "SECURITY_TYPE_CODE": "058001001",
+        "SECUCODE": "688059.SH"
+      },
+      {
         "SECURITY_CODE": "002717",
         "SECURITY_NAME_ABBR": "*ST岭南",
         "SUSPEND_START_TIME": "2026-10-13 09:30:00",
@@ -294,6 +353,34 @@
         "TRADE_MARKET_CODE": "069001002005",
         "SECURITY_TYPE_CODE": "058001001",
         "SECUCODE": "002717.SZ"
+      },
+      {
+        "SECURITY_CODE": "600180",
+        "SECURITY_NAME_ABBR": "*ST瑞茂",
+        "SUSPEND_START_TIME": "2026-12-01 09:30:00",
+        "SUSPEND_END_TIME": null,
+        "SUSPEND_EXPIRE": "连续停牌",
+        "SUSPEND_REASON": "交易异常波动",
+        "TRADE_MARKET": "上交所风险警示板",
+        "SUSPEND_START_DATE": "2026-12-01 00:00:00",
+        "PREDICT_RESUME_DATE": null,
+        "TRADE_MARKET_CODE": "069001001003",
+        "SECURITY_TYPE_CODE": "058001001",
+        "SECUCODE": "600180.SH"
+      },
+      {
+        "SECURITY_CODE": "603030",
+        "SECURITY_NAME_ABBR": "全筑股份",
+        "SUSPEND_START_TIME": "2026-12-01 09:30:00",
+        "SUSPEND_END_TIME": null,
+        "SUSPEND_EXPIRE": "连续停牌",
+        "SUSPEND_REASON": "交易异常波动",
+        "TRADE_MARKET": "上交所主板",
+        "SUSPEND_START_DATE": "2026-12-01 00:00:00",
+        "PREDICT_RESUME_DATE": null,
+        "TRADE_MARKET_CODE": "069001001001",
+        "SECURITY_TYPE_CODE": "058001001",
+        "SECUCODE": "603030.SH"
       }
     ],
     "whole_session_nontrading_codes": [
@@ -304,46 +391,211 @@
     "complete": true,
     "forecast_session": "2026-12-01",
     "known_forecast_whole_session_codes": [
+      "sh600180",
+      "sh603030",
+      "sh688059",
       "sh688121",
       "sh688496",
-      "sz002717"
+      "sz002717",
+      "sz300366",
+      "sz300663"
     ]
   },
-  "history_success": 5030,
+  "history_success": 5027,
   "history_missing": {},
   "industry_source_audit": {
-    "required_codes": 5013,
+    "required_codes": 5010,
     "attempts": [],
     "classification": "Eastmoney first-level industry",
     "fallback": false,
     "source_url": "https://82.push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90+t%3A2+f%3A%2150&fields=f12%2Cf13%2Cf14",
-    "covered_required_codes": 5013,
+    "covered_required_codes": 5010,
     "membership_count": 5224,
     "snapshot": {
       "route": "verified_recent_snapshot",
       "snapshot_path": "data/alpha5d/industry/2026-11-27-155047-1b4daede3b29.json",
       "observed_at": "2026-11-27T15:50:47.207718+08:00",
       "boards_sha256": "1b4daede3b29d3333fcde7236551bf14af379c9bfd128a6f9107309199ba58e3",
-      "live_error": "Industry/profile access failed: ['RemoteDisconnected: Remote end closed connection without response', 'RemoteDisconnected: Remote end closed connection without response', 'HTTPError: HTTP Error 502: Bad Gateway']"
+      "live_error": "Current level1 industry membership incomplete: [\"Industry/profile access failed: ['RemoteDisconnected: Remote end closed connection without response', 'RemoteDisconnected: Remote end closed connection without response', 'HTTPError: HTTP Error 502: Bad Gateway']\", \"Industry/profile access failed: ['RemoteDisconnected: Remote end closed connection without response', 'HTTPError: HTTP Error 502: Bad Gateway', 'HTTPError: HTTP Error 502: Bad Gateway']\", \"Industry/profile access failed: ['RemoteDisconnected: Remote end closed connection without response', 'RemoteDisconnected: Remote end closed connection without response', 'HTTPError: HTTP Error 502: Bad Gateway']\", \"Industry/profile access failed: ['HTTPError: HTTP Error 502: Bad Gateway', 'RemoteDisconnected: Remote end closed connection without response', 'HTTPError: HTTP Error 502: Bad Gateway']\", \"Industry/profile access failed: ['HTTPError: HTTP Error 502: Bad Gateway', 'RemoteDisconnected: Remote end closed connection without response', 'HTTPError: HTTP Error 502: Bad Gateway']\", \"Industry/profile access failed: ['RemoteDisconnected: Remote end closed connection without response', 'RemoteDisconnected: Remote end closed connection without response', 'HTTPError: HTTP Error 502: Bad Gateway']\", \"Industry/profile access failed: ['RemoteDisconnected: Remote end closed connection without response', 'RemoteDisconnected: Remote end closed connection without response', 'HTTPError: HTTP Error 502: Bad Gateway']\", \"Industry/profile access failed: ['HTTPError: HTTP Error 502: Bad Gateway', 'RemoteDisconnected: Remote end closed connection without response', 'HTTPError: HTTP Error 502: Bad Gateway']\"]"
     }
   },
-  "failed_stage": "cross_source_samples",
-  "error": "ValueError: Missing sample board star",
+  "technical_warmup_codes": [],
+  "input_sha256": "c87964530605112e0aa2343f2b56bcf94021c6b9dd9458a9d15cb6adc441ce09",
+  "ranking_path": "data/alpha5d/runs/20261201T042945/ranking.json",
+  "ranker_version": "V8.0-bootstrap-1",
+  "top5": [
+    {
+      "symbol": "sz301391",
+      "name": "卡莱特",
+      "sector": "计算机",
+      "score": 88.79318735,
+      "features": {
+        "r5": 0.4263994471319972,
+        "r10": 1.5481481481481483,
+        "r20": 1.452034452034452,
+        "breakout": 0.20000000000000018,
+        "close_pos": 1.0,
+        "volume_ratio": 1.955104531737317,
+        "trend": 0.2326425654212676,
+        "above_ma10": true,
+        "overheat": 0.2973292077906141,
+        "sector": "计算机"
+      },
+      "penalty": 0.0,
+      "reference_raw_close": 82.56,
+      "catalyst_points": 0,
+      "earnings_points": 0,
+      "rank": 1
+    },
+    {
+      "symbol": "sh688820",
+      "name": "盛合晶微",
+      "sector": "电子",
+      "score": 88.74736415,
+      "features": {
+        "r5": 0.6287760125307678,
+        "r10": 0.8590218362916615,
+        "r20": 0.8992824527071102,
+        "breakout": 0.01896829285364321,
+        "close_pos": 1.0,
+        "volume_ratio": 1.6080297892044084,
+        "trend": 0.12728767793050566,
+        "above_ma10": true,
+        "overheat": 0.2850208974055676,
+        "sector": "电子"
+      },
+      "penalty": 0.0,
+      "reference_raw_close": 145.58,
+      "catalyst_points": 0,
+      "earnings_points": 0,
+      "rank": 2
+    },
+    {
+      "symbol": "sz301316",
+      "name": "慧博云通",
+      "sector": "计算机",
+      "score": 88.58664504,
+      "features": {
+        "r5": 0.7127031019202366,
+        "r10": 0.546,
+        "r20": 0.5181669394435353,
+        "breakout": 0.12056052186518484,
+        "close_pos": 1.0,
+        "volume_ratio": 1.821795529155202,
+        "trend": 0.08416941620092921,
+        "above_ma10": true,
+        "overheat": 0.2902832122228435,
+        "sector": "计算机"
+      },
+      "penalty": 0.0,
+      "reference_raw_close": 46.38,
+      "catalyst_points": 0,
+      "earnings_points": 0,
+      "rank": 3
+    },
+    {
+      "symbol": "sz300339",
+      "name": "润和软件",
+      "sector": "计算机",
+      "score": 88.3468505,
+      "features": {
+        "r5": 0.4444829979181124,
+        "r10": 0.39277350284376045,
+        "r20": 0.356910039113429,
+        "breakout": 0.12270765911542614,
+        "close_pos": 1.0,
+        "volume_ratio": 1.984804200905816,
+        "trend": 0.04917700341366138,
+        "above_ma10": true,
+        "overheat": 0.19108627021454808,
+        "sector": "计算机"
+      },
+      "penalty": 0.0,
+      "reference_raw_close": 41.63,
+      "catalyst_points": 0,
+      "earnings_points": 0,
+      "rank": 4
+    },
+    {
+      "symbol": "sh603206",
+      "name": "嘉环科技",
+      "sector": "通信",
+      "score": 87.96222917,
+      "features": {
+        "r5": 0.26773455377574384,
+        "r10": 0.2468117029257315,
+        "r20": 0.29641185647425905,
+        "breakout": 0.03680598877105434,
+        "close_pos": 0.9428571428571441,
+        "volume_ratio": 1.9611584178739176,
+        "trend": 0.052624032119300335,
+        "above_ma10": true,
+        "overheat": 0.0,
+        "sector": "通信"
+      },
+      "penalty": 0.0,
+      "reference_raw_close": 16.62,
+      "catalyst_points": 0,
+      "earnings_points": 0,
+      "rank": 5
+    }
+  ],
+  "errors": [],
+  "publication_state": "AWAITING_EVIDENCE_REVIEW",
+  "review_path": "data/alpha5d/runs/20261201T042945/review.json",
+  "generated_at": "2026-12-01T04:30:25.590241+08:00",
+  "provider_route_health": {
+    "eastmoney_daily": {
+      "attempted": 27,
+      "succeeded": 15,
+      "failed": 12,
+      "data_errors": 0,
+      "consecutive_failures": 3,
+      "circuit_open": false
+    },
+    "sina_klc2": {
+      "attempted": 12,
+      "succeeded": 12,
+      "failed": 0,
+      "data_errors": 0,
+      "consecutive_failures": 0,
+      "circuit_open": false
+    },
+    "sample_eastmoney_daily": {
+      "attempted": 8,
+      "succeeded": 0,
+      "failed": 8,
+      "data_errors": 0,
+      "consecutive_failures": 8,
+      "circuit_open": true
+    },
+    "sample_sina_klc2": {
+      "attempted": 20,
+      "succeeded": 20,
+      "failed": 0,
+      "data_errors": 0,
+      "consecutive_failures": 0,
+      "circuit_open": false
+    }
+  },
+  "industry_classification": "Eastmoney first-level industry",
+  "verified_sample_count": 20,
+  "is_0850_live_prediction": null,
   "formal_top5_allowed": false,
-  "ended_at": "2026-11-30T15:32:18.338539+08:00",
+  "ended_at": "2026-12-01T04:31:03.102564+08:00",
   "retrieval_progress": {
-    "attempted": 5030,
-    "succeeded": 5030,
+    "attempted": 27,
+    "succeeded": 27,
     "failed": 0,
     "consecutive_failures": 0,
     "circuit_open": false,
     "circuit_scope": "per_provider_only",
     "last_error": null,
-    "recorded_at": "2026-11-30T15:32:18.339059+08:00"
+    "recorded_at": "2026-12-01T04:31:03.104315+08:00"
   },
   "cached_history_files": 5030,
-  "workflow_run_id": "46373542496",
+  "workflow_run_id": "46506521584",
   "workflow_run_attempt": "1",
-  "evidence_artifact_name": "alpha5d-public-evidence-46373542496-1",
-  "persisted_at": "2026-11-30T07:32:34.839955+00:00"
+  "evidence_artifact_name": "alpha5d-public-evidence-46506521584-1",
+  "persisted_at": "2026-11-30T20:31:31.752226+00:00"
 }
