@@ -1,8 +1,8 @@
 {
   "adapter_version": "alpha5d-pipeline-1.1.2",
-  "run_id": "20261201T194037",
+  "run_id": "20261201T232017",
   "stage": "evidence_review",
-  "started_at": "2026-12-01T19:40:37.603709+08:00",
+  "started_at": "2026-12-01T23:20:17.421888+08:00",
   "forecast_date": "2026-12-02",
   "previous_session": "2026-12-01",
   "sessions": [
@@ -385,19 +385,18 @@
     "covered_required_codes": 5010,
     "membership_count": 5224,
     "snapshot": {
-      "route": "verified_recent_snapshot",
-      "snapshot_path": "data/alpha5d/industry/2026-11-27-155047-1b4daede3b29.json",
-      "observed_at": "2026-11-27T15:50:47.207718+08:00",
-      "boards_sha256": "1b4daede3b29d3333fcde7236551bf14af379c9bfd128a6f9107309199ba58e3",
-      "live_error": "Industry/profile access failed: ['RemoteDisconnected: Remote end closed connection without response', 'RemoteDisconnected: Remote end closed connection without response', 'HTTPError: HTTP Error 502: Bad Gateway']"
+      "route": "live_provider_pages",
+      "snapshot_path": ".cache/alpha5d/industry_snapshots/2026-12-01-232333-f183f4e5bdcd.json",
+      "observed_at": "2026-12-01T23:23:33.101381+08:00",
+      "boards_sha256": "f183f4e5bdcde474f3f0be13deb0aa68f68114a572d72ea8097ba95150d91819"
     }
   },
   "technical_warmup_codes": [
     "sh601123",
     "sz301697"
   ],
-  "input_sha256": "d9d81b16d57f4c661e94529a60153b754716f4aaf0779c4777b416801d087bc3",
-  "ranking_path": "data/alpha5d/runs/20261201T194037/ranking.json",
+  "input_sha256": "92d0ee917234a4260eac2677dbe3613c9b21ed08ce7204a1ecc9c8f047eaf856",
+  "ranking_path": "data/alpha5d/runs/20261201T232017/ranking.json",
   "ranker_version": "V8.0-bootstrap-1",
   "top5": [
     {
@@ -518,36 +517,36 @@
   ],
   "errors": [],
   "publication_state": "AWAITING_EVIDENCE_REVIEW",
-  "review_path": "data/alpha5d/runs/20261201T194037/review.json",
-  "generated_at": "2026-12-01T19:51:31.029759+08:00",
+  "review_path": "data/alpha5d/runs/20261201T232017/review.json",
+  "generated_at": "2026-12-01T23:23:34.493002+08:00",
   "provider_route_health": {
     "eastmoney_daily": {
-      "attempted": 182,
-      "succeeded": 165,
+      "attempted": 17,
+      "succeeded": 0,
       "failed": 17,
       "data_errors": 0,
-      "consecutive_failures": 15,
+      "consecutive_failures": 17,
       "circuit_open": true
     },
     "sina_klc2": {
-      "attempted": 4862,
-      "succeeded": 4862,
+      "attempted": 17,
+      "succeeded": 17,
       "failed": 0,
       "data_errors": 0,
       "consecutive_failures": 0,
       "circuit_open": false
     },
     "sample_eastmoney_daily": {
-      "attempted": 8,
-      "succeeded": 0,
-      "failed": 8,
+      "attempted": 20,
+      "succeeded": 19,
+      "failed": 1,
       "data_errors": 0,
-      "consecutive_failures": 8,
-      "circuit_open": true
+      "consecutive_failures": 1,
+      "circuit_open": false
     },
     "sample_sina_klc2": {
-      "attempted": 20,
-      "succeeded": 20,
+      "attempted": 1,
+      "succeeded": 1,
       "failed": 0,
       "data_errors": 0,
       "consecutive_failures": 0,
@@ -558,20 +557,20 @@
   "verified_sample_count": 20,
   "is_0850_live_prediction": null,
   "formal_top5_allowed": false,
-  "ended_at": "2026-12-01T19:52:22.933073+08:00",
+  "ended_at": "2026-12-01T23:24:07.382734+08:00",
   "retrieval_progress": {
-    "attempted": 5027,
-    "succeeded": 5027,
+    "attempted": 17,
+    "succeeded": 17,
     "failed": 0,
     "consecutive_failures": 0,
     "circuit_open": false,
     "circuit_scope": "per_provider_only",
     "last_error": null,
-    "recorded_at": "2026-12-01T19:52:23.179048+08:00"
+    "recorded_at": "2026-12-01T23:24:07.635996+08:00"
   },
   "cached_history_files": 5027,
-  "workflow_run_id": "46638339274",
+  "workflow_run_id": "46677727509",
   "workflow_run_attempt": "1",
-  "evidence_artifact_name": "alpha5d-public-evidence-46638339274-1",
-  "persisted_at": "2026-12-01T11:52:46.620950+00:00"
+  "evidence_artifact_name": "alpha5d-public-evidence-46677727509-1",
+  "persisted_at": "2026-12-01T15:24:38.030317+00:00"
 }
