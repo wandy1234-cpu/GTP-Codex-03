@@ -1,0 +1,100 @@
+{
+  "forecast_date": "2026-12-02",
+  "previous_session": "2026-12-01",
+  "verified_at": "2026-12-02T08:41:29+08:00",
+  "cutoff_reached": false,
+  "not_a_final_0850_receipt": true,
+  "sessions": [
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-07",
+    "2026-12-08"
+  ],
+  "rank_status": "TECHNICAL_COMPLETE_PENDING_FINAL_REVIEW_AND_FREEZE",
+  "producer_run_id": "20261201T232017",
+  "workflow_run_id": "46677727509",
+  "source_repo_commit": "2a264bebf0e32787376326ce04742c3f8b87a399",
+  "input_sha256": "92d0ee917234a4260eac2677dbe3613c9b21ed08ce7204a1ecc9c8f047eaf856",
+  "ranker": "V8.0-bootstrap-1",
+  "model_blob_sha": "711cb65bdfd10e3ea6a428c09a8d07375cd3cbce",
+  "raw": 5223,
+  "eligible": 3696,
+  "cross_source_samples": "20/20",
+  "history": 5027,
+  "verified_eligible_histories": 3696,
+  "industry": "5010/5010 Eastmoney",
+  "ranking_full_readback": "SUCCESS",
+  "ranking_top20_review_match": true,
+  "eligible_codes_match": true,
+  "technical_top5": [
+    "sz002579",
+    "sz300925",
+    "sz300984",
+    "sh688820",
+    "sz000823"
+  ],
+  "market_score_preview": 37,
+  "weighted_sum": 37.1,
+  "factors": [
+    38,
+    30,
+    30,
+    40,
+    60
+  ],
+  "weights": [
+    0.2,
+    0.25,
+    0.2,
+    0.25,
+    0.1
+  ],
+  "factor_basis": [
+    "Dec1 indices down, turnover 1.90tn vs 2.32tn",
+    "public Shanghai/Shenzhen count 1498 up 3583 down, exact frozen breadth not read",
+    "71 limit ups 18 limit downs, high momentum reversals",
+    "rare earth/property strength vs media/semiconductors weakness",
+    "US semiconductor rebound but yields and oil sharply higher"
+  ],
+  "market_score_formal": "UNVERIFIED",
+  "heat": "UNVERIFIED: strict universe, median, same-scope 20-day amount, tails and sector breadth not fully verified",
+  "sources": [
+    "https://finance.eastmoney.com/a/202612013944014492.html",
+    "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-01/",
+    "https://www.reuters.com/business/wall-st-futures-gain-ai-stocks-extend-recovery-2026-12-01/",
+    "https://m.nbd.com.cn/articles/2026-12-01/4664641.html",
+    "https://ir.moonlaketx.com/news-releases/news-release-details/moonlake-announces-fda-acceptance-hs-bla-its-nanobodyr"
+  ],
+  "prior_technical_d1": {
+    "forecast_date": "2026-12-01",
+    "formal_cohort_fetch": "404",
+    "raw_price_pairs": [
+      [
+        82.56,
+        72.2
+      ],
+      [
+        145.58,
+        150.2
+      ],
+      [
+        46.38,
+        51.31
+      ],
+      [
+        41.63,
+        39.71
+      ],
+      [
+        16.62,
+        15.26
+      ]
+    ],
+    "mean_pct": -2.3080651633169125,
+    "median_pct": -4.612058611578195
+  },
+  "mature_evaluation": "INCOMPLETE",
+  "publication": "NOT_FOUND",
+  "private_holdings_in_public": false
+}
