@@ -1,20 +1,20 @@
 {
   "adapter_version": "alpha5d-pipeline-1.1.2",
-  "run_id": "20261202T125635",
-  "stage": "cross_source_samples",
-  "started_at": "2026-12-02T12:56:35.786345+08:00",
-  "forecast_date": "2026-12-02",
-  "previous_session": "2026-12-01",
+  "run_id": "20261203T020601",
+  "stage": "evidence_review",
+  "started_at": "2026-12-03T02:06:01.855694+08:00",
+  "forecast_date": "2026-12-03",
+  "previous_session": "2026-12-02",
   "sessions": [
-    "2026-12-02",
     "2026-12-03",
     "2026-12-04",
     "2026-12-07",
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-09"
   ],
   "calendar_source": "https://www.sse.com.cn/disclosure/dealinstruc/closed/c/c_20251222_10802510.shtml",
-  "status": "INCOMPLETE",
-  "run_kind": "late_research",
+  "status": "COMPLETE",
+  "run_kind": "scheduled",
   "raw_count": 5224,
   "coverage": {
     "sh_a": {
@@ -205,11 +205,11 @@
     }
   },
   "session_halt_audit": {
-    "security_date": "2026-12-01",
+    "security_date": "2026-12-02",
     "source_urls": [
-      "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_CUSTOM_SUSPEND_DATA_INTERFACE&columns=ALL&pageNumber=1&pageSize=500&source=WEB&client=WEB&filter=%28MARKET%3D%22%E5%85%A8%E9%83%A8%22%29%28DATETIME%3D%272026-12-01%27%29"
+      "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_CUSTOM_SUSPEND_DATA_INTERFACE&columns=ALL&pageNumber=1&pageSize=500&source=WEB&client=WEB&filter=%28MARKET%3D%22%E5%85%A8%E9%83%A8%22%29%28DATETIME%3D%272026-12-02%27%29"
     ],
-    "rows": 10,
+    "rows": 11,
     "provider_rows": [
       {
         "SECURITY_CODE": "688121",
@@ -296,6 +296,20 @@
         "SECUCODE": "688059.SH"
       },
       {
+        "SECURITY_CODE": "000877",
+        "SECURITY_NAME_ABBR": "天山股份",
+        "SUSPEND_START_TIME": "2026-12-03 09:30:00",
+        "SUSPEND_END_TIME": "2026-12-03 15:00:00",
+        "SUSPEND_EXPIRE": "停牌一天",
+        "SUSPEND_REASON": "刊登重要公告",
+        "TRADE_MARKET": "深交所主板",
+        "SUSPEND_START_DATE": "2026-12-03 00:00:00",
+        "PREDICT_RESUME_DATE": "2026-12-04 00:00:00",
+        "TRADE_MARKET_CODE": "069001002001",
+        "SECURITY_TYPE_CODE": "058001001",
+        "SECUCODE": "000877.SZ"
+      },
+      {
         "SECURITY_CODE": "002717",
         "SECURITY_NAME_ABBR": "*ST岭南",
         "SUSPEND_START_TIME": "2026-10-13 09:30:00",
@@ -316,10 +330,10 @@
         "SUSPEND_END_TIME": "2026-12-02 15:00:00",
         "SUSPEND_EXPIRE": "停牌一天",
         "SUSPEND_REASON": "刊登重要公告",
-        "TRADE_MARKET": "深交所风险警示板",
+        "TRADE_MARKET": "深交所主板",
         "SUSPEND_START_DATE": "2026-12-02 00:00:00",
         "PREDICT_RESUME_DATE": "2026-12-03 00:00:00",
-        "TRADE_MARKET_CODE": "069001002005",
+        "TRADE_MARKET_CODE": "069001002001",
         "SECURITY_TYPE_CODE": "058001001",
         "SECUCODE": "000698.SZ"
       },
@@ -358,61 +372,218 @@
       "sh688059",
       "sh688121",
       "sh688496",
+      "sz000698",
       "sz002717"
     ],
     "complete": true,
-    "forecast_session": "2026-12-02",
+    "forecast_session": "2026-12-03",
     "known_forecast_whole_session_codes": [
       "sh600180",
       "sh603030",
       "sh688059",
       "sh688121",
       "sh688496",
-      "sz000698",
+      "sz000877",
       "sz002717"
     ]
   },
   "history_success": 5028,
-  "history_missing": {
-    "sh688845": "sh688845: all independent daily routes failed: [{\"route\": \"eastmoney_daily\", \"error\": \"ValueError: sh688845: empty daily response\"}, {\"route\": \"sina_klc2\", \"error\": \"ValueError: Missing, unordered, duplicate or future history\"}]"
-  },
+  "history_missing": {},
   "industry_source_audit": {
-    "required_codes": 5011,
+    "required_codes": 5012,
     "attempts": [],
     "classification": "Eastmoney first-level industry",
     "fallback": false,
     "source_url": "https://82.push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90+t%3A2+f%3A%2150&fields=f12%2Cf13%2Cf14",
-    "covered_required_codes": 5011,
+    "covered_required_codes": 5012,
     "membership_count": 5224,
     "snapshot": {
       "route": "verified_recent_snapshot",
       "snapshot_path": "data/alpha5d/industry/2026-12-01-232333-f183f4e5bdcd.json",
       "observed_at": "2026-12-01T23:23:33.101381+08:00",
       "boards_sha256": "f183f4e5bdcde474f3f0be13deb0aa68f68114a572d72ea8097ba95150d91819",
-      "live_error": "Industry/profile access failed: ['RemoteDisconnected: Remote end closed connection without response', 'RemoteDisconnected: Remote end closed connection without response', 'URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>']"
+      "live_error": "Industry/profile access failed: ['RemoteDisconnected: Remote end closed connection without response', 'RemoteDisconnected: Remote end closed connection without response', 'HTTPError: HTTP Error 502: Bad Gateway']"
     }
   },
   "technical_warmup_codes": [
-    "sh601123",
-    "sz301697"
+    "sz301688"
   ],
-  "failed_stage": "cross_source_samples",
-  "error": "ValueError: INPUT_INCOMPLETE: ['sz300366: last daily bar stale (suspension not yet independently verified)']",
+  "input_sha256": "323e815ddf7bff3199e6c519ad78cb0603f404c185867e3c2491da48ae568719",
+  "ranking_path": "data/alpha5d/runs/20261203T020601/ranking.json",
+  "ranker_version": "V8.0-bootstrap-1",
+  "top5": [
+    {
+      "symbol": "sz002197",
+      "name": "证通电子",
+      "sector": "计算机",
+      "score": 88.39956391,
+      "features": {
+        "r5": 0.6115444617784711,
+        "r10": 0.6906710310965629,
+        "r20": 0.8713768115942031,
+        "breakout": 0.10010649627263035,
+        "close_pos": 1.0,
+        "volume_ratio": 1.6234819447093845,
+        "trend": 0.17696267696267687,
+        "above_ma10": true,
+        "overheat": 0.26197375615090224,
+        "sector": "计算机"
+      },
+      "penalty": 0.0,
+      "reference_raw_close": 10.33,
+      "catalyst_points": 0,
+      "earnings_points": 0,
+      "rank": 1
+    },
+    {
+      "symbol": "sz002579",
+      "name": "中京电子",
+      "sector": "电子",
+      "score": 88.10765876,
+      "features": {
+        "r5": 0.255331088664422,
+        "r10": 1.022603978300181,
+        "r20": 0.8564315352697096,
+        "breakout": 0.04532710280373853,
+        "close_pos": 1.0,
+        "volume_ratio": 1.9453387317826203,
+        "trend": 0.21389359539139274,
+        "above_ma10": true,
+        "overheat": 0.09895315727765067,
+        "sector": "电子"
+      },
+      "penalty": 0.0,
+      "reference_raw_close": 22.37,
+      "catalyst_points": 0,
+      "earnings_points": 0,
+      "rank": 2
+    },
+    {
+      "symbol": "sz300366",
+      "name": "创意信息",
+      "sector": "计算机",
+      "score": 88.01499046,
+      "features": {
+        "r5": 0.3314814814814815,
+        "r10": 0.473360655737705,
+        "r20": 0.6230248306997745,
+        "breakout": 0.2003338898163607,
+        "close_pos": 1.0,
+        "volume_ratio": 2.100666326699017,
+        "trend": 0.09225602528644794,
+        "above_ma10": true,
+        "overheat": 0.15041598842467,
+        "sector": "计算机"
+      },
+      "penalty": 0.0,
+      "reference_raw_close": 7.19,
+      "catalyst_points": 0,
+      "earnings_points": 0,
+      "rank": 3
+    },
+    {
+      "symbol": "sz300287",
+      "name": "飞利信",
+      "sector": "计算机",
+      "score": 87.8506405,
+      "features": {
+        "r5": 0.37391304347826093,
+        "r10": 0.31666666666666665,
+        "r20": 0.38596491228070184,
+        "breakout": 0.12589073634204273,
+        "close_pos": 1.0,
+        "volume_ratio": 2.049678560661735,
+        "trend": 0.07081366287142465,
+        "above_ma10": true,
+        "overheat": 0.0792531120331951,
+        "sector": "计算机"
+      },
+      "penalty": 0.0,
+      "reference_raw_close": 4.74,
+      "catalyst_points": 0,
+      "earnings_points": 0,
+      "rank": 4
+    },
+    {
+      "symbol": "sh600410",
+      "name": "华胜天成",
+      "sector": "计算机",
+      "score": 87.60943036,
+      "features": {
+        "r5": 0.4609374999999998,
+        "r10": 0.5564803804994054,
+        "r20": 1.2530120481927711,
+        "breakout": 0.09999999999999987,
+        "close_pos": 1.0,
+        "volume_ratio": 1.395654410809204,
+        "trend": 0.15704549426224723,
+        "above_ma10": true,
+        "overheat": 0.16802849519206578,
+        "sector": "计算机"
+      },
+      "penalty": 0.0,
+      "reference_raw_close": 26.18,
+      "catalyst_points": 0,
+      "earnings_points": 0,
+      "rank": 5
+    }
+  ],
+  "errors": [],
+  "publication_state": "AWAITING_EVIDENCE_REVIEW",
+  "review_path": "data/alpha5d/runs/20261203T020601/review.json",
+  "generated_at": "2026-12-03T02:12:49.136836+08:00",
+  "provider_route_health": {
+    "eastmoney_daily": {
+      "attempted": 16,
+      "succeeded": 0,
+      "failed": 16,
+      "data_errors": 0,
+      "consecutive_failures": 16,
+      "circuit_open": true
+    },
+    "sina_klc2": {
+      "attempted": 5028,
+      "succeeded": 5028,
+      "failed": 0,
+      "data_errors": 0,
+      "consecutive_failures": 0,
+      "circuit_open": false
+    },
+    "sample_eastmoney_daily": {
+      "attempted": 8,
+      "succeeded": 0,
+      "failed": 8,
+      "data_errors": 0,
+      "consecutive_failures": 8,
+      "circuit_open": true
+    },
+    "sample_sina_klc2": {
+      "attempted": 20,
+      "succeeded": 20,
+      "failed": 0,
+      "data_errors": 0,
+      "consecutive_failures": 0,
+      "circuit_open": false
+    }
+  },
+  "industry_classification": "Eastmoney first-level industry",
+  "verified_sample_count": 20,
+  "is_0850_live_prediction": null,
   "formal_top5_allowed": false,
-  "ended_at": "2026-12-02T12:59:19.452199+08:00",
+  "ended_at": "2026-12-03T02:13:28.884555+08:00",
   "retrieval_progress": {
-    "attempted": 19,
-    "succeeded": 18,
-    "failed": 1,
+    "attempted": 5028,
+    "succeeded": 5028,
+    "failed": 0,
     "consecutive_failures": 0,
     "circuit_open": false,
     "circuit_scope": "per_provider_only",
-    "last_error": "sh688845: all independent daily routes failed: [{\"route\": \"eastmoney_daily\", \"error\": \"ValueError: sh688845: empty daily response\"}, {\"route\": \"sina_klc2\", \"error\": \"ValueError: Missing, unordered, duplicate or future history\"}]",
-    "recorded_at": "2026-12-02T12:59:19.453106+08:00"
+    "last_error": null,
+    "recorded_at": "2026-12-03T02:13:29.129384+08:00"
   },
   "cached_history_files": 5028,
-  "workflow_run_id": "46813336668",
+  "workflow_run_id": "46935533237",
   "workflow_run_attempt": "1",
-  "evidence_artifact_name": "alpha5d-public-evidence-46813336668-1",
-  "persisted_at": "2026-12-02T04:59:48.183655+00:00"
+  "evidence_artifact_name": "alpha5d-public-evidence-46935533237-1",
+  "persisted_at": "2026-12-02T18:13:55.979079+00:00"
 }
