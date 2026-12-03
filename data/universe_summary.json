@@ -1,6 +1,6 @@
 {
   "schema_version": "2.6.0",
-  "captured_at_beijing": "2026-11-30T21:08:32.007959+08:00",
+  "captured_at_beijing": "2026-12-03T16:46:05.645978+08:00",
   "nodes": {
     "sh_a": {
       "successful_pages": [
@@ -31,8 +31,8 @@
       ],
       "missing_pages": [],
       "terminal_page": 24,
-      "raw_row_count": 2318,
-      "unique_count": 2318
+      "raw_row_count": 2319,
+      "unique_count": 2319
     },
     "sz_a": {
       "successful_pages": [
@@ -73,7 +73,7 @@
       "unique_count": 2905
     }
   },
-  "unique_code_count": 5223,
+  "unique_code_count": 5224,
   "missing_fields": {
     "symbol": 0,
     "name": 0,
@@ -92,478 +92,478 @@
   },
   "stratified_checks": [
     {
-      "symbol": "sh600818",
-      "tencent_time": "2026-11-30T16:15:00+08:00",
-      "sina_ticktime": "15:34:58",
-      "same_time_gate": false,
-      "price_agrees": true
-    },
-    {
-      "symbol": "sh600449",
-      "tencent_time": "2026-11-30T16:14:59+08:00",
-      "sina_ticktime": "15:34:58",
-      "same_time_gate": false,
-      "price_agrees": true
-    },
-    {
-      "symbol": "sh600133",
-      "tencent_time": "2026-11-30T16:14:58+08:00",
-      "sina_ticktime": "15:34:58",
-      "same_time_gate": false,
-      "price_agrees": true
-    },
-    {
-      "symbol": "sh600746",
-      "tencent_time": "2026-11-30T16:15:00+08:00",
-      "sina_ticktime": "15:00:00",
-      "same_time_gate": false,
-      "price_agrees": true
-    },
-    {
-      "symbol": "sh688329",
-      "tencent_time": "2026-11-30T16:14:56+08:00",
-      "sina_ticktime": "15:34:58",
-      "same_time_gate": false,
-      "price_agrees": true
-    },
-    {
-      "symbol": "sh688197",
-      "tencent_time": "2026-11-30T16:14:38+08:00",
-      "sina_ticktime": "15:34:58",
-      "same_time_gate": false,
-      "price_agrees": true
-    },
-    {
-      "symbol": "sh688106",
-      "tencent_time": "2026-11-30T16:14:38+08:00",
-      "sina_ticktime": "15:34:58",
-      "same_time_gate": false,
-      "price_agrees": true
-    },
-    {
-      "symbol": "sh688275",
-      "tencent_time": "2026-11-30T16:14:51+08:00",
-      "sina_ticktime": "15:34:58",
+      "symbol": "sh688757",
+      "tencent_time": "2026-12-03T16:14:57+08:00",
+      "sina_ticktime": "15:34:59",
       "same_time_gate": false,
       "price_agrees": true
     },
     {
       "symbol": "sh688102",
-      "tencent_time": "2026-11-30T16:14:59+08:00",
-      "sina_ticktime": "15:34:58",
+      "tencent_time": "2026-12-03T16:14:57+08:00",
+      "sina_ticktime": "15:34:59",
       "same_time_gate": false,
       "price_agrees": true
     },
     {
-      "symbol": "sh688485",
-      "tencent_time": "2026-11-30T16:14:37+08:00",
-      "sina_ticktime": "15:34:58",
+      "symbol": "sh600930",
+      "tencent_time": "2026-12-03T16:14:52+08:00",
+      "sina_ticktime": "15:34:59",
       "same_time_gate": false,
       "price_agrees": true
     },
     {
-      "symbol": "sz300044",
-      "tencent_time": "2026-11-30T16:14:36+08:00",
-      "sina_ticktime": "15:35:30",
+      "symbol": "sh603609",
+      "tencent_time": "2026-12-03T16:14:55+08:00",
+      "sina_ticktime": "15:00:00",
       "same_time_gate": false,
       "price_agrees": true
     },
     {
-      "symbol": "sz300388",
-      "tencent_time": "2026-11-30T16:14:30+08:00",
-      "sina_ticktime": "15:35:30",
+      "symbol": "sh600007",
+      "tencent_time": "2026-12-03T16:14:53+08:00",
+      "sina_ticktime": "15:00:01",
       "same_time_gate": false,
       "price_agrees": true
     },
     {
-      "symbol": "sz300682",
-      "tencent_time": "2026-11-30T16:14:30+08:00",
-      "sina_ticktime": "15:35:30",
+      "symbol": "sh600662",
+      "tencent_time": "2026-12-03T16:14:49+08:00",
+      "sina_ticktime": "15:00:01",
       "same_time_gate": false,
       "price_agrees": true
     },
     {
-      "symbol": "sz000006",
-      "tencent_time": "2026-11-30T16:14:30+08:00",
-      "sina_ticktime": "15:35:30",
+      "symbol": "sh600155",
+      "tencent_time": "2026-12-03T16:14:53+08:00",
+      "sina_ticktime": "15:34:59",
       "same_time_gate": false,
       "price_agrees": true
     },
     {
-      "symbol": "sz002056",
-      "tencent_time": "2026-11-30T16:14:48+08:00",
-      "sina_ticktime": "15:35:30",
+      "symbol": "sh603867",
+      "tencent_time": "2026-12-03T16:14:42+08:00",
+      "sina_ticktime": "15:34:59",
       "same_time_gate": false,
       "price_agrees": true
     },
     {
-      "symbol": "sz301213",
-      "tencent_time": "2026-11-30T16:14:30+08:00",
-      "sina_ticktime": "15:35:30",
+      "symbol": "sh688681",
+      "tencent_time": "2026-12-03T16:14:38+08:00",
+      "sina_ticktime": "15:00:01",
       "same_time_gate": false,
       "price_agrees": true
     },
     {
-      "symbol": "sz000727",
-      "tencent_time": "2026-11-30T16:15:00+08:00",
-      "sina_ticktime": "15:35:00",
+      "symbol": "sh688171",
+      "tencent_time": "2026-12-03T16:14:41+08:00",
+      "sina_ticktime": "15:00:02",
       "same_time_gate": false,
       "price_agrees": true
     },
     {
-      "symbol": "sz000859",
-      "tencent_time": "2026-11-30T16:15:00+08:00",
-      "sina_ticktime": "15:35:00",
-      "same_time_gate": false,
-      "price_agrees": true
-    },
-    {
-      "symbol": "sz300980",
-      "tencent_time": "2026-11-30T16:14:45+08:00",
+      "symbol": "sz300703",
+      "tencent_time": "2026-12-03T16:14:45+08:00",
       "sina_ticktime": "15:35:45",
       "same_time_gate": false,
       "price_agrees": true
     },
     {
-      "symbol": "sz300663",
-      "tencent_time": "2026-11-30T16:14:45+08:00",
+      "symbol": "sz301015",
+      "tencent_time": "2026-12-03T16:14:45+08:00",
+      "sina_ticktime": "15:35:15",
+      "same_time_gate": false,
+      "price_agrees": true
+    },
+    {
+      "symbol": "sz002249",
+      "tencent_time": "2026-12-03T16:14:15+08:00",
+      "sina_ticktime": "15:35:15",
+      "same_time_gate": false,
+      "price_agrees": true
+    },
+    {
+      "symbol": "sz300888",
+      "tencent_time": "2026-12-03T16:14:48+08:00",
+      "sina_ticktime": "15:35:15",
+      "same_time_gate": false,
+      "price_agrees": true
+    },
+    {
+      "symbol": "sz002170",
+      "tencent_time": "2026-12-03T16:15:00+08:00",
+      "sina_ticktime": "15:36:00",
+      "same_time_gate": false,
+      "price_agrees": true
+    },
+    {
+      "symbol": "sz002106",
+      "tencent_time": "2026-12-03T16:15:00+08:00",
+      "sina_ticktime": "15:36:00",
+      "same_time_gate": false,
+      "price_agrees": true
+    },
+    {
+      "symbol": "sz300633",
+      "tencent_time": "2026-12-03T16:14:30+08:00",
+      "sina_ticktime": "15:35:30",
+      "same_time_gate": false,
+      "price_agrees": true
+    },
+    {
+      "symbol": "sz300081",
+      "tencent_time": "2026-12-03T16:14:45+08:00",
+      "sina_ticktime": "15:35:15",
+      "same_time_gate": false,
+      "price_agrees": true
+    },
+    {
+      "symbol": "sz300837",
+      "tencent_time": "2026-12-03T16:14:45+08:00",
       "sina_ticktime": "15:35:45",
+      "same_time_gate": false,
+      "price_agrees": true
+    },
+    {
+      "symbol": "sz300641",
+      "tencent_time": "2026-12-03T16:14:30+08:00",
+      "sina_ticktime": "15:35:30",
       "same_time_gate": false,
       "price_agrees": true
     }
   ],
   "security_dates_from_samples": [
-    "2026-11-30"
+    "2026-12-03"
   ],
   "complete_pagination": true,
   "stock_pick_gate": "VERIFIED_CLOSED_DATASET",
   "point_in_time_note": "Consumer must verify dataset security date and cutoff; retrieval time is not trade time.",
   "frozen_verification": {
-    "checked_at_beijing": "2026-11-30T21:09:56.306360+08:00",
+    "checked_at_beijing": "2026-12-03T16:47:28.794656+08:00",
     "cutoff_hhmm": "1500",
-    "security_date": "20261130",
+    "security_date": "20261203",
     "sample_count": 20,
     "passed_count": 20,
     "checks": [
       {
         "passed": true,
-        "security_date": "20261130",
+        "security_date": "20261203",
         "cutoff_hhmm": "1500",
-        "cutoff_price": 6.37,
-        "sina_price": 6.37,
-        "tencent_snapshot_price": 6.37,
+        "cutoff_price": 21.23,
+        "sina_price": 21.23,
+        "tencent_snapshot_price": 21.23,
         "minute_price_agrees": true,
-        "daily_close": 6.37,
+        "daily_close": 21.23,
         "daily_close_checked": true,
         "daily_close_agrees": true,
-        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh600133&_ts=1796044192826",
-        "symbol": "sh600133",
-        "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sh600133,day,,,5,qfq",
-        "tencent_snapshot_update_time": "2026-11-30T16:14:58+08:00"
+        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh600007&_ts=1796287644918",
+        "symbol": "sh600007",
+        "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sh600007,day,,,5,qfq",
+        "tencent_snapshot_update_time": "2026-12-03T16:14:53+08:00"
       },
       {
         "passed": true,
-        "security_date": "20261130",
+        "security_date": "20261203",
         "cutoff_hhmm": "1500",
-        "cutoff_price": 10.47,
-        "sina_price": 10.47,
-        "tencent_snapshot_price": 10.47,
+        "cutoff_price": 4.94,
+        "sina_price": 4.94,
+        "tencent_snapshot_price": 4.94,
         "minute_price_agrees": true,
-        "daily_close": 10.47,
+        "daily_close": 4.94,
         "daily_close_checked": true,
         "daily_close_agrees": true,
-        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh600449&_ts=1796044192826",
-        "symbol": "sh600449",
-        "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sh600449,day,,,5,qfq",
-        "tencent_snapshot_update_time": "2026-11-30T16:14:59+08:00"
+        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh600155&_ts=1796287644918",
+        "symbol": "sh600155",
+        "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sh600155,day,,,5,qfq",
+        "tencent_snapshot_update_time": "2026-12-03T16:14:53+08:00"
       },
       {
         "passed": true,
-        "security_date": "20261130",
+        "security_date": "20261203",
         "cutoff_hhmm": "1500",
-        "cutoff_price": 5.86,
-        "sina_price": 5.86,
-        "tencent_snapshot_price": 5.86,
+        "cutoff_price": 4.04,
+        "sina_price": 4.04,
+        "tencent_snapshot_price": 4.04,
         "minute_price_agrees": true,
-        "daily_close": 5.86,
+        "daily_close": 4.04,
         "daily_close_checked": true,
         "daily_close_agrees": true,
-        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh600746&_ts=1796044192827",
-        "symbol": "sh600746",
-        "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sh600746,day,,,5,qfq",
-        "tencent_snapshot_update_time": "2026-11-30T16:15:00+08:00"
+        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh600662&_ts=1796287644918",
+        "symbol": "sh600662",
+        "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sh600662,day,,,5,qfq",
+        "tencent_snapshot_update_time": "2026-12-03T16:14:49+08:00"
       },
       {
         "passed": true,
-        "security_date": "20261130",
+        "security_date": "20261203",
         "cutoff_hhmm": "1500",
-        "cutoff_price": 6.68,
-        "sina_price": 6.68,
-        "tencent_snapshot_price": 6.68,
+        "cutoff_price": 4.05,
+        "sina_price": 4.05,
+        "tencent_snapshot_price": 4.05,
         "minute_price_agrees": true,
-        "daily_close": 6.68,
+        "daily_close": 4.05,
         "daily_close_checked": true,
         "daily_close_agrees": true,
-        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh600818&_ts=1796044192826",
-        "symbol": "sh600818",
-        "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sh600818,day,,,5,qfq",
-        "tencent_snapshot_update_time": "2026-11-30T16:15:00+08:00"
+        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh600930&_ts=1796287644917",
+        "symbol": "sh600930",
+        "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sh600930,day,,,5,qfq",
+        "tencent_snapshot_update_time": "2026-12-03T16:14:52+08:00"
       },
       {
         "passed": true,
-        "security_date": "20261130",
+        "security_date": "20261203",
         "cutoff_hhmm": "1500",
-        "cutoff_price": 25.37,
-        "sina_price": 25.37,
-        "tencent_snapshot_price": 25.37,
+        "cutoff_price": 6.03,
+        "sina_price": 6.03,
+        "tencent_snapshot_price": 6.03,
         "minute_price_agrees": true,
-        "daily_close": 25.37,
+        "daily_close": 6.03,
         "daily_close_checked": true,
         "daily_close_agrees": true,
-        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh688102&_ts=1796044193969",
+        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh603609&_ts=1796287644917",
+        "symbol": "sh603609",
+        "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sh603609,day,,,5,qfq",
+        "tencent_snapshot_update_time": "2026-12-03T16:14:55+08:00"
+      },
+      {
+        "passed": true,
+        "security_date": "20261203",
+        "cutoff_hhmm": "1500",
+        "cutoff_price": 24.64,
+        "sina_price": 24.64,
+        "tencent_snapshot_price": 24.64,
+        "minute_price_agrees": true,
+        "daily_close": 24.64,
+        "daily_close_checked": true,
+        "daily_close_agrees": true,
+        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh603867&_ts=1796287644918",
+        "symbol": "sh603867",
+        "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sh603867,day,,,5,qfq",
+        "tencent_snapshot_update_time": "2026-12-03T16:14:42+08:00"
+      },
+      {
+        "passed": true,
+        "security_date": "20261203",
+        "cutoff_hhmm": "1500",
+        "cutoff_price": 24.88,
+        "sina_price": 24.88,
+        "tencent_snapshot_price": 24.88,
+        "minute_price_agrees": true,
+        "daily_close": 24.88,
+        "daily_close_checked": true,
+        "daily_close_agrees": true,
+        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh688102&_ts=1796287644916",
         "symbol": "sh688102",
         "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sh688102,day,,,5,qfq",
-        "tencent_snapshot_update_time": "2026-11-30T16:14:59+08:00"
+        "tencent_snapshot_update_time": "2026-12-03T16:14:57+08:00"
       },
       {
         "passed": true,
-        "security_date": "20261130",
+        "security_date": "20261203",
         "cutoff_hhmm": "1500",
-        "cutoff_price": 19.78,
-        "sina_price": 19.78,
-        "tencent_snapshot_price": 19.78,
+        "cutoff_price": 25.06,
+        "sina_price": 25.06,
+        "tencent_snapshot_price": 25.06,
         "minute_price_agrees": true,
-        "daily_close": 19.78,
+        "daily_close": 25.06,
         "daily_close_checked": true,
         "daily_close_agrees": true,
-        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh688106&_ts=1796044192827",
-        "symbol": "sh688106",
-        "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sh688106,day,,,5,qfq",
-        "tencent_snapshot_update_time": "2026-11-30T16:14:38+08:00"
+        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh688171&_ts=1796287646194",
+        "symbol": "sh688171",
+        "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sh688171,day,,,5,qfq",
+        "tencent_snapshot_update_time": "2026-12-03T16:14:41+08:00"
       },
       {
         "passed": true,
-        "security_date": "20261130",
+        "security_date": "20261203",
         "cutoff_hhmm": "1500",
-        "cutoff_price": 30.99,
-        "sina_price": 30.99,
-        "tencent_snapshot_price": 30.99,
+        "cutoff_price": 12.76,
+        "sina_price": 12.76,
+        "tencent_snapshot_price": 12.76,
         "minute_price_agrees": true,
-        "daily_close": 30.99,
+        "daily_close": 12.76,
         "daily_close_checked": true,
         "daily_close_agrees": true,
-        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh688197&_ts=1796044192827",
-        "symbol": "sh688197",
-        "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sh688197,day,,,5,qfq",
-        "tencent_snapshot_update_time": "2026-11-30T16:14:38+08:00"
+        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh688681&_ts=1796287646192",
+        "symbol": "sh688681",
+        "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sh688681,day,,,5,qfq",
+        "tencent_snapshot_update_time": "2026-12-03T16:14:38+08:00"
       },
       {
         "passed": true,
-        "security_date": "20261130",
+        "security_date": "20261203",
         "cutoff_hhmm": "1500",
-        "cutoff_price": 45.01,
-        "sina_price": 45.01,
-        "tencent_snapshot_price": 45.01,
+        "cutoff_price": 34.79,
+        "sina_price": 34.79,
+        "tencent_snapshot_price": 34.79,
         "minute_price_agrees": true,
-        "daily_close": 45.01,
+        "daily_close": 34.79,
         "daily_close_checked": true,
         "daily_close_agrees": true,
-        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh688275&_ts=1796044192828",
-        "symbol": "sh688275",
-        "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sh688275,day,,,5,qfq",
-        "tencent_snapshot_update_time": "2026-11-30T16:14:51+08:00"
+        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh688757&_ts=1796287644916",
+        "symbol": "sh688757",
+        "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sh688757,day,,,5,qfq",
+        "tencent_snapshot_update_time": "2026-12-03T16:14:57+08:00"
       },
       {
         "passed": true,
-        "security_date": "20261130",
+        "security_date": "20261203",
         "cutoff_hhmm": "1500",
-        "cutoff_price": 15.58,
-        "sina_price": 15.58,
-        "tencent_snapshot_price": 15.58,
+        "cutoff_price": 8.93,
+        "sina_price": 8.93,
+        "tencent_snapshot_price": 8.93,
         "minute_price_agrees": true,
-        "daily_close": 15.58,
+        "daily_close": 8.93,
         "daily_close_checked": true,
         "daily_close_agrees": true,
-        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh688329&_ts=1796044192827",
-        "symbol": "sh688329",
-        "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sh688329,day,,,5,qfq",
-        "tencent_snapshot_update_time": "2026-11-30T16:14:56+08:00"
+        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz002106&_ts=1796287646214",
+        "symbol": "sz002106",
+        "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sz002106,day,,,5,qfq",
+        "tencent_snapshot_update_time": "2026-12-03T16:15:00+08:00"
       },
       {
         "passed": true,
-        "security_date": "20261130",
+        "security_date": "20261203",
         "cutoff_hhmm": "1500",
-        "cutoff_price": 85.06,
-        "sina_price": 85.06,
-        "tencent_snapshot_price": 85.06,
+        "cutoff_price": 9.52,
+        "sina_price": 9.52,
+        "tencent_snapshot_price": 9.52,
         "minute_price_agrees": true,
-        "daily_close": 85.06,
+        "daily_close": 9.52,
         "daily_close_checked": true,
         "daily_close_agrees": true,
-        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh688485&_ts=1796044193977",
-        "symbol": "sh688485",
-        "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sh688485,day,,,5,qfq",
-        "tencent_snapshot_update_time": "2026-11-30T16:14:37+08:00"
+        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz002170&_ts=1796287646207",
+        "symbol": "sz002170",
+        "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sz002170,day,,,5,qfq",
+        "tencent_snapshot_update_time": "2026-12-03T16:15:00+08:00"
       },
       {
         "passed": true,
-        "security_date": "20261130",
+        "security_date": "20261203",
         "cutoff_hhmm": "1500",
-        "cutoff_price": 5.14,
-        "sina_price": 5.14,
-        "tencent_snapshot_price": 5.14,
+        "cutoff_price": 6.57,
+        "sina_price": 6.57,
+        "tencent_snapshot_price": 6.57,
         "minute_price_agrees": true,
-        "daily_close": 5.14,
+        "daily_close": 6.57,
         "daily_close_checked": true,
         "daily_close_agrees": true,
-        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz000006&_ts=1796044193996",
-        "symbol": "sz000006",
-        "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sz000006,day,,,5,qfq",
-        "tencent_snapshot_update_time": "2026-11-30T16:14:30+08:00"
+        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz002249&_ts=1796287646197",
+        "symbol": "sz002249",
+        "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sz002249,day,,,5,qfq",
+        "tencent_snapshot_update_time": "2026-12-03T16:14:15+08:00"
       },
       {
         "passed": true,
-        "security_date": "20261130",
+        "security_date": "20261203",
         "cutoff_hhmm": "1500",
-        "cutoff_price": 2.0,
-        "sina_price": 2.0,
-        "tencent_snapshot_price": 2.0,
+        "cutoff_price": 3.02,
+        "sina_price": 3.02,
+        "tencent_snapshot_price": 3.02,
         "minute_price_agrees": true,
-        "daily_close": 2.0,
+        "daily_close": 3.02,
         "daily_close_checked": true,
         "daily_close_agrees": true,
-        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz000727&_ts=1796044195110",
-        "symbol": "sz000727",
-        "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sz000727,day,,,5,qfq",
-        "tencent_snapshot_update_time": "2026-11-30T16:15:00+08:00"
+        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz300081&_ts=1796287647466",
+        "symbol": "sz300081",
+        "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sz300081,day,,,5,qfq",
+        "tencent_snapshot_update_time": "2026-12-03T16:14:45+08:00"
       },
       {
         "passed": true,
-        "security_date": "20261130",
+        "security_date": "20261203",
         "cutoff_hhmm": "1500",
-        "cutoff_price": 8.16,
-        "sina_price": 8.16,
-        "tencent_snapshot_price": 8.16,
+        "cutoff_price": 18.13,
+        "sina_price": 18.13,
+        "tencent_snapshot_price": 18.13,
         "minute_price_agrees": true,
-        "daily_close": 8.16,
+        "daily_close": 18.13,
         "daily_close_checked": true,
         "daily_close_agrees": true,
-        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz000859&_ts=1796044195123",
-        "symbol": "sz000859",
-        "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sz000859,day,,,5,qfq",
-        "tencent_snapshot_update_time": "2026-11-30T16:15:00+08:00"
+        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz300633&_ts=1796287647459",
+        "symbol": "sz300633",
+        "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sz300633,day,,,5,qfq",
+        "tencent_snapshot_update_time": "2026-12-03T16:14:30+08:00"
       },
       {
         "passed": true,
-        "security_date": "20261130",
+        "security_date": "20261203",
         "cutoff_hhmm": "1500",
-        "cutoff_price": 15.52,
-        "sina_price": 15.52,
-        "tencent_snapshot_price": 15.52,
+        "cutoff_price": 13.42,
+        "sina_price": 13.42,
+        "tencent_snapshot_price": 13.42,
         "minute_price_agrees": true,
-        "daily_close": 15.52,
+        "daily_close": 13.42,
         "daily_close_checked": true,
         "daily_close_agrees": true,
-        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz002056&_ts=1796044194001",
-        "symbol": "sz002056",
-        "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sz002056,day,,,5,qfq",
-        "tencent_snapshot_update_time": "2026-11-30T16:14:48+08:00"
+        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz300641&_ts=1796287647486",
+        "symbol": "sz300641",
+        "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sz300641,day,,,5,qfq",
+        "tencent_snapshot_update_time": "2026-12-03T16:14:30+08:00"
       },
       {
         "passed": true,
-        "security_date": "20261130",
+        "security_date": "20261203",
         "cutoff_hhmm": "1500",
-        "cutoff_price": 2.8,
-        "sina_price": 2.8,
-        "tencent_snapshot_price": 2.8,
+        "cutoff_price": 15.19,
+        "sina_price": 15.19,
+        "tencent_snapshot_price": 15.19,
         "minute_price_agrees": true,
-        "daily_close": 2.8,
+        "daily_close": 15.19,
         "daily_close_checked": true,
         "daily_close_agrees": true,
-        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz300044&_ts=1796044193977",
-        "symbol": "sz300044",
-        "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sz300044,day,,,5,qfq",
-        "tencent_snapshot_update_time": "2026-11-30T16:14:36+08:00"
+        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz300703&_ts=1796287646195",
+        "symbol": "sz300703",
+        "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sz300703,day,,,5,qfq",
+        "tencent_snapshot_update_time": "2026-12-03T16:14:45+08:00"
       },
       {
         "passed": true,
-        "security_date": "20261130",
+        "security_date": "20261203",
         "cutoff_hhmm": "1500",
-        "cutoff_price": 5.95,
-        "sina_price": 5.95,
-        "tencent_snapshot_price": 5.95,
+        "cutoff_price": 17.61,
+        "sina_price": 17.61,
+        "tencent_snapshot_price": 17.61,
         "minute_price_agrees": true,
-        "daily_close": 5.95,
+        "daily_close": 17.61,
         "daily_close_checked": true,
         "daily_close_agrees": true,
-        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz300388&_ts=1796044193991",
-        "symbol": "sz300388",
-        "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sz300388,day,,,5,qfq",
-        "tencent_snapshot_update_time": "2026-11-30T16:14:30+08:00"
+        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz300837&_ts=1796287647482",
+        "symbol": "sz300837",
+        "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sz300837,day,,,5,qfq",
+        "tencent_snapshot_update_time": "2026-12-03T16:14:45+08:00"
       },
       {
         "passed": true,
-        "security_date": "20261130",
+        "security_date": "20261203",
         "cutoff_hhmm": "1500",
-        "cutoff_price": 7.97,
-        "sina_price": 7.97,
-        "tencent_snapshot_price": 7.97,
+        "cutoff_price": 28.18,
+        "sina_price": 28.18,
+        "tencent_snapshot_price": 28.18,
         "minute_price_agrees": true,
-        "daily_close": 7.97,
+        "daily_close": 28.18,
         "daily_close_checked": true,
         "daily_close_agrees": true,
-        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz300663&_ts=1796044195153",
-        "symbol": "sz300663",
-        "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sz300663,day,,,5,qfq",
-        "tencent_snapshot_update_time": "2026-11-30T16:14:45+08:00"
+        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz300888&_ts=1796287646200",
+        "symbol": "sz300888",
+        "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sz300888,day,,,5,qfq",
+        "tencent_snapshot_update_time": "2026-12-03T16:14:48+08:00"
       },
       {
         "passed": true,
-        "security_date": "20261130",
+        "security_date": "20261203",
         "cutoff_hhmm": "1500",
-        "cutoff_price": 8.09,
-        "sina_price": 8.09,
-        "tencent_snapshot_price": 8.09,
+        "cutoff_price": 26.36,
+        "sina_price": 26.36,
+        "tencent_snapshot_price": 26.36,
         "minute_price_agrees": true,
-        "daily_close": 8.09,
+        "daily_close": 26.36,
         "daily_close_checked": true,
         "daily_close_agrees": true,
-        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz300682&_ts=1796044193993",
-        "symbol": "sz300682",
-        "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sz300682,day,,,5,qfq",
-        "tencent_snapshot_update_time": "2026-11-30T16:14:30+08:00"
-      },
-      {
-        "passed": true,
-        "security_date": "20261130",
-        "cutoff_hhmm": "1500",
-        "cutoff_price": 14.75,
-        "sina_price": 14.75,
-        "tencent_snapshot_price": 14.75,
-        "minute_price_agrees": true,
-        "daily_close": 14.75,
-        "daily_close_checked": true,
-        "daily_close_agrees": true,
-        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz300980&_ts=1796044195151",
-        "symbol": "sz300980",
-        "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sz300980,day,,,5,qfq",
-        "tencent_snapshot_update_time": "2026-11-30T16:14:45+08:00"
-      },
-      {
-        "passed": true,
-        "security_date": "20261130",
-        "cutoff_hhmm": "1500",
-        "cutoff_price": 34.78,
-        "sina_price": 34.78,
-        "tencent_snapshot_price": 34.78,
-        "minute_price_agrees": true,
-        "daily_close": 34.78,
-        "daily_close_checked": true,
-        "daily_close_agrees": true,
-        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz301213&_ts=1796044194002",
-        "symbol": "sz301213",
-        "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sz301213,day,,,5,qfq",
-        "tencent_snapshot_update_time": "2026-11-30T16:14:30+08:00"
+        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz301015&_ts=1796287646196",
+        "symbol": "sz301015",
+        "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sz301015,day,,,5,qfq",
+        "tencent_snapshot_update_time": "2026-12-03T16:14:45+08:00"
       }
     ],
     "state": "PASS",
@@ -572,283 +572,283 @@
   },
   "market_breadth": {
     "scope": "sh_a+sz_a",
-    "valid_returns": 5223,
-    "advancing": 4604,
-    "declining": 521,
-    "unchanged": 98,
-    "median_change_pct": 2.838,
-    "amount_sum_raw_CNY": 2322885091041.0
+    "valid_returns": 5224,
+    "advancing": 3367,
+    "declining": 1690,
+    "unchanged": 167,
+    "median_change_pct": 0.6094999999999999,
+    "amount_sum_raw_CNY": 1627865243015.0
   },
   "raw_shards": [
     {
       "path": "data/universe_pages/sh_a_001.json",
       "count": 100,
-      "sha256": "5b98cf2616405554be193a8f0509a79ac54e7c3929cd38d818a99ad7a62bff21"
+      "sha256": "2a1f1c02469b1306e27fdc3e37b77877ecfa1b1d1aedb0fedff3a047a9f12a17"
     },
     {
       "path": "data/universe_pages/sh_a_002.json",
       "count": 100,
-      "sha256": "316144922f7645ce0ae2ad7f786eefcdd555f3e463572426a5109b8cd6c4f700"
+      "sha256": "576fba2784899c7353732250ef7566322f283edccd49459369722f83050aad7a"
     },
     {
       "path": "data/universe_pages/sh_a_003.json",
       "count": 100,
-      "sha256": "1cb6a2c11e07f82ffd841ceabad97cb27ab0acefa773262bac73df80500ae1ee"
+      "sha256": "7f7deb26aaa37b3a85b897942b2e3992c5ae74f0270fd8a2f2d8bff159e65e90"
     },
     {
       "path": "data/universe_pages/sh_a_004.json",
       "count": 100,
-      "sha256": "b8c9862db6aa6b437504b3cf9fb46fb3750b7ce62d5daf95fbdeafe40b8d2438"
+      "sha256": "c53aed866eaa7b146bd737dcba236d6140b2540f08aa2f68cd564effe2dedd17"
     },
     {
       "path": "data/universe_pages/sh_a_005.json",
       "count": 100,
-      "sha256": "b392ca53c35bcf297dadcd3ee9be5fae0e473e61101c24786562f57166ac81e7"
+      "sha256": "4954828217c32776fadb6596a0a1dc2aee5e0294a5639bd08b7c0fc9c0a7ee5e"
     },
     {
       "path": "data/universe_pages/sh_a_006.json",
       "count": 100,
-      "sha256": "b2d87697a9bd4eeceb460b78bf02d68fe62d1e6f27fde6110d4d9fcc81cea7c9"
+      "sha256": "ea20ac858835dd24bcd5a0c3652736277c15e5d3ba8cc7db2accd13a4b282f01"
     },
     {
       "path": "data/universe_pages/sh_a_007.json",
       "count": 100,
-      "sha256": "78e720cdd83d22a2eff21c43b02c25f31c6fd8f88bd979470ef3c7fd24308de3"
+      "sha256": "e306323f9a69d56d69e267dbc956bdc041d7cefe71f3f36197fb33992d47be8d"
     },
     {
       "path": "data/universe_pages/sh_a_008.json",
       "count": 100,
-      "sha256": "7ece4b12e22cc924bd69de053aaf9b8f5d237960cf4e6717f44a5d4af819184a"
+      "sha256": "0b0a2ef3591e6910b1ddc5a281559a05db4a66ed290376fc845a2b696367a3e7"
     },
     {
       "path": "data/universe_pages/sh_a_009.json",
       "count": 100,
-      "sha256": "3badee412ef88abe9b0ed10f05d54c2bb38b8b02a155c98d274aee2657dc714d"
+      "sha256": "d114831c7076d6c6ac9e9e9ee6f3653d9e5f756ecc6c19a8db1b2c6db1769d2d"
     },
     {
       "path": "data/universe_pages/sh_a_010.json",
       "count": 100,
-      "sha256": "0469f191dec702a4110af3b52506052fd3af43726f61e9bc78937088e745638c"
+      "sha256": "6f4fee02f1a88c286d588900091af540ef319f836e5f4230c2779a063b9837d4"
     },
     {
       "path": "data/universe_pages/sh_a_011.json",
       "count": 100,
-      "sha256": "142cfb98d63c412716ac59c606a0d01da6158d8ad7f5889a740931e57ee31583"
+      "sha256": "2ab0d0a965a8e9d405d4f105e448dd32af4a441fa1db9cc9ebcfef0a9044ff53"
     },
     {
       "path": "data/universe_pages/sh_a_012.json",
       "count": 100,
-      "sha256": "2db5749baeabf6e3c7237ad1e3c8ee9fd57b74ee1cb0e7ba6fabb207aac50ad6"
+      "sha256": "1a81c98ca0d243c2797a5dfc89a435ee1154491bbf2d00269e5d94c4c77c78c3"
     },
     {
       "path": "data/universe_pages/sh_a_013.json",
       "count": 100,
-      "sha256": "b1565aa13b8e66d3751436664cf63a448e36ba2de57fecd62cffd83dcccd5876"
+      "sha256": "e8ea5739a1bedaafa9e2817a6617913538e979a53245e7201b5f2ecbd5b72f85"
     },
     {
       "path": "data/universe_pages/sh_a_014.json",
       "count": 100,
-      "sha256": "4f7123a0dd77f90d60f9088c72f8a20e7f7e18c066cce2664b986cb8a79155d9"
+      "sha256": "9d6cc4158eca9c9501dbd54c3fd25319589ed770cd69801ca1dea3ba867f18d6"
     },
     {
       "path": "data/universe_pages/sh_a_015.json",
       "count": 100,
-      "sha256": "ba59df98282d2275b31f3e3cfada2d77f5c84f8add6e8d9df89a1d6f98a8b222"
+      "sha256": "d65eab159341ebca0223a40ad08fa947e98c42a53adeaf974cc66bd89da59844"
     },
     {
       "path": "data/universe_pages/sh_a_016.json",
       "count": 100,
-      "sha256": "136275aa079477e56b614c75a3780f7dac761563187125a8df26bf5a9f60689c"
+      "sha256": "beec54fa0c22398418076fc28c4b8f1079dffb0b67926d9b3ec7b12c91bdfa20"
     },
     {
       "path": "data/universe_pages/sh_a_017.json",
       "count": 100,
-      "sha256": "40c65c7500c9e78dd334e3e69efc1baf0e7a97bfc026041133de48945edf6ee9"
+      "sha256": "1f23de2fa044fe9fc4ece7d2e14f748a54e7860e4090ca48ded9d1a28c0f5a28"
     },
     {
       "path": "data/universe_pages/sh_a_018.json",
       "count": 100,
-      "sha256": "c61d0d70e825fb9bb773143cda227999941ded95d884c98fce7b548ac2976fcd"
+      "sha256": "2cc985c16bff0e2227a7f3e3186cf8973381c77b0e8403935a7e84b10dcad2bd"
     },
     {
       "path": "data/universe_pages/sh_a_019.json",
       "count": 100,
-      "sha256": "cf1dfbcf5a96eafa33cd94a153f4121be8f04f2cafed142a93f2aafffaa6b72e"
+      "sha256": "71d6c7cf092e680ae3ace255631339821072e6c1d6c1dc70828530fb84fc14f4"
     },
     {
       "path": "data/universe_pages/sh_a_020.json",
       "count": 100,
-      "sha256": "15f4b059a33e6a26dd04ff7da6de556ca700c9c512fa5ca2ee2558f774add1c5"
+      "sha256": "5c0915190c7867cb8b67da1c8b45bc3741f6ed48263aedccbd8db3d7b308bd58"
     },
     {
       "path": "data/universe_pages/sh_a_021.json",
       "count": 100,
-      "sha256": "da8e9040f601c9f2da34d97931d5f1de9d8e9382ba2345a7a7f2e798c42ff291"
+      "sha256": "a406a508d1754735cc71794a86be7d88cbd690a49e0ce4c2cc9976131c19d9f3"
     },
     {
       "path": "data/universe_pages/sh_a_022.json",
       "count": 100,
-      "sha256": "e26bbba215e86aeeac623776a45cfcfd0f5d027cce6506b90b4ec9e77ec44db0"
+      "sha256": "7be50d3f0026c1f33b1e2b3539d6638b67b909e3b7b6971fc21284079b8c0aee"
     },
     {
       "path": "data/universe_pages/sh_a_023.json",
       "count": 100,
-      "sha256": "4e0a2215071e1d4003f73b546b98b614c1ac60a624fbd1f8876debd2e6297b5c"
+      "sha256": "2fa801e35937069ea053e24a1de56b2fee88bc8b284a88561af3d9e888e2992c"
     },
     {
       "path": "data/universe_pages/sh_a_024.json",
-      "count": 18,
-      "sha256": "26be98dbfa38e7029eb2efbd30be5b6debd426c77f89f3e7a6f203f3625f0304"
+      "count": 19,
+      "sha256": "8f65c11d9e0a10431b98b26988a30cbec852f78f627b3b5011fe2644201d7aac"
     },
     {
       "path": "data/universe_pages/sz_a_001.json",
       "count": 100,
-      "sha256": "f513f17bb73f48b5b4e9e07f5f3d984fe61e40f2cb3ab4169114b7a09033988b"
+      "sha256": "c8647fde69e3247716985499bace6659cef3afdd561bf555c1252b4ff3f316c6"
     },
     {
       "path": "data/universe_pages/sz_a_002.json",
       "count": 100,
-      "sha256": "adc9102746ecdfa23cfa6a76f43c496ff56a330f298815cdaccdf2bf61f7fce9"
+      "sha256": "09cc1e3c4497c541f29a1665f4a579205426e91d8849885e0586d9814b26ea04"
     },
     {
       "path": "data/universe_pages/sz_a_003.json",
       "count": 100,
-      "sha256": "75b1598121fa48ad20488c6c86694fd52d2bdac496c1ee74a2559a164409256c"
+      "sha256": "919f1a1d83f488cf633df1b19df0342f583d3703cfcd707617401291f3ffe4ec"
     },
     {
       "path": "data/universe_pages/sz_a_004.json",
       "count": 100,
-      "sha256": "5686b374ad8f67d97c890a2b8ae72cc9e3be90c8fd0b429d492d81f25c7323e0"
+      "sha256": "6596bd63bf7c55b6b79f8e8cbdf60d396229c02b1984e0684b14916a798c3350"
     },
     {
       "path": "data/universe_pages/sz_a_005.json",
       "count": 100,
-      "sha256": "a3822b8654d55eb30af523e73a51698c732b7e83e7ddbd5cfd6f52636ae24260"
+      "sha256": "4d5c1ab136ce76994223f8cd8aaa0bff2bb27b8fb09fd0b232a3de27a9415ed7"
     },
     {
       "path": "data/universe_pages/sz_a_006.json",
       "count": 100,
-      "sha256": "232de8602f4f23e3f3f3de0ad830b06fee7d237bfecb5384d570a30fc635e5bb"
+      "sha256": "3298c5966382559b0b55bc435af845bb818c76d4e7482a9c4e4735c2083ed7a3"
     },
     {
       "path": "data/universe_pages/sz_a_007.json",
       "count": 100,
-      "sha256": "29ddd46a9985486e8ca3442ea4b52794b27f0e0adb86b2f396535a86c6ee9510"
+      "sha256": "0258344c6ed35ee3f2b3e45953f6bd2b5bd77d59931a33bea18f351a708c600e"
     },
     {
       "path": "data/universe_pages/sz_a_008.json",
       "count": 100,
-      "sha256": "22ec5e63ca3e30f3d5e5ce0cc4df55b584c3dc2a3432df2303fa9ea52406a158"
+      "sha256": "4450af1f49bfc758068a4645711b2ed579c1db0c5dc316c5d582d17f2b25994e"
     },
     {
       "path": "data/universe_pages/sz_a_009.json",
       "count": 100,
-      "sha256": "53da422a67ee7925ab01e23e8fea1880ee004c9bceec12307c9bbc9b7e7255c6"
+      "sha256": "fd3511c49530e7c74e084679c50e350cea16fdad05bba6bcb45c7dd253f41d53"
     },
     {
       "path": "data/universe_pages/sz_a_010.json",
       "count": 100,
-      "sha256": "9a6dbb3032cf89455dc9ee669ec2e282bbeacad1fa152a3f529681faa96fe98e"
+      "sha256": "0f8336e4780d00a37bbdbe1595a6077f7491a429ebd6454edc5cb20be91b3840"
     },
     {
       "path": "data/universe_pages/sz_a_011.json",
       "count": 100,
-      "sha256": "7f156b8279a7cba42134ee2aa04d40381d99e37cdc2134afedf5f8dd7c6ee898"
+      "sha256": "a9e7ab2299396a77903193d9043efc73fe4018e07741ccb14db2634e7d77e8aa"
     },
     {
       "path": "data/universe_pages/sz_a_012.json",
       "count": 100,
-      "sha256": "7fc9f1db8c5794aa078f7eebc07b5e099ce081be06a24ef9841cc3621516666a"
+      "sha256": "e0c4f32a2ca69167a430060c8ecf7d228786c2e548f15b60132d3c774a619874"
     },
     {
       "path": "data/universe_pages/sz_a_013.json",
       "count": 100,
-      "sha256": "c4a0ccce03eba4f45fa9423c63e1bf73dc1cbdb3bdece5c9757a34d220456f6b"
+      "sha256": "b02c5fd74fa24dcb9b1e170680dbf20923b037dcb2bfa15e2c6c8a92261a64c8"
     },
     {
       "path": "data/universe_pages/sz_a_014.json",
       "count": 100,
-      "sha256": "5b9553fb282949f6bc4fa687f5ddfcf0c2c02bb0318ff7c24727ae7d3a676f6c"
+      "sha256": "bc64536bea2a083345af1496633af90624a8367a2c7bbf9453e103037081835d"
     },
     {
       "path": "data/universe_pages/sz_a_015.json",
       "count": 100,
-      "sha256": "321e85b5f6741d0b327de051b2ca7318473fa7cfa301d961e0a25fe8f43a3270"
+      "sha256": "2890aef0df0989dd1b26f4563e5bedc95e1532125873f2bcaf674de3c224df23"
     },
     {
       "path": "data/universe_pages/sz_a_016.json",
       "count": 100,
-      "sha256": "d0674d8c1a11637b2d623adc87c797f396ad3491d3aca371a224170ed5908474"
+      "sha256": "4eec4ec2b245900befa7b79b0a4f489b8e9c52a2c3955bbc9d7e5aee1d9727e9"
     },
     {
       "path": "data/universe_pages/sz_a_017.json",
       "count": 100,
-      "sha256": "37e8a1a9de0d876cb1f0fce6696b4f8d80af7a15d551b0bfec249642ea9b952a"
+      "sha256": "4b3412c80af734da95d67a2cba35e9db546a151e2378d7096ed77cef6c76735b"
     },
     {
       "path": "data/universe_pages/sz_a_018.json",
       "count": 100,
-      "sha256": "3ca459b9d1b93ebe0ad3c603e3156984095cdf33f7b17ac26b6fe8e64e261fda"
+      "sha256": "9d13187e0ca2f5d0ddeb2e44a59207069a205ad6fa6b23ad7e64463a025a7b1d"
     },
     {
       "path": "data/universe_pages/sz_a_019.json",
       "count": 100,
-      "sha256": "95dcf034b0f9ba39b81779666c27f97341553684e784c9e5d5e77abb8186b7d6"
+      "sha256": "52667fd5b2a6ad201edbbaf7835647d5a857684a6de3525b5ed0faa5df2aea45"
     },
     {
       "path": "data/universe_pages/sz_a_020.json",
       "count": 100,
-      "sha256": "ef7bb625712502352fe317ebf0be886c66ee144841125773532df687501b86a5"
+      "sha256": "7efb2b4c8b7409adf3a4a25f72706bf4776f82d4b5dd36541ab8107795feb4a6"
     },
     {
       "path": "data/universe_pages/sz_a_021.json",
       "count": 100,
-      "sha256": "c6ba3387c74798591902f601b6f3436d19347e4ff0561941e1bff79f10653c1c"
+      "sha256": "6caa077ddfd9f0eaf6ca8c84f7cedd3e3a720499fe258d03180e5930fa0b1ec1"
     },
     {
       "path": "data/universe_pages/sz_a_022.json",
       "count": 100,
-      "sha256": "efd4d18847e2de9d3371958b82c9b0b30bfd834a7056a4ca8e1736a40056e587"
+      "sha256": "95925945cb14367eaeb0abbe004e2c5e014b648a4b543c4a51ab83d3df57963c"
     },
     {
       "path": "data/universe_pages/sz_a_023.json",
       "count": 100,
-      "sha256": "8303c453d7e11e6ccf458db1dae59ef5454b248747fde499b4a72ffba07f16ea"
+      "sha256": "936884f4040a0265ba52e720085e4f238afeb50070e15c46a1b00427aeca1afc"
     },
     {
       "path": "data/universe_pages/sz_a_024.json",
       "count": 100,
-      "sha256": "6be3a04273dd23236a3a3514305df6e028361f8a91ca941857e4f3e91ea83c52"
+      "sha256": "52a27182636f9cb559bea2792c5325a0854f5ff3ac37bd74b6a05a8f156c94b8"
     },
     {
       "path": "data/universe_pages/sz_a_025.json",
       "count": 100,
-      "sha256": "d02def95ed2a25b2f06ee43a6ffd7130e6938e3b074ff46085b42ad4897511b7"
+      "sha256": "45e7a03d31ff6851178ee1e5faa0a21e00d116b725d53a259a3831685a1c8c15"
     },
     {
       "path": "data/universe_pages/sz_a_026.json",
       "count": 100,
-      "sha256": "cb5a5051eced82095c5a02b66222734b4d825deb110028c594d50829f7c76bbe"
+      "sha256": "6c7c3ddac984a308897f5e0ae5c8859b68600091424cd3653bd52b2ee82c4cbb"
     },
     {
       "path": "data/universe_pages/sz_a_027.json",
       "count": 100,
-      "sha256": "fe2ecdab8569734676b42da71034f328e11be32f9755fdc9b8f3c7a2e4dd884f"
+      "sha256": "3d9fb10459507a7fe4322ab6be9feb0870e970e0fefb22d15bf7c43920879b97"
     },
     {
       "path": "data/universe_pages/sz_a_028.json",
       "count": 100,
-      "sha256": "7b070d95b5f959ff49cff38a38bae36d03b1eb90fee3e60ceb3b0098f925e763"
+      "sha256": "e4a806c6bb7461277c4df402d4e7be0bcd5d1dbfaf2e1a5fb2e6cd9a8981b251"
     },
     {
       "path": "data/universe_pages/sz_a_029.json",
       "count": 100,
-      "sha256": "40fcfbdc5fa10ea8c46d0d9fd5611d8bb7b780faad93d8adc1b36b06e1b47600"
+      "sha256": "6015c18fffec54fec514e5a06e2d260afcca7e1957f79efa3c3451715d54bf15"
     },
     {
       "path": "data/universe_pages/sz_a_030.json",
       "count": 5,
-      "sha256": "964caade97f42e29eca15f2a04cc30c50541ec68e2f2cb0299c55815ce33c449"
+      "sha256": "1ed72b389c9def57af2ea95c3a259317fe475fe56b53a9148a436d12430cf8f7"
     }
   ],
   "no_future_data_permission": true
