@@ -1,0 +1,245 @@
+{
+  "record_type": "PREFREEZE_TECHNICAL_REVIEW",
+  "forecast_date": "2026-12-03",
+  "previous_session": "2026-12-02",
+  "sessions": [
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09"
+  ],
+  "verified_at": "2026-12-03T08:34:11+08:00",
+  "cutoff": "2026-12-03T08:50:00+08:00",
+  "cutoff_reached": false,
+  "not_a_final_0850_receipt": true,
+  "is_0850_live_prediction": false,
+  "source_repo_commit": "c8d4f432a1c2bbcd9f251096d91858be86120ac8",
+  "source_data_commit": "78dd5c0af7d68886a43318bc0972dcba5770f8f5",
+  "input_sha256": "307e3c0c7ddd154f8172a3b89bbaaa63dacdd32549a87f72b32e6afb48206e8f",
+  "ranker_version": "V8.0-bootstrap-1",
+  "producer_run_id": "20261203T050000",
+  "producer_generated_at": "2026-12-03T05:01:36.132604+08:00",
+  "coverage": {
+    "raw": 5224,
+    "sh_pages": 24,
+    "sz_pages": 30,
+    "missing_pages": 0,
+    "history": 5028,
+    "history_missing": 0,
+    "industry": "5012/5012",
+    "eligible": 3670,
+    "samples": "20/20"
+  },
+  "rank_status": "TECHNICAL_COMPLETE_PENDING_FINAL_FREEZE",
+  "ranking_full_readback": "SUCCESS",
+  "top20_readback_agreement": true,
+  "top5": [
+    {
+      "symbol": "sz002197",
+      "name": "证通电子",
+      "sector": "计算机",
+      "score": 88.39956391,
+      "features": {
+        "r5": 0.6115444617784711,
+        "r10": 0.6906710310965629,
+        "r20": 0.8713768115942031,
+        "breakout": 0.10010649627263035,
+        "close_pos": 1,
+        "volume_ratio": 1.6234819447093845,
+        "trend": 0.17696267696267687,
+        "above_ma10": true,
+        "overheat": 0.26197375615090224,
+        "sector": "计算机"
+      },
+      "penalty": 0,
+      "reference_raw_close": 10.33,
+      "catalyst_points": 0,
+      "earnings_points": 0,
+      "rank": 1
+    },
+    {
+      "symbol": "sz002579",
+      "name": "中京电子",
+      "sector": "电子",
+      "score": 88.10765876,
+      "features": {
+        "r5": 0.255331088664422,
+        "r10": 1.022603978300181,
+        "r20": 0.8564315352697096,
+        "breakout": 0.04532710280373853,
+        "close_pos": 1,
+        "volume_ratio": 1.9453387317826203,
+        "trend": 0.21389359539139274,
+        "above_ma10": true,
+        "overheat": 0.09895315727765067,
+        "sector": "电子"
+      },
+      "penalty": 0,
+      "reference_raw_close": 22.37,
+      "catalyst_points": 0,
+      "earnings_points": 0,
+      "rank": 2
+    },
+    {
+      "symbol": "sz300366",
+      "name": "创意信息",
+      "sector": "计算机",
+      "score": 88.01499046,
+      "features": {
+        "r5": 0.3314814814814815,
+        "r10": 0.473360655737705,
+        "r20": 0.6230248306997745,
+        "breakout": 0.2003338898163607,
+        "close_pos": 1,
+        "volume_ratio": 2.100666326699017,
+        "trend": 0.09225602528644794,
+        "above_ma10": true,
+        "overheat": 0.15041598842467,
+        "sector": "计算机"
+      },
+      "penalty": 0,
+      "reference_raw_close": 7.19,
+      "catalyst_points": 0,
+      "earnings_points": 0,
+      "rank": 3
+    },
+    {
+      "symbol": "sz300287",
+      "name": "飞利信",
+      "sector": "计算机",
+      "score": 87.8506405,
+      "features": {
+        "r5": 0.37391304347826093,
+        "r10": 0.31666666666666665,
+        "r20": 0.38596491228070184,
+        "breakout": 0.12589073634204273,
+        "close_pos": 1,
+        "volume_ratio": 2.049678560661735,
+        "trend": 0.07081366287142465,
+        "above_ma10": true,
+        "overheat": 0.0792531120331951,
+        "sector": "计算机"
+      },
+      "penalty": 0,
+      "reference_raw_close": 4.74,
+      "catalyst_points": 0,
+      "earnings_points": 0,
+      "rank": 4
+    },
+    {
+      "symbol": "sh600410",
+      "name": "华胜天成",
+      "sector": "计算机",
+      "score": 87.60943036,
+      "features": {
+        "r5": 0.4609374999999998,
+        "r10": 0.5564803804994054,
+        "r20": 1.2530120481927711,
+        "breakout": 0.09999999999999987,
+        "close_pos": 1,
+        "volume_ratio": 1.395654410809204,
+        "trend": 0.15704549426224723,
+        "above_ma10": true,
+        "overheat": 0.16802849519206578,
+        "sector": "计算机"
+      },
+      "penalty": 0,
+      "reference_raw_close": 26.18,
+      "catalyst_points": 0,
+      "earnings_points": 0,
+      "rank": 5
+    }
+  ],
+  "baseline20": {
+    "momentum20_top5": [
+      "sh600410",
+      "sz301391",
+      "sh688629",
+      "sh603324",
+      "sh688820"
+    ]
+  },
+  "market_score_preview": {
+    "factors": [
+      58,
+      68,
+      70,
+      69,
+      42
+    ],
+    "weights": [
+      0.2,
+      0.25,
+      0.2,
+      0.25,
+      0.1
+    ],
+    "weighted_sum": 64.05,
+    "score": 64,
+    "light": "YELLOW",
+    "evidence": [
+      "Indices +0.40/+0.55/+0.62%, turnover 1.8182 trillion CNY, contraction",
+      "3508 up /1540 down per Shanghai/Shenzhen public statistics",
+      "87 limit up /1 limit down",
+      "SW computer +3.83%, electronics +2.15%, communications +2.13%; narrow leadership",
+      "US Nasdaq -0.45%, Dow +0.63%, 10Y near 5.09%, Brent 95.43; Europe +1.1%"
+    ]
+  },
+  "market_score_formal": "UNVERIFIED",
+  "heat": "UNVERIFIED: full eligible heat universe, 20-session same-universe turnover, tails, full sector breadth missing",
+  "evidence_review": {
+    "status": "PARTIAL_PREFREEZE",
+    "positive_points_added": 0,
+    "notes": [
+      "002197 company denies Huawei Ascend/openEuler cooperation; compute revenue small; 5 consecutive limit-up sessions through Dec1; 61.15% 5d momentum and 26.2% MA10 deviation, no verified positive surprise",
+      "002579 technical PCB trend, specific new order unverified",
+      "300366 risk warning removed effective Dec2, verified re-entry; already repriced, no new points",
+      "300287 Dec2 limit up and reported trading-list net purchases, new fundamental catalyst unverified",
+      "600410 abnormal move notice; recent 5d +46.09%, 9m attributable loss 259m CNY; no added points",
+      "Top20 partial scan, not complete exhaustive issuer review; warnings for 002261,688636,300369; sector capture strong3 verified, precise weak3 order unverified"
+    ]
+  },
+  "prior_diagnostics": {
+    "dec2_technical_D1_price_only": {
+      "mean": 4.029449410617422,
+      "median": 3.0411449016100267,
+      "returns": [
+        8.067632850241546,
+        3.0411449016100267,
+        2.8784648187633266,
+        6.531291611185086,
+        -0.3712871287128716
+      ],
+      "formal_cohort_found": false
+    },
+    "nov30_technical_D3_price_only": {
+      "mean": 6.8626719637686255,
+      "median": 6.018957345971554,
+      "formal_cohort_found": false
+    },
+    "latest_formal_cohort_directory_last": "2026-11-23-late-092919.json",
+    "mature_D5": "INCOMPLETE; no new formal cohort found",
+    "actual_fills": "UNVERIFIED"
+  },
+  "sources": [
+    "https://github.com/wandy1234-cpu/GTP-Codex-03/blob/c8d4f432a1c2bbcd9f251096d91858be86120ac8/data/alpha5d/runs/20261203T050000/review.json",
+    "https://github.com/wandy1234-cpu/GTP-Codex-03/blob/c8d4f432a1c2bbcd9f251096d91858be86120ac8/data/alpha5d/runs/20261203T050000/ranking.json",
+    "https://github.com/wandy1234-cpu/GTP-Codex-03/blob/c8d4f432a1c2bbcd9f251096d91858be86120ac8/data/alpha5d/runs/20261203T050000/receipt.json",
+    "https://finance.eastmoney.com/a/202612023945320976.html",
+    "https://finance.eastmoney.com/a/202612023945504335.html",
+    "https://www.reuters.com/business/nasdaq-futures-slip-ai-rebound-loses-momentum-2026-12-02/",
+    "https://www.ft.com/content/07011a99-7278-44a2-b62c-3daa4a31d410",
+    "https://www.reuters.com/business/energy/oil-prices-extend-gains-shipping-attacks-strait-hormuz-2026-12-02/",
+    "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12735106&stockid=002197",
+    "https://vipwt1.cfi.net.cn/p20261130003597.html",
+    "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12738338&stockid=600410",
+    "https://basic.10jqka.com.cn/mobile/300287/pubn.html",
+    "https://finance.jrj.com.cn/2026/12/02204759364192.shtml",
+    "https://www.shionogi.com/us/en/news/2026/12/shionogi-reinforces-commitment-to-infectious-disease-with-planned-acquisition-of-f2g-ltd-securing-global-rights-to-investigational-antifungal-olorofim.html"
+  ],
+  "cohort": "NOT_CREATED_PREFREEZE",
+  "publication": "NOT_CREATED_PREFREEZE",
+  "model_changed": false,
+  "private_holdings_in_public": false
+}
