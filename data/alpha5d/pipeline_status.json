@@ -1,8 +1,8 @@
 {
   "adapter_version": "alpha5d-pipeline-1.1.2",
-  "run_id": "20261204T060258",
+  "run_id": "20261204T084027",
   "stage": "evidence_review",
-  "started_at": "2026-12-04T06:02:58.198252+08:00",
+  "started_at": "2026-12-04T08:40:27.275094+08:00",
   "forecast_date": "2026-12-04",
   "previous_session": "2026-12-03",
   "sessions": [
@@ -379,12 +379,12 @@
       "snapshot_path": "data/alpha5d/industry/2026-12-01-232333-f183f4e5bdcd.json",
       "observed_at": "2026-12-01T23:23:33.101381+08:00",
       "boards_sha256": "f183f4e5bdcde474f3f0be13deb0aa68f68114a572d72ea8097ba95150d91819",
-      "live_error": "Industry/profile access failed: ['HTTPError: HTTP Error 502: Bad Gateway', 'RemoteDisconnected: Remote end closed connection without response', 'HTTPError: HTTP Error 502: Bad Gateway']"
+      "live_error": "Industry/profile access failed: ['RemoteDisconnected: Remote end closed connection without response', 'RemoteDisconnected: Remote end closed connection without response', 'HTTPError: HTTP Error 502: Bad Gateway']"
     }
   },
   "technical_warmup_codes": [],
-  "input_sha256": "f0b0a2f2d304f2664bfa3e20f673c645f078048e4cf468351b3af81471d6006b",
-  "ranking_path": "data/alpha5d/runs/20261204T060258/ranking.json",
+  "input_sha256": "52ce6e9b35962aa5cf762d9be5df42ddf6c5d1e526693cea1d727de667f43f53",
+  "ranking_path": "data/alpha5d/runs/20261204T084027/ranking.json",
   "ranker_version": "V8.0-bootstrap-1",
   "top5": [
     {
@@ -505,8 +505,8 @@
   ],
   "errors": [],
   "publication_state": "AWAITING_EVIDENCE_REVIEW",
-  "review_path": "data/alpha5d/runs/20261204T060258/review.json",
-  "generated_at": "2026-12-04T06:03:28.590934+08:00",
+  "review_path": "data/alpha5d/runs/20261204T084027/review.json",
+  "generated_at": "2026-12-04T08:40:46.286632+08:00",
   "provider_route_health": {
     "eastmoney_daily": {
       "attempted": 15,
@@ -545,7 +545,7 @@
   "verified_sample_count": 20,
   "is_0850_live_prediction": null,
   "formal_top5_allowed": false,
-  "ended_at": "2026-12-04T06:04:18.822685+08:00",
+  "ended_at": "2026-12-04T08:41:04.945095+08:00",
   "retrieval_progress": {
     "attempted": 15,
     "succeeded": 15,
@@ -554,11 +554,11 @@
     "circuit_open": false,
     "circuit_scope": "per_provider_only",
     "last_error": null,
-    "recorded_at": "2026-12-04T06:04:19.051218+08:00"
+    "recorded_at": "2026-12-04T08:41:05.112349+08:00"
   },
   "cached_history_files": 5028,
-  "workflow_run_id": "47213048356",
+  "workflow_run_id": "47237745911",
   "workflow_run_attempt": "1",
-  "evidence_artifact_name": "alpha5d-public-evidence-47213048356-1",
-  "persisted_at": "2026-12-03T22:04:50.319634+00:00"
+  "evidence_artifact_name": "alpha5d-public-evidence-47237745911-1",
+  "persisted_at": "2026-12-04T00:41:26.841687+00:00"
 }
