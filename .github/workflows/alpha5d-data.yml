@@ -2,20 +2,32 @@ name: Alpha5d public data and ranking
 
 on:
   workflow_dispatch:
+    inputs:
+      forecast_date:
+        description: 'Optional research D1 (YYYY-MM-DD); never backdate a live forecast'
+        required: false
+        type: string
+  workflow_run:
+    workflows: ['Alpha5d public source diagnostic']
+    types: [completed]
   push:
     branches: [main]
     paths:
       - 'scripts/alpha5d_pipeline.py'
       - 'scripts/alpha5d_source_fixes.py'
       - 'scripts/alpha5d_runtime.py'
-      - 'scripts/alpha5d_classification.py'
-      - 'scripts/alpha5d_publish.py'
       - 'scripts/alpha5d_engine.py'
+      - 'scripts/alpha5d_provider_resilience.py'
+      - 'scripts/alpha5d_persist.py'
+      - 'scripts/alpha5d_classification.py'
+      - 'scripts/vendor/sina_klc_decode.cjs'
       - 'scripts/test_alpha5d_*.py'
       - '.github/workflows/alpha5d-data.yml'
   schedule:
-    # Data preparation only: 15:25 after close and 08:05 before the existing report.
-    - cron: '25 7 * * 1-5'
+    # Prepare after close and warm the complete cache before the 08:35 report.
+    # These jobs collect public data; the user-facing report schedule is unchanged.
+    - cron: '35 7 * * 1-5'
+    - cron: '5 23 * * 0-4'
     - cron: '5 0 * * 1-5'
 
 permissions:
@@ -27,8 +39,9 @@ concurrency:
 
 jobs:
   build-public-input:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
-    timeout-minutes: 22
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - name: Regression tests (not an investment backtest)
@@ -42,7 +55,18 @@ jobs:
       - name: Collect dated public universe and run unchanged score model
         id: collect
         continue-on-error: true
-        run: timeout --signal=INT --kill-after=45s 900s python scripts/alpha5d_runtime.py --output .cache/alpha5d --workers 8
+        env:
+          REQUESTED_FORECAST: ${{ inputs.forecast_date }}
+        run: |
+          args=()
+          if [ -n "$REQUESTED_FORECAST" ]; then
+            args+=(--forecast "$REQUESTED_FORECAST")
+          elif [ "$GITHUB_EVENT_NAME" = push ]; then
+            # A code-deployment verification on a weekend prepares the next D1.
+            forecast=$(PYTHONPATH=scripts python -c 'import datetime as dt, alpha5d_pipeline as p; t=p.now(); d=t.date(); print((p.step(d,1) if not p.trading(d) or t.time()>=dt.time(15,15) else d).isoformat())')
+            args+=(--forecast "$forecast")
+          fi
+          timeout --signal=INT --kill-after=45s 1080s python -u scripts/alpha5d_runtime.py --output .cache/alpha5d --workers 16 "${args[@]}"
       - name: Preserve collected history even when acceptance fails
         if: always()
         uses: actions/cache/save@v4
@@ -56,9 +80,10 @@ jobs:
           name: alpha5d-public-evidence-${{ github.run_id }}-${{ github.run_attempt }}
           path: |
             .cache/alpha5d/runs
-            .cache/alpha5d/history
             .cache/alpha5d/pipeline_status.json
             .cache/alpha5d/retrieval_progress.json
+            .cache/alpha5d/industry_snapshots
+            .cache/alpha5d/market
           include-hidden-files: true
           if-no-files-found: warn
           retention-days: 90
@@ -67,17 +92,32 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
+          stage_dir="$RUNNER_TEMP/alpha5d-public-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          python scripts/alpha5d_persist.py stage --stage "$stage_dir" --run-id "$GITHUB_RUN_ID"
+          cp scripts/alpha5d_persist.py "$RUNNER_TEMP/alpha5d-persist.py"
+          cp scripts/alpha5d_pipeline.py "$RUNNER_TEMP/alpha5d_pipeline.py"
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          # Refreshing main must not replace the executing publisher mid-run.
-          cp scripts/alpha5d_publish.py "$RUNNER_TEMP/alpha5d-publish.py"
-          python "$RUNNER_TEMP/alpha5d-publish.py"
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            python "$RUNNER_TEMP/alpha5d-persist.py" apply --stage "$stage_dir"
+            git add data/alpha5d/pipeline_status.json data/alpha5d/runs
+            for directory in industry market attempts; do
+              if [ -d "data/alpha5d/$directory" ]; then git add "data/alpha5d/$directory"; fi
+            done
+            if git diff --cached --quiet; then exit 0; fi
+            git commit -m 'Record immutable alpha5d run evidence and advance actual latest status'
+            if git push origin HEAD:main; then exit 0; fi
+          done
+          exit 1
       - name: Enforce data acceptance independently of successful job plumbing
         if: always()
         run: |
           python - <<'PY'
           import json,pathlib
-          p=pathlib.Path('.cache/alpha5d/pipeline_status.json')
+          import os
+          p=pathlib.Path(os.environ['RUNNER_TEMP'])/('alpha5d-public-'+os.environ['GITHUB_RUN_ID']+'-'+os.environ['GITHUB_RUN_ATTEMPT'])/'pipeline_status.json'
           d=json.loads(p.read_text()) if p.exists() else {}
           assert d.get('status') in ('COMPLETE','NOT_TRADING_DAY'), d.get('error',d.get('status','NO_RECEIPT'))
           PY

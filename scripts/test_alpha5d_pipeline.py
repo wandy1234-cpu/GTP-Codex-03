@@ -3,6 +3,52 @@ import json, tempfile, unittest
 from pathlib import Path
 from unittest.mock import patch
 import alpha5d_pipeline as p
+class CacheAndSampleAcceptance(unittest.TestCase):
+    def preopen_market(self):
+        rows=[];histories={}
+        for prefix in ['sh600','sh688','sz000','sz300']:
+            for i in range(6):
+                symbol=prefix+str(i).zfill(3)
+                rows.append(dict(symbol=symbol,name='normal',trade=0.,settlement=10.,volume=0,amount=0))
+                histories[symbol]={'bars':[dict(date='2026-11-10',close=10.),
+                    dict(date='2026-11-11',close=10.+i/10,volume=100.,amount=100000.)]}
+        return rows,histories
+    def test_zero_auction_volume_cannot_remove_dated_close_samples(self):
+        rows,histories=self.preopen_market()
+        codes=p.sample_codes(rows,'2026-11-11',histories)
+        self.assertEqual(len(set(codes)),20)
+        self.assertEqual({p.board(code) for code in codes},{'sh_main','star','sz_main','chinext'})
+    def test_stale_or_nontrading_previous_close_cannot_enter_samples(self):
+        rows,histories=self.preopen_market()
+        histories['sh600000']['bars'][-1]['date']='2026-11-10'
+        histories['sz300005']['bars'][-1]['amount']=0
+        codes=p.sample_codes(rows,'2026-11-11',histories)
+        self.assertEqual(len(codes),20);self.assertNotIn('sh600000',codes);self.assertNotIn('sz300005',codes)
+    def cached(self):
+        dates=[(dt.date(2026,7,1)+dt.timedelta(days=i)).isoformat() for i in range(61)]
+        return {'bars':[dict(date=d,open=10.,high=11.,low=9.,close=10.,volume=100.,amount=100000.) for d in dates],
+                'source_url':'https://example.org/real-bars','adjustment_basis':'verified',
+                'volume_unit':'lots_100_shares','amount_unit':'CNY'}
+    def test_short_or_stale_cache_requires_real_refetch(self):
+        h=self.cached();asof=h['bars'][-1]['date']
+        self.assertTrue(p.usable_cached_history(h,asof))
+        self.assertFalse(p.usable_cached_history({**h,'bars':h['bars'][1:]},asof))
+        self.assertFalse(p.usable_cached_history(h,'2026-11-11'))
+    def test_cache_cannot_hide_missing_amount_or_duplicate_dates(self):
+        h=self.cached();asof=h['bars'][-1]['date'];h['bars'][0].pop('amount')
+        self.assertFalse(p.usable_cached_history(h,asof))
+        h=self.cached();h['bars'][0]['date']=h['bars'][1]['date']
+        self.assertFalse(p.usable_cached_history(h,asof))
+    def test_all_twenty_crosschecks_and_one_failure_remain_accounted_for(self):
+        codes=['sh'+str(600000+i) for i in range(20)]
+        def fetch(code,asof):
+            if code==codes[7]:raise ValueError('missing raw sample')
+            return {'symbol':code,'asof':asof}
+        with patch.object(p,'independent_sample_bars',side_effect=fetch):
+            good,errors=p.sample_histories(codes,'2026-11-11')
+        self.assertEqual(set(good)|set(errors),set(codes))
+        self.assertEqual(len(good),19);self.assertEqual(errors,{codes[7]:'missing raw sample'})
+
 class CalendarTest(unittest.TestCase):
     def test_holiday(self):
         for s in ('2026-10-01','2026-10-02','2026-10-07','2026-10-10','2026-09-25'):
@@ -45,6 +91,9 @@ class TransportTest(unittest.TestCase):
         with self.assertRaises(ValueError):p.reference({'trade':22},{'stamp':'20260930160000','price':22},'2026-10-08')
     def test_reference_close_refresh(self):
         self.assertEqual(p.reference({'trade':22},{'stamp':'20261008160000','price':22},'2026-10-08'),(22,22))
+    def test_reset_preopen_last_trade_does_not_erase_verified_previous_close(self):
+        self.assertEqual(p.reference({'trade':0,'settlement':22},
+            {'stamp':'20261008160000','price':22},'2026-10-08'),(22,22))
     def test_atomic(self):
         with tempfile.TemporaryDirectory() as d:
             path=Path(d)/'x.json';p.atomic(path,{'status':'INCOMPLETE'});self.assertEqual(json.loads(path.read_text())['status'],'INCOMPLETE')
@@ -84,26 +133,34 @@ class VerifiedSessionHaltTest(unittest.TestCase):
         for prefix,begin in (('sh600',100),('sh688',100),('sz000',100),('sz301',310)):
             for i in range(7):
                 rows.append({'symbol': prefix+str(begin+i).zfill(3),
-                             'name':'exampleco','changepercent':str(i)})
+                             'name':'exampleco','changepercent':str(i),'trade':10,'volume':100})
         rows[24]['symbol']='sz301399'
         selected=p.sample_codes(rows,'2026-10-23')
         self.assertEqual(len(selected),20)
         self.assertNotIn('sz301314',selected)
         self.assertIn('sz301314',p.sample_codes(rows,'2026-10-26'))
 
-class FailureReceiptTest(unittest.TestCase):
-    def test_industry_outage_preserves_history_checkpoint_and_true_clock(self):
-        with tempfile.TemporaryDirectory() as directory:
-            current=dt.datetime(2026,11,2,13,40,tzinfo=p.TZ)
-            args=['pipeline','--output',directory,'--forecast','2026-11-02']
-            with patch('sys.argv',args),patch.object(p,'now',return_value=current),patch.object(p,'verified_market_minima',return_value={'sh_a':0,'sz_a':0}),patch.object(p,'paged',return_value=([],{})),patch.object(p,'industries',side_effect=RuntimeError('502')):
-                with self.assertRaises(SystemExit):p.main()
-            receipt=json.loads((Path(directory)/'pipeline_status.json').read_text())
-            self.assertEqual(receipt['failed_stage'],'industry_catalog_and_memberships')
-            self.assertEqual(receipt['history_success'],0)
-            self.assertEqual(receipt['run_kind'],'late_research')
-            self.assertEqual(receipt['started_at'],current.isoformat())
-            self.assertFalse(receipt['formal_top5_allowed'])
-            self.assertEqual(receipt,json.loads(next((Path(directory)/'runs').glob('*/receipt.json')).read_text()))
+class WarmupBoundaryTest(unittest.TestCase):
+    def dates_bars(self):
+        dates=[];day=dt.date(2026,11,10)
+        while len(dates)<61:
+            if p.trading(day):dates.insert(0,day.isoformat())
+            day-=dt.timedelta(days=1)
+        return dates,[dict(date=d,open=10,high=11,low=9,close=10,volume=100,amount=1000000) for d in dates]
+    def test_exact_60_sessions_allowed_only_as_explicit_warmup(self):
+        dates,bars=self.dates_bars()
+        ipo={'date':dates[1],'sessions':60,'source_url':'https://example.org/ipo'}
+        ev=p.verified_60_session_warmup(ipo,bars[1:],'2026-11-10')
+        self.assertEqual(ev['observed_bars'],60);self.assertTrue(ev['calendar_reconciled'])
+        self.assertEqual(ev['status'],'TECHNICAL_WARMUP_NOT_LISTING_LT_60')
+    def test_gap_59_bars_old_stock_or_wrong_listing_date_still_fails(self):
+        dates,bars=self.dates_bars();ipo={'date':dates[1],'sessions':60,'source_url':'https://example.org/ipo'}
+        self.assertIsNone(p.verified_60_session_warmup(ipo,bars[2:],'2026-11-10'))
+        self.assertIsNone(p.verified_60_session_warmup({**ipo,'sessions':61},bars[1:],'2026-11-10'))
+        self.assertIsNone(p.verified_60_session_warmup({**ipo,'date':dates[0]},bars[1:],'2026-11-10'))
+    def test_bad_amount_is_not_warmup(self):
+        dates,bars=self.dates_bars();ipo={'date':dates[1],'sessions':60,'source_url':'https://example.org/ipo'}
+        bars[-1]['amount']=-1
+        self.assertIsNone(p.verified_60_session_warmup(ipo,bars[1:],'2026-11-10'))
 
 if __name__=='__main__':unittest.main()

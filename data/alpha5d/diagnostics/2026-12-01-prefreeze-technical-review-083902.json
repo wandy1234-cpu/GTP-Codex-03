@@ -1,0 +1,431 @@
+{
+  "schema": "alpha5d-prefreeze-diagnostic",
+  "forecast_date": "2026-12-01",
+  "previous_session": "2026-11-30",
+  "sessions": [
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-07"
+  ],
+  "checked_at": "2026-12-01T08:39:02+08:00",
+  "planned_cutoff": "2026-12-01T08:50:00+08:00",
+  "cutoff_reached": false,
+  "formal_publication": false,
+  "is_0850_live_prediction": false,
+  "run_kind": "prefreeze_review",
+  "ranker": "V8.0-bootstrap-1",
+  "source_repo_commit": "0d3fa5865fc514fd5990ca36e2f4ce025b316e5c",
+  "producer_run_id": "20261201T042945",
+  "generated_at": "2026-12-01T04:30:25.590241+08:00",
+  "input_sha256": "c87964530605112e0aa2343f2b56bcf94021c6b9dd9458a9d15cb6adc441ce09",
+  "source_blobs": {
+    "receipt": "af3a7904da574f1967956d9493664ce858e047f8",
+    "review": "d8f476832d7f4ae67e90de3b04098f4d2c7df589",
+    "ranking": "25e14dae4392999b664a507d1c76269176a38128",
+    "market_summary": "ae9f4410f9157b7ee1ec9618d6b39da85cd4a101"
+  },
+  "coverage": {
+    "raw": 5223,
+    "sh_pages": 24,
+    "sz_pages": 30,
+    "missing_pages": 0,
+    "verified_samples": 20,
+    "history": 5027,
+    "history_missing": 0,
+    "industry_required": 5010,
+    "industry_covered": 5010,
+    "eligible": 3700
+  },
+  "technical_status": "COMPLETE_AWAITING_EVIDENCE_REVIEW",
+  "ranking_readback": "receipt and review agree; ranking blob content empty via connector and raw URL returned HTTP 400; full ranking not independently read",
+  "top5": [
+    {
+      "symbol": "sz301391",
+      "name": "卡莱特",
+      "sector": "计算机",
+      "score": 88.79318735,
+      "features": {
+        "r5": 0.4263994471319972,
+        "r10": 1.5481481481481483,
+        "r20": 1.452034452034452,
+        "breakout": 0.20000000000000018,
+        "close_pos": 1,
+        "volume_ratio": 1.955104531737317,
+        "trend": 0.2326425654212676,
+        "above_ma10": true,
+        "overheat": 0.2973292077906141,
+        "sector": "计算机"
+      },
+      "penalty": 0,
+      "reference_raw_close": 82.56,
+      "catalyst_points": 0,
+      "earnings_points": 0,
+      "rank": 1
+    },
+    {
+      "symbol": "sh688820",
+      "name": "盛合晶微",
+      "sector": "电子",
+      "score": 88.74736415,
+      "features": {
+        "r5": 0.6287760125307678,
+        "r10": 0.8590218362916615,
+        "r20": 0.8992824527071102,
+        "breakout": 0.01896829285364321,
+        "close_pos": 1,
+        "volume_ratio": 1.6080297892044084,
+        "trend": 0.12728767793050566,
+        "above_ma10": true,
+        "overheat": 0.2850208974055676,
+        "sector": "电子"
+      },
+      "penalty": 0,
+      "reference_raw_close": 145.58,
+      "catalyst_points": 0,
+      "earnings_points": 0,
+      "rank": 2
+    },
+    {
+      "symbol": "sz301316",
+      "name": "慧博云通",
+      "sector": "计算机",
+      "score": 88.58664504,
+      "features": {
+        "r5": 0.7127031019202366,
+        "r10": 0.546,
+        "r20": 0.5181669394435353,
+        "breakout": 0.12056052186518484,
+        "close_pos": 1,
+        "volume_ratio": 1.821795529155202,
+        "trend": 0.08416941620092921,
+        "above_ma10": true,
+        "overheat": 0.2902832122228435,
+        "sector": "计算机"
+      },
+      "penalty": 0,
+      "reference_raw_close": 46.38,
+      "catalyst_points": 0,
+      "earnings_points": 0,
+      "rank": 3
+    },
+    {
+      "symbol": "sz300339",
+      "name": "润和软件",
+      "sector": "计算机",
+      "score": 88.3468505,
+      "features": {
+        "r5": 0.4444829979181124,
+        "r10": 0.39277350284376045,
+        "r20": 0.356910039113429,
+        "breakout": 0.12270765911542614,
+        "close_pos": 1,
+        "volume_ratio": 1.984804200905816,
+        "trend": 0.04917700341366138,
+        "above_ma10": true,
+        "overheat": 0.19108627021454808,
+        "sector": "计算机"
+      },
+      "penalty": 0,
+      "reference_raw_close": 41.63,
+      "catalyst_points": 0,
+      "earnings_points": 0,
+      "rank": 4
+    },
+    {
+      "symbol": "sh603206",
+      "name": "嘉环科技",
+      "sector": "通信",
+      "score": 87.96222917,
+      "features": {
+        "r5": 0.26773455377574384,
+        "r10": 0.2468117029257315,
+        "r20": 0.29641185647425905,
+        "breakout": 0.03680598877105434,
+        "close_pos": 0.9428571428571441,
+        "volume_ratio": 1.9611584178739176,
+        "trend": 0.052624032119300335,
+        "above_ma10": true,
+        "overheat": 0,
+        "sector": "通信"
+      },
+      "penalty": 0,
+      "reference_raw_close": 16.62,
+      "catalyst_points": 0,
+      "earnings_points": 0,
+      "rank": 5
+    }
+  ],
+  "top20": [
+    {
+      "rank": 1,
+      "symbol": "sz301391",
+      "name": "卡莱特",
+      "score": 88.79318735,
+      "catalyst_points": 0,
+      "earnings_points": 0
+    },
+    {
+      "rank": 2,
+      "symbol": "sh688820",
+      "name": "盛合晶微",
+      "score": 88.74736415,
+      "catalyst_points": 0,
+      "earnings_points": 0
+    },
+    {
+      "rank": 3,
+      "symbol": "sz301316",
+      "name": "慧博云通",
+      "score": 88.58664504,
+      "catalyst_points": 0,
+      "earnings_points": 0
+    },
+    {
+      "rank": 4,
+      "symbol": "sz300339",
+      "name": "润和软件",
+      "score": 88.3468505,
+      "catalyst_points": 0,
+      "earnings_points": 0
+    },
+    {
+      "rank": 5,
+      "symbol": "sh603206",
+      "name": "嘉环科技",
+      "score": 87.96222917,
+      "catalyst_points": 0,
+      "earnings_points": 0
+    },
+    {
+      "rank": 6,
+      "symbol": "sz002579",
+      "name": "中京电子",
+      "score": 87.62707917,
+      "catalyst_points": 0,
+      "earnings_points": 0
+    },
+    {
+      "rank": 7,
+      "symbol": "sz002771",
+      "name": "真视通",
+      "score": 87.10126289,
+      "catalyst_points": 0,
+      "earnings_points": 0
+    },
+    {
+      "rank": 8,
+      "symbol": "sz300925",
+      "name": "法本信息",
+      "score": 86.9899973,
+      "catalyst_points": 0,
+      "earnings_points": 0
+    },
+    {
+      "rank": 9,
+      "symbol": "sz002026",
+      "name": "山东威达",
+      "score": 86.36104353,
+      "catalyst_points": 0,
+      "earnings_points": 0
+    },
+    {
+      "rank": 10,
+      "symbol": "sh600839",
+      "name": "四川长虹",
+      "score": 86.31900514,
+      "catalyst_points": 0,
+      "earnings_points": 0
+    },
+    {
+      "rank": 11,
+      "symbol": "sh688629",
+      "name": "华丰科技",
+      "score": 86.02676399,
+      "catalyst_points": 0,
+      "earnings_points": 0
+    },
+    {
+      "rank": 12,
+      "symbol": "sh603175",
+      "name": "超颖电子",
+      "score": 85.9111946,
+      "catalyst_points": 0,
+      "earnings_points": 0
+    },
+    {
+      "rank": 13,
+      "symbol": "sz300556",
+      "name": "丝路视觉",
+      "score": 85.83427954,
+      "catalyst_points": 0,
+      "earnings_points": 0
+    },
+    {
+      "rank": 14,
+      "symbol": "sz300324",
+      "name": "旋极信息",
+      "score": 85.39617753,
+      "catalyst_points": 0,
+      "earnings_points": 0
+    },
+    {
+      "rank": 15,
+      "symbol": "sz002651",
+      "name": "利君股份",
+      "score": 85.23122392,
+      "catalyst_points": 0,
+      "earnings_points": 0
+    },
+    {
+      "rank": 16,
+      "symbol": "sz300652",
+      "name": "雷迪克",
+      "score": 85.12111381,
+      "catalyst_points": 0,
+      "earnings_points": 0
+    },
+    {
+      "rank": 17,
+      "symbol": "sz301413",
+      "name": "安培龙",
+      "score": 84.92657616,
+      "catalyst_points": 0,
+      "earnings_points": 0
+    },
+    {
+      "rank": 18,
+      "symbol": "sh688691",
+      "name": "灿芯股份",
+      "score": 84.90836689,
+      "catalyst_points": 0,
+      "earnings_points": 0
+    },
+    {
+      "rank": 19,
+      "symbol": "sz002983",
+      "name": "芯瑞达",
+      "score": 84.75003323,
+      "catalyst_points": 0,
+      "earnings_points": 0
+    },
+    {
+      "rank": 20,
+      "symbol": "sz301313",
+      "name": "凡拓数创",
+      "score": 84.74817518,
+      "catalyst_points": 0,
+      "earnings_points": 0
+    }
+  ],
+  "baselines": {
+    "momentum20_top5": [
+      "sz301391",
+      "sz300324",
+      "sz002771",
+      "sh600410",
+      "sh688629"
+    ]
+  },
+  "market_preview": {
+    "score": 82,
+    "weighted_sum": 82.2,
+    "factors": [
+      85,
+      90,
+      80,
+      82,
+      62
+    ],
+    "weights": [
+      0.2,
+      0.25,
+      0.2,
+      0.25,
+      0.1
+    ],
+    "confidence": "medium",
+    "light": "GREEN",
+    "risk_budget": "60% reference",
+    "basis": [
+      "index: broad gains with turnover expansion",
+      "breadth: 4604 of 5223 rising",
+      "sentiment: positive median +2.838%, extreme rally in some tech stocks",
+      "sector: electronic, machinery, communications leading turnover, software also strong; concentrated leadership",
+      "external: US and Asian equity gains offset by rising dollar and yields"
+    ],
+    "raw_breadth": {
+      "up": 4604,
+      "down": 521,
+      "flat": 98,
+      "median_pct": 2.838,
+      "amount_cny": 2322885091041
+    },
+    "sources": [
+      "https://finance.eastmoney.com/a/202611303942838630.html",
+      "https://news.10jqka.com.cn/20261130/c682378106.shtml",
+      "https://www.reuters.com/legal/government/wall-st-futures-rise-ai-trade-steadies-after-volatile-run-2026-11-30/",
+      "https://xnews.jin10.com/details/236399"
+    ]
+  },
+  "heat": {
+    "H_prev": "UNVERIFIED",
+    "H_forecast": "UNVERIFIED",
+    "B_raw_proxy": 89.0867317633544,
+    "P_raw_proxy": 100,
+    "missing": "strict ST/IPO universe, comparable 20-session turnover median, tail counts and full Shenwan closing sector breadth"
+  },
+  "company_evidence": {
+    "positive_points_added": false,
+    "review": "partial; abnormal trading notices for 301391 and 301316, transaction approval risk; no complete top20 disclosure verification",
+    "sources": [
+      "https://vip.stock.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/301391.phtml",
+      "https://gubapost.eastmoney.com/news%2C301316%2C1803582255.html",
+      "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12732135&stockid=688820"
+    ]
+  },
+  "evaluation": {
+    "prior_technical_20261130_D1": {
+      "not_formal": true,
+      "raw_close_pairs": [
+        [
+          21.1,
+          21.4
+        ],
+        [
+          21.1,
+          21.84
+        ],
+        [
+          68.8,
+          82.56
+        ],
+        [
+          6.05,
+          6.7
+        ],
+        [
+          9.16,
+          10.08
+        ]
+      ],
+      "mean_pct": 9.143275945554,
+      "median_pct": 10.043668122271,
+      "sources": [
+        "https://github.com/wandy1234-cpu/GTP-Codex-03/blob/0d3fa5865fc514fd5990ca36e2f4ce025b316e5c/data/alpha5d/runs/20261201T042945/review.json",
+        "https://data.cfi.cn/quote14288_300324.html",
+        "https://cn.investing.com/equities/united-electronics-a-historical-data"
+      ]
+    },
+    "latest_mature_existing_cohort": "2026-11-23-late-092919; prior diagnostic price-only mean -2.619%, median -2.944%; not freshly recalculated; formal adjusted return and true winner ranks incomplete",
+    "latest_formal_cohort_observed": "2026-11-20"
+  },
+  "macro_sources": [
+    "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_7ec208d49c874385b01f59a6bc617459.html",
+    "https://www.stats.gov.cn/zwfwck/sjfb/202611/t20261130_1965955.html",
+    "https://www.mofcom.gov.cn/zcfb/dwmygl/art/2026/art_4eb550b2111c437ba73954be696bd8f9.html"
+  ],
+  "model_changed": false,
+  "private_holdings_in_public": false
+}

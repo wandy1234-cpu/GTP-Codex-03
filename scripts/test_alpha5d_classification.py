@@ -1,9 +1,9 @@
 import datetime as dt
 import json
 import tempfile
-import unittest
 from pathlib import Path
 from unittest.mock import patch
+import unittest
 import alpha5d_classification as c
 class IndustryClassificationTests(unittest.TestCase):
     def boards(self):return [{'f12':'BK'+str(i),'f14':name} for i,name in enumerate(sorted(c.FIRST_LEVEL))]
@@ -16,7 +16,6 @@ class IndustryClassificationTests(unittest.TestCase):
     def test_duplicate_root_rejected(self):
         boards=self.boards();boards.append(dict(boards[0]))
         with self.assertRaises(ValueError):c.select_first_level(boards)
-
 class SameDayCacheTests(unittest.TestCase):
     def setUp(self):
         self.temp=tempfile.TemporaryDirectory()
