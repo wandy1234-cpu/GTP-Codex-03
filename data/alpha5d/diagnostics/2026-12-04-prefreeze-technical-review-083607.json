@@ -1,0 +1,152 @@
+{
+  "record_type": "PREFREEZE_TECHNICAL_REVIEW",
+  "forecast_date": "2026-12-04",
+  "previous_session": "2026-12-03",
+  "sessions": [
+    "2026-12-04",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10"
+  ],
+  "verified_clock": "2026-12-04T08:36:07+08:00",
+  "cutoff_reached": false,
+  "not_a_final_0850_receipt": true,
+  "source_repo_commit": "7d280e21198478b9973ce2104e8ac3ea3ccd1bcf",
+  "producer_run_id": "20261204T060258",
+  "workflow_run_id": "47213048356",
+  "ranker": "V8.0-bootstrap-1",
+  "input_sha256": "f0b0a2f2d304f2664bfa3e20f673c645f078048e4cf468351b3af81471d6006b",
+  "ranking_blob": "c9fd76204a86f5bfa1cb31d14668fa6c4d15fc46",
+  "review_blob": "1f7cc12305570f6a8730a7e7c2ee512d5fe2253c",
+  "receipt_blob": "9cf21bf45dfd859891f18aa3089a35eb984f839d",
+  "coverage": {
+    "raw": 5224,
+    "pages": "54/54",
+    "samples": "20/20 per producer receipt",
+    "history": 5028,
+    "history_missing": 0,
+    "industry": "5013/5013",
+    "industry_snapshot": "2026-12-01T23:23:33+08:00",
+    "eligible": 3646,
+    "full_ranking_readback": "3646 unique, sorted, first five agree with review and receipt",
+    "top20_sector_counts": {
+      "计算机": 16,
+      "电子": 2,
+      "通信": 1,
+      "机械设备": 1
+    }
+  },
+  "market": {
+    "raw_up": 3367,
+    "raw_down": 1690,
+    "raw_flat": 167,
+    "raw_median_pct": 0.6095,
+    "amount_cny": 1627865243015,
+    "raw_ge5": 243,
+    "raw_le_minus5": 112,
+    "score_preview": 55,
+    "weighted_sum": 55,
+    "components": [
+      42,
+      65,
+      58,
+      55,
+      50
+    ],
+    "weights": [
+      0.2,
+      0.25,
+      0.2,
+      0.25,
+      0.1
+    ],
+    "rationale": [
+      "Indices down and turnover down 190bn",
+      "Positive breadth 3367/5224",
+      "Positive median and positive extreme balance, but previous technical top5 all down",
+      "Chemicals and software strong, electronics and media weak, concentrated technical candidates",
+      "US chip and cybersecurity strong, major US indices mixed"
+    ],
+    "score_type": "subjective rule-based prefreeze research assessment",
+    "formal_score": "UNVERIFIED",
+    "regime": "Narrow Leadership",
+    "risk_reference": "60%",
+    "heat": "UNVERIFIED: strict IPO/ST universe, same-scope 20-session turnover median and complete Shenwan breadth not verified"
+  },
+  "technical_top5": [
+    [
+      "688030",
+      "山石网科",
+      20.4,
+      89.05555556
+    ],
+    [
+      "002642",
+      "荣联科技",
+      12.6,
+      88.77681756
+    ],
+    [
+      "000062",
+      "深圳华强",
+      26.09,
+      88.11138546
+    ],
+    [
+      "688027",
+      "国盾量子",
+      413.06,
+      88.05075446
+    ],
+    [
+      "300520",
+      "科大国创",
+      25.79,
+      88.00644719
+    ]
+  ],
+  "evidence_review": "PARTIAL: full ranking and five stock public evidence checked, broader top20 announcement and 08:50 final incremental review not completed; no positive event points awarded",
+  "evaluation": {
+    "type": "RAW_PRICE_ONLY_TECHNICAL_LIST_NOT_FORMAL",
+    "nov27_d5": {
+      "mean_pct": -9.914826938627694,
+      "median_pct": -8.838383838383844
+    },
+    "dec03_d1": {
+      "mean_pct": -5.927326966020747,
+      "median_pct": -5.27426160337553
+    },
+    "dec01_d3": {
+      "mean_pct": 3.379589723883163,
+      "median_pct": 2.816320923203741
+    },
+    "formal_cohort_paths_checked_404": [
+      "2026-11-27",
+      "2026-12-01",
+      "2026-12-03",
+      "2026-12-04"
+    ],
+    "true_top5_top20": "INCOMPLETE"
+  },
+  "publication": "NOT_CREATED_BEFORE_CUTOFF",
+  "iteration": {
+    "status": "PROPOSED",
+    "hypothesis": "Test concentration and crowding jointly with shrinking turnover vs fixed 20-day momentum benchmark, no weights changed"
+  },
+  "sources": [
+    "https://www.sse.com.cn/disclosure/dealinstruc/closed/c/c_20251222_10802510.shtml",
+    "https://news.10jqka.com.cn/20261203/c682500984.shtml",
+    "https://www.cnfin.com/gs-lb/detail/20261203/4503917_1.html",
+    "https://finance.sina.com.cn/jjxw/2026-12-03/doc-inkavyuc2270078.shtml",
+    "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+    "https://www.mrjjxw.com/articles/2026-12-03/4667593.html",
+    "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12738664&stockid=002642",
+    "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12738709&stockid=000062",
+    "https://stock.stockstar.com/IG2026120300041048.shtml",
+    "https://quote.cfi.cn/cfi_lhb_stock.aspx?stockcode=300520",
+    "https://www1.xinhuanet.com/20261203/6241be0b662948cfb9999b274ad1a0ac/c.html",
+    "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-tirabrutinib-primary-central-nervous-system-lymphoma"
+  ],
+  "private_holdings_in_public": false
+}
