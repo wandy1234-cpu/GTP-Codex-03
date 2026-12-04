@@ -2,6 +2,11 @@ name: Alpha5d public data and ranking
 
 on:
   workflow_dispatch:
+    inputs:
+      forecast_date:
+        description: 'Optional research D1 (YYYY-MM-DD); never backdate a live forecast'
+        required: false
+        type: string
   workflow_run:
     workflows: ['Alpha5d public source diagnostic']
     types: [completed]
@@ -50,7 +55,18 @@ jobs:
       - name: Collect dated public universe and run unchanged score model
         id: collect
         continue-on-error: true
-        run: timeout --signal=INT --kill-after=45s 1080s python -u scripts/alpha5d_runtime.py --output .cache/alpha5d --workers 16
+        env:
+          REQUESTED_FORECAST: ${{ inputs.forecast_date }}
+        run: |
+          args=()
+          if [ -n "$REQUESTED_FORECAST" ]; then
+            args+=(--forecast "$REQUESTED_FORECAST")
+          elif [ "$GITHUB_EVENT_NAME" = push ]; then
+            # A code-deployment verification on a weekend prepares the next D1.
+            forecast=$(PYTHONPATH=scripts python -c 'import datetime as dt, alpha5d_pipeline as p; t=p.now(); d=t.date(); print((p.step(d,1) if not p.trading(d) or t.time()>=dt.time(15,15) else d).isoformat())')
+            args+=(--forecast "$forecast")
+          fi
+          timeout --signal=INT --kill-after=45s 1080s python -u scripts/alpha5d_runtime.py --output .cache/alpha5d --workers 16 "${args[@]}"
       - name: Preserve collected history even when acceptance fails
         if: always()
         uses: actions/cache/save@v4
@@ -87,7 +103,7 @@ jobs:
             git reset --hard origin/main
             python "$RUNNER_TEMP/alpha5d-persist.py" apply --stage "$stage_dir"
             git add data/alpha5d/pipeline_status.json data/alpha5d/runs
-            for directory in industry market; do
+            for directory in industry market attempts; do
               if [ -d "data/alpha5d/$directory" ]; then git add "data/alpha5d/$directory"; fi
             done
             if git diff --cached --quiet; then exit 0; fi

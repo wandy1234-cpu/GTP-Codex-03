@@ -1,6 +1,7 @@
 import json
 import tempfile
 import unittest
+from unittest.mock import patch
 from pathlib import Path
 import alpha5d_persist as x
 import alpha5d_pipeline as p
@@ -52,5 +53,26 @@ class ResultPersistence(unittest.TestCase):
             x.stage_result(root/'source',root/'stage','123')
             receipt=json.loads((root/'stage'/'runs'/run_id/'receipt.json').read_text())
             self.assertEqual(receipt['status'],'INCOMPLETE');self.assertEqual(receipt['failed_stage'],'history')
+
+class AttemptProvenance(unittest.TestCase):
+    def test_failure_before_collection_keeps_attempt_and_executed_source(self):
+        with tempfile.TemporaryDirectory() as d, patch.dict('os.environ',{'GITHUB_RUN_ATTEMPT':'2','GITHUB_SHA':'executed-source'}):
+            root=Path(d)
+            result=x.stage_result(root/'missing',root/'stage','123')
+            stored=json.loads((root/'stage/attempts/123/2/status.json').read_text())
+            self.assertEqual(stored,result)
+            self.assertEqual(stored['status'],'FAILED_BEFORE_COLLECTION')
+            self.assertEqual(stored['source_commit'],'executed-source')
+            self.assertEqual(stored['workflow_run_attempt'],'2')
+    def test_rerun_preserves_each_attempt_separately(self):
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d)
+            for attempt in ('1','2'):
+                with patch.dict('os.environ',{'GITHUB_RUN_ATTEMPT':attempt}):
+                    stage=root/('stage'+attempt)
+                    x.stage_result(root/'missing',stage,'123')
+                    x.apply_result(stage,root/'destination')
+            self.assertTrue((root/'destination/attempts/123/1/status.json').exists())
+            self.assertTrue((root/'destination/attempts/123/2/status.json').exists())
 
 if __name__=='__main__':unittest.main()

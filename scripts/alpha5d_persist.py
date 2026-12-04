@@ -22,8 +22,10 @@ def stage_result(source,stage,run_id):
     attempt=os.environ.get('GITHUB_RUN_ATTEMPT','1')
     payload.update(workflow_run_id=str(run_id),workflow_run_attempt=attempt,
                    evidence_artifact_name='alpha5d-public-evidence-'+str(run_id)+'-'+attempt,
+                   source_commit=os.environ.get('GITHUB_SHA'),
                    persisted_at=dt.datetime.now(dt.timezone.utc).isoformat())
     p.atomic(stage/'pipeline_status.json',payload)
+    p.atomic(stage/'attempts'/str(run_id)/attempt/'status.json',payload)
     for folder in (source/'runs').glob('*'):
         for name in ('receipt.json','ranking.json','review.json'):
             if (folder/name).is_file():p.atomic(stage/'runs'/folder.name/name,json.loads((folder/name).read_text()))
@@ -53,7 +55,7 @@ def apply_result(stage,destination):
     for file in stage.rglob('*.json'):
         relative=file.relative_to(stage)
         if str(relative)=='pipeline_status.json':continue
-        if relative.parts[0] not in ('runs','industry','market'):raise ValueError('Unapproved result path')
+        if relative.parts[0] not in ('runs','industry','market','attempts'):raise ValueError('Unapproved result path')
         target=destination/relative;data=json.loads(file.read_text())
         if target.exists():
             if p.sha(json.loads(target.read_text()))!=p.sha(data):raise ValueError('Immutable evidence collision: '+str(relative))
