@@ -1,0 +1,196 @@
+{
+  "schema": "alpha5d-v9-pilot-audit-1",
+  "research_date": "2026-12-07",
+  "model_version": "V9.0-poc-1",
+  "status": "TRAINED_TESTED_PILOT_FAILED_PROMOTION_NOT_PRODUCTION",
+  "research_completed_at": "2026-12-07T10:56:23.495979+08:00",
+  "production_model": "V8.0-bootstrap-1",
+  "production_changed": false,
+  "official_20261207_cohort_unchanged": true,
+  "source_inventory_commit": "153c4a7647bd1378cbc919fb9f2591fc244ca25c",
+  "data": {
+    "artifacts": 19,
+    "all_snapshot_rows": 71374,
+    "mature_dates": 15,
+    "mature_scheduled_dates": 11,
+    "mature_late_diagnostic_dates": 4,
+    "observed_adjusted_proxy_labels": 56649,
+    "missing_proxy_labels": 34,
+    "point_in_time_features": 28,
+    "positive_event_or_earnings_rows_in_original_artifacts": 0,
+    "test_eligible_rows": 14866,
+    "test_verified_proxy_rows": 14854,
+    "all_19_zip_and_canonical_input_hashes_verified": true,
+    "all_19_old_ranker_core_feature_recomputations_match": true,
+    "labels": "same later vintage provider-adjusted close ratios; not independently certified total return",
+    "formal_evaluation": "INCOMPLETE",
+    "missing_label_cause": "The subsequent selection pipeline can omit histories for stocks newly ST or suspended. Independent outcomes must retain the original eligible universe; 34 missing stock-date labels, 12 in the four test folds. No missing label silently converted to legal historical exclusion."
+  },
+  "parameters": {
+    "library": "LightGBM 4.6.0",
+    "objective": "lambdarank",
+    "n_estimators": 120,
+    "learning_rate": 0.035,
+    "max_depth": 3,
+    "num_leaves": 7,
+    "min_child_samples": 200,
+    "reg_lambda": 10,
+    "reg_alpha": 0.1,
+    "colsample_bytree": 0.85,
+    "seed": 20261207,
+    "lambdarank_truncation_level": 50,
+    "label_gain": [
+      0,
+      1,
+      3,
+      7,
+      15
+    ],
+    "training": "strict scheduled archived input; D5 before test D1; later label vintage available by cutoff; min 3 training date groups; grades true top5/top20/top5pct/top20pct/others among verified proxy labels; no tuning on pilot folds",
+    "latest_fit_rows": 41363,
+    "latest_fit_dates": 11,
+    "model_reload_top5_exact": true,
+    "model_reload_score_max_abs_diff": 0
+  },
+  "test_folds": [
+    {
+      "date": "2026-11-24",
+      "train_dates": 4,
+      "train_rows": 15235,
+      "eligible": 3738,
+      "verified": 3734
+    },
+    {
+      "date": "2026-11-25",
+      "train_dates": 5,
+      "train_rows": 19006,
+      "eligible": 3732,
+      "verified": 3729
+    },
+    {
+      "date": "2026-11-27",
+      "train_dates": 7,
+      "train_rows": 26509,
+      "eligible": 3698,
+      "verified": 3695
+    },
+    {
+      "date": "2026-11-30",
+      "train_dates": 7,
+      "train_rows": 26509,
+      "eligible": 3698,
+      "verified": 3696
+    }
+  ],
+  "comparison": [
+    [
+      "V8",
+      0.011034021105905989,
+      0.0012986638907496184,
+      1,
+      1,
+      3
+    ],
+    [
+      "5D_momentum",
+      0.0792990095850912,
+      0.08618053228588454,
+      0,
+      2,
+      7
+    ],
+    [
+      "20D_momentum",
+      -0.049832123401869446,
+      -0.08185675620322796,
+      0,
+      0,
+      1
+    ],
+    [
+      "5D_reversal",
+      0.025341153647358405,
+      0.0211716633173418,
+      0,
+      0,
+      0
+    ],
+    [
+      "early_phase_rule",
+      0.0010856711691634327,
+      0.009415140019798984,
+      0,
+      0,
+      0
+    ],
+    [
+      "random_seeded",
+      0.06489839566661365,
+      0.02174454122819286,
+      0,
+      1,
+      2
+    ],
+    [
+      "V9_LambdaRank",
+      -0.01490279219540949,
+      -0.014662239222429124,
+      0,
+      0,
+      0
+    ],
+    [
+      "V9_linear_tail",
+      0.010888567289138066,
+      0.005346024492639323,
+      0,
+      0,
+      4
+    ]
+  ],
+  "comparison_columns": [
+    "model",
+    "mean_five_day_proxy_return_fraction",
+    "mean_of_daily_medians_fraction",
+    "known_top5_hits",
+    "known_top20_hits",
+    "known_top5percent_hits"
+  ],
+  "comparison_scope": "four overlapping walk-forward test dates; all five picks per model per date have outcomes; 0 complete-universe dates; no formal hit rates, no independent statistical significance or trading performance; random is one fixed seed only",
+  "today_shadow": {
+    "run_kind": "retrospective_shadow_demonstration",
+    "created_at": "2026-12-07T10:56:23.495979+08:00",
+    "forecast_date": "2026-12-07",
+    "is_0850_live_prediction": false,
+    "input_sha256": "e8a32f0ca143e7b7508f97c3ee8ce98c72f05303659f52020acb8a254944bec7",
+    "not_for_trading": true,
+    "top5": [
+      "sh600198",
+      "sh600571",
+      "sz000066",
+      "sh688709",
+      "sz002026"
+    ],
+    "mean_previous_5d_return": 0.28465283099952976,
+    "notes": "Failed pilot still selects high momentum; do not promote."
+  },
+  "reproduction": {
+    "source_branch": "research/alpha5d-v9-poc-20261207",
+    "source_commit": "c13173732e96cedc21c345fe286e8112f8d0bd52",
+    "source_path": "research/alpha5d_v9/source_bundle.zip.b64",
+    "source_blob_sha": "9be05a28fe890d44d687208bfb309cecabfe1cd0",
+    "decoded_source_zip_sha256": "8de723600eca63c5cb5be1f1b6c8c373117dba5261718f184fdd869783ca716c",
+    "source_sha256": "2edcab53076261a5fcd26130e63c9e076ee2235d8ed48ac5589f77c15788d764",
+    "manifest_sha256": "7fa7c9cef1d4a7716904ee722d8e2f7e9f09458c6c52272c29010e277a68f9d8",
+    "local_full_result_sha256": "c06b0dd6c4f5926f3c7f541e2f35416dc47360f9dfd5768aa43479ab450b27f7",
+    "local_model_sha256": "f054bc3eda4d11e113120c4615de8cfcebfe0ec5aa08b3ce3e684d135bf916e7",
+    "local_complete_bundle_sha256": "29cfa1c001153620691fc79b9e069dd26452c22ecf00c148fed7434966af83cd",
+    "instructions": "Decode source_bundle.zip.b64 into ZIP, verify decoded SHA256, unpack script/manifest/requirements. Download the exact Actions artifacts in manifest, run Python with --input-dir and --output --phase all. Batch --phase prepare --start/--stop if needed. The actual model weights and full detailed results are provided in the local user download, not uploaded to GitHub."
+  },
+  "next": {
+    "priority": "Independent outcome ledger + point-in-time feature/event dataset before further tuning",
+    "outcome_requirements": "original frozen eligible universe, independent D0/D5 total-return basis, company action/ST/suspension/delisting evidence; retain every missing record and actual availability",
+    "training_requirements": "expand to 2–3 years if auditable sources permit, no current constituent backfill; collect first-publication event surprises, sector acceleration, liquidity and crowding; pre-register new hypotheses and preserve holdout; grouped walk-forward purge, repeated random, 5D/20D momentum, reversal, V8",
+    "promotion_gate": "20 mature forward dates first management checkpoint only; require multiple independent time blocks, complete labels, actual winner capture and execution/coverage checks; no automatic promotion; current pilot failed"
+  }
+}
