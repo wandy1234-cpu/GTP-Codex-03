@@ -1,8 +1,8 @@
 {
   "adapter_version": "alpha5d-pipeline-1.1.2",
-  "run_id": "20261205T003253",
+  "run_id": "20261207T120657",
   "stage": "evidence_review",
-  "started_at": "2026-12-05T00:32:53.813397+08:00",
+  "started_at": "2026-12-07T12:06:57.644609+08:00",
   "forecast_date": "2026-12-07",
   "previous_session": "2026-12-04",
   "sessions": [
@@ -14,13 +14,13 @@
   ],
   "calendar_source": "https://www.sse.com.cn/disclosure/dealinstruc/closed/c/c_20251222_10802510.shtml",
   "status": "COMPLETE",
-  "run_kind": "scheduled",
+  "run_kind": "late_research",
   "market_snapshot_audit": {
     "security_date": "2026-12-04",
     "captured_at": "2026-12-04T23:43:16.769457+08:00",
     "sha256": "557df7eade85f7086622d7840f9eb534cbd6280dfb44a986dd13b9db0f45da6e",
     "frozen_samples_verified": 20,
-    "source": "data/universe_latest.json",
+    "source": "data/alpha5d/market/2026-12-04.json",
     "recovered_attempts_backed_by_identical_raw_shards": [
       {
         "node": "sz_a",
@@ -370,12 +370,12 @@
       "snapshot_path": "data/alpha5d/industry/2026-12-01-232333-f183f4e5bdcd.json",
       "observed_at": "2026-12-01T23:23:33.101381+08:00",
       "boards_sha256": "f183f4e5bdcde474f3f0be13deb0aa68f68114a572d72ea8097ba95150d91819",
-      "live_error": "Industry/profile access failed: [{'url': 'https://82.push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90+t%3A2+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://79.push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90+t%3A2+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90+t%3A2+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'HTTPError: HTTP Error 502: Bad Gateway'}]"
+      "live_error": "Industry/profile access failed: [{'url': 'https://82.push2.eastmoney.com/api/qt/clist/get?pn=2&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90+t%3A2+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://79.push2.eastmoney.com/api/qt/clist/get?pn=2&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90+t%3A2+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://push2.eastmoney.com/api/qt/clist/get?pn=2&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90+t%3A2+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'HTTPError: HTTP Error 502: Bad Gateway'}]"
     }
   },
   "technical_warmup_codes": [],
-  "input_sha256": "e8a32f0ca143e7b7508f97c3ee8ce98c72f05303659f52020acb8a254944bec7",
-  "ranking_path": "data/alpha5d/runs/20261205T003253/ranking.json",
+  "input_sha256": "cf5f65c47c5b7f5fcc3357dbdaf31da96aee45d01c1fa5f97e0b234b43f69088",
+  "ranking_path": "data/alpha5d/runs/20261207T120657/ranking.json",
   "ranker_version": "V8.0-bootstrap-1",
   "top5": [
     {
@@ -496,31 +496,31 @@
   ],
   "errors": [],
   "publication_state": "AWAITING_EVIDENCE_REVIEW",
-  "review_path": "data/alpha5d/runs/20261205T003253/review.json",
-  "generated_at": "2026-12-05T00:33:17.397863+08:00",
+  "review_path": "data/alpha5d/runs/20261207T120657/review.json",
+  "generated_at": "2026-12-07T12:07:21.225664+08:00",
   "provider_route_health": {
     "eastmoney_daily": {
       "attempted": 15,
-      "succeeded": 0,
-      "failed": 15,
+      "succeeded": 10,
+      "failed": 5,
       "data_errors": 0,
-      "consecutive_failures": 15,
-      "circuit_open": true
+      "consecutive_failures": 0,
+      "circuit_open": false
     },
     "sina_klc2": {
-      "attempted": 15,
-      "succeeded": 15,
+      "attempted": 5,
+      "succeeded": 5,
       "failed": 0,
       "data_errors": 0,
       "consecutive_failures": 0,
       "circuit_open": false
     },
     "sample_eastmoney_daily": {
-      "attempted": 15,
+      "attempted": 8,
       "succeeded": 0,
-      "failed": 15,
+      "failed": 8,
       "data_errors": 0,
-      "consecutive_failures": 15,
+      "consecutive_failures": 8,
       "circuit_open": true
     },
     "sample_sina_klc2": {
@@ -534,9 +534,9 @@
   },
   "industry_classification": "Eastmoney first-level industry",
   "verified_sample_count": 20,
-  "is_0850_live_prediction": null,
+  "is_0850_live_prediction": false,
   "formal_top5_allowed": false,
-  "ended_at": "2026-12-05T00:34:08.643690+08:00",
+  "ended_at": "2026-12-07T12:08:19.543274+08:00",
   "retrieval_progress": {
     "attempted": 15,
     "succeeded": 15,
@@ -545,12 +545,12 @@
     "circuit_open": false,
     "circuit_scope": "per_provider_only",
     "last_error": null,
-    "recorded_at": "2026-12-05T00:34:08.802960+08:00"
+    "recorded_at": "2026-12-07T12:08:19.754950+08:00"
   },
   "cached_history_files": 5029,
-  "workflow_run_id": "47376938080",
+  "workflow_run_id": "47746855944",
   "workflow_run_attempt": "1",
-  "evidence_artifact_name": "alpha5d-public-evidence-47376938080-1",
-  "source_commit": "92004cd0b64935f683411e7d60d8e057e7edfe13",
-  "persisted_at": "2026-12-04T16:34:30.751542+00:00"
+  "evidence_artifact_name": "alpha5d-public-evidence-47746855944-1",
+  "source_commit": "611d764a3e1c8597ea49cca027761fdc48705040",
+  "persisted_at": "2026-12-07T04:08:51.651756+00:00"
 }
