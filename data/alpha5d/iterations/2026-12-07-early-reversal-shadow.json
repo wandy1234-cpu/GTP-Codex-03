@@ -1,0 +1,41 @@
+{
+  "record_type": "RESEARCH_HYPOTHESIS",
+  "created_at": "2026-12-07T08:42:53.041+08:00",
+  "version": "V8.0-bootstrap-1",
+  "status": "PROPOSED",
+  "source_batch": "2026-11-30 technical ranking; not a frozen live forecast",
+  "observed_end": "2026-12-04",
+  "evidence": {
+    "raw_eligible_matched": 3698,
+    "raw_original_matched": 5221,
+    "raw_original_count": 5223,
+    "sh688030": {
+      "name": "山石网科",
+      "rank": 2802,
+      "r10": -0.11220889202540574,
+      "r20": -0.09169675090252705,
+      "trend": -0.06141349730509371,
+      "raw_return_pct": 60.25437201907791
+    },
+    "sh688489": {
+      "name": "三未信安",
+      "exclude_reason": "liquidity_lt_50m",
+      "raw_return_pct": 120.7832665776591
+    },
+    "raw_top5_capture": 1,
+    "raw_top20_capture": 1,
+    "technical_mean_pct": 4.552966009871519,
+    "baseline20_mean_pct": -9.040088636733845,
+    "limitations": "unadjusted prices, no formal cohort, no causal attribution"
+  },
+  "hypothesis": "Compare a shadow early-reversal factor (new verified catalyst plus recovery above MA10, expanding volume and improving sector breadth; not automatic positive points) against the unchanged model and 20-day momentum, in the same eligible universe and point-in-time data.",
+  "expected_metric": "Improve true D5 top5/top20 capture and median return; compare missed winners and drawdown; do not optimize on this batch alone.",
+  "risks": "False early reversals and noisy event classification; strict liquidity exclusion retained; no hindsight.",
+  "validation": "At least 20 mature batches for initial diagnostic; time-blocked rolling out-of-sample with five-session label overlap purged; shadow forward runs; not implemented or tested.",
+  "main_weights_changed": false,
+  "source_urls": [
+    "https://github.com/wandy1234-cpu/GTP-Codex-03/blob/fff04ae8570dcf2fe2dfb80fec9413c30d4ce852/data/alpha5d/runs/20261127T154321/ranking.json",
+    "https://github.com/wandy1234-cpu/GTP-Codex-03/blob/e687c5ca3aceaaa0efc705e83aec6cca78918454/data/alpha5d/market/2026-12-04.json"
+  ],
+  "private_portfolio_data_included": false
+}
