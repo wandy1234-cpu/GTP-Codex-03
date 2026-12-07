@@ -1,0 +1,38 @@
+{
+  "adapter_version": "alpha5d-pipeline-1.1.2",
+  "run_id": "20261207T152219",
+  "stage": "market",
+  "started_at": "2026-12-07T15:22:19.005547+08:00",
+  "forecast_date": "2026-12-08",
+  "previous_session": "2026-12-07",
+  "sessions": [
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-14"
+  ],
+  "calendar_source": "https://www.sse.com.cn/disclosure/dealinstruc/closed/c/c_20251222_10802510.shtml",
+  "status": "INCOMPLETE",
+  "run_kind": "late_research",
+  "failed_stage": "market",
+  "error": "RuntimeError: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "formal_top5_allowed": false,
+  "ended_at": "2026-12-07T15:23:29.876703+08:00",
+  "retrieval_progress": {
+    "attempted": 0,
+    "succeeded": 0,
+    "failed": 0,
+    "consecutive_failures": 0,
+    "circuit_open": false,
+    "circuit_scope": "per_provider_only",
+    "last_error": null,
+    "recorded_at": "2026-12-07T15:23:29.877439+08:00"
+  },
+  "cached_history_files": 0,
+  "workflow_run_id": "47771095802",
+  "workflow_run_attempt": "1",
+  "evidence_artifact_name": "alpha5d-public-evidence-47771095802-1",
+  "source_commit": "379cf459216b67054d390caa63dc63fd2a81901b",
+  "persisted_at": "2026-12-07T07:23:53.073311+00:00"
+}

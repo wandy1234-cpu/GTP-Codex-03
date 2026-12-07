@@ -1,0 +1,22 @@
+{
+  "adapter_version": "alpha5d-pipeline-1.1.2",
+  "run_id": "20261207T152219",
+  "stage": "market",
+  "started_at": "2026-12-07T15:22:19.005547+08:00",
+  "forecast_date": "2026-12-08",
+  "previous_session": "2026-12-07",
+  "sessions": [
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-14"
+  ],
+  "calendar_source": "https://www.sse.com.cn/disclosure/dealinstruc/closed/c/c_20251222_10802510.shtml",
+  "status": "INCOMPLETE",
+  "run_kind": "late_research",
+  "failed_stage": "market",
+  "error": "RuntimeError: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "formal_top5_allowed": false,
+  "ended_at": "2026-12-07T15:23:29.876703+08:00"
+}
