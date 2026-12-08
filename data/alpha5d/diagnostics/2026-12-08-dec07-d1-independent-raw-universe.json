@@ -1,0 +1,286 @@
+{
+  "record_type": "INDEPENDENT_RAW_PRICE_D1_DIAGNOSTIC",
+  "recorded_at": "2026-12-08T00:40:30.077Z",
+  "cohort": "2026-12-07",
+  "session": "2026-12-07",
+  "source_repo_commit": "e561a79f67a60078f18021441ca907cf455ecca8",
+  "source": "data/alpha5d/market/2026-12-07.json",
+  "cohort_path": "data/alpha5d/cohorts/2026-12-07.json",
+  "original_eligible": 3649,
+  "raw_available": 3649,
+  "excluded_by_later_ranker": [
+    {
+      "symbol": "sh600477",
+      "reason": "liquidity_lt_50m",
+      "raw_close": 2.05
+    },
+    {
+      "symbol": "sh600719",
+      "reason": "liquidity_lt_50m",
+      "raw_close": 5.32
+    },
+    {
+      "symbol": "sh600927",
+      "reason": "liquidity_lt_50m",
+      "raw_close": 12.61
+    },
+    {
+      "symbol": "sh603202",
+      "reason": "liquidity_lt_50m",
+      "raw_close": 46
+    },
+    {
+      "symbol": "sh603239",
+      "reason": "liquidity_lt_50m",
+      "raw_close": 11.33
+    },
+    {
+      "symbol": "sh603335",
+      "reason": "liquidity_lt_50m",
+      "raw_close": 4.23
+    },
+    {
+      "symbol": "sh603348",
+      "reason": "liquidity_lt_50m",
+      "raw_close": 12.5
+    },
+    {
+      "symbol": "sh603400",
+      "reason": "liquidity_lt_50m",
+      "raw_close": 29.56
+    },
+    {
+      "symbol": "sh603677",
+      "reason": "liquidity_lt_50m",
+      "raw_close": 12.72
+    },
+    {
+      "symbol": "sh603778",
+      "reason": "known_suspension",
+      "raw_close": 5.03
+    },
+    {
+      "symbol": "sh605162",
+      "reason": "liquidity_lt_50m",
+      "raw_close": 7.08
+    },
+    {
+      "symbol": "sh688302",
+      "reason": "liquidity_lt_50m",
+      "raw_close": 27.44
+    },
+    {
+      "symbol": "sz001378",
+      "reason": "liquidity_lt_50m",
+      "raw_close": 14.82
+    },
+    {
+      "symbol": "sz002543",
+      "reason": "liquidity_lt_50m",
+      "raw_close": 6.19
+    },
+    {
+      "symbol": "sz300585",
+      "reason": "liquidity_lt_50m",
+      "raw_close": 9.47
+    },
+    {
+      "symbol": "sz300710",
+      "reason": "liquidity_lt_50m",
+      "raw_close": 20
+    },
+    {
+      "symbol": "sz300804",
+      "reason": "liquidity_lt_50m",
+      "raw_close": 32.51
+    }
+  ],
+  "selected": [
+    {
+      "symbol": "sz300366",
+      "name": "创意信息",
+      "reference": 8.28,
+      "close": 7.5,
+      "raw_return": -0.09420289855072461,
+      "eligible_rank_raw_1d": 3572
+    },
+    {
+      "symbol": "sz002642",
+      "name": "荣联科技",
+      "reference": 13.77,
+      "close": 13.45,
+      "raw_return": -0.023238925199709493,
+      "eligible_rank_raw_1d": 2170
+    },
+    {
+      "symbol": "sh600410",
+      "name": "华胜天成",
+      "reference": 27.5,
+      "close": 28.49,
+      "raw_return": 0.03600000000000003,
+      "eligible_rank_raw_1d": 248
+    },
+    {
+      "symbol": "sz300541",
+      "name": "先进数通",
+      "reference": 12.04,
+      "close": 10.92,
+      "raw_return": -0.09302325581395343,
+      "eligible_rank_raw_1d": 3570
+    },
+    {
+      "symbol": "sh600198",
+      "name": "大唐电信",
+      "reference": 8.01,
+      "close": 8.34,
+      "raw_return": 0.04119850187265928,
+      "eligible_rank_raw_1d": 197
+    }
+  ],
+  "mean": -0.026653315538345646,
+  "median": -0.023238925199709493,
+  "raw_d1_top20": [
+    {
+      "symbol": "sz301311",
+      "name": "昆船智能",
+      "raw_return": 0.20023767082590616,
+      "price": 20.2,
+      "prior": 16.83
+    },
+    {
+      "symbol": "sz300741",
+      "name": "华宝股份",
+      "raw_return": 0.20012277470841022,
+      "price": 19.55,
+      "prior": 16.29
+    },
+    {
+      "symbol": "sz300946",
+      "name": "恒而达",
+      "raw_return": 0.20006174745291738,
+      "price": 38.87,
+      "prior": 32.39
+    },
+    {
+      "symbol": "sz300050",
+      "name": "世纪鼎利",
+      "raw_return": 0.19958847736625507,
+      "price": 5.83,
+      "prior": 4.86
+    },
+    {
+      "symbol": "sz301061",
+      "name": "匠心家居",
+      "raw_return": 0.1905860636825103,
+      "price": 51.6,
+      "prior": 43.34
+    },
+    {
+      "symbol": "sz300686",
+      "name": "智动力",
+      "raw_return": 0.11418181818181816,
+      "price": 15.32,
+      "prior": 13.75
+    },
+    {
+      "symbol": "sz000536",
+      "name": "华映科技",
+      "raw_return": 0.10075566750629728,
+      "price": 4.37,
+      "prior": 3.97
+    },
+    {
+      "symbol": "sz000711",
+      "name": "京蓝科技",
+      "raw_return": 0.10073710073710074,
+      "price": 4.48,
+      "prior": 4.07
+    },
+    {
+      "symbol": "sz002172",
+      "name": "澳洋健康",
+      "raw_return": 0.10068649885583514,
+      "price": 4.81,
+      "prior": 4.37
+    },
+    {
+      "symbol": "sh600059",
+      "name": "古越龙山",
+      "raw_return": 0.10063694267515944,
+      "price": 8.64,
+      "prior": 7.85
+    },
+    {
+      "symbol": "sz002713",
+      "name": "东易日盛",
+      "raw_return": 0.1005509641873279,
+      "price": 7.99,
+      "prior": 7.26
+    },
+    {
+      "symbol": "sz002372",
+      "name": "伟星新材",
+      "raw_return": 0.10050890585241734,
+      "price": 8.65,
+      "prior": 7.86
+    },
+    {
+      "symbol": "sh603708",
+      "name": "家家悦",
+      "raw_return": 0.10049751243781091,
+      "price": 11.06,
+      "prior": 10.05
+    },
+    {
+      "symbol": "sz002195",
+      "name": "岩山科技",
+      "raw_return": 0.10038610038610041,
+      "price": 5.7,
+      "prior": 5.18
+    },
+    {
+      "symbol": "sh601778",
+      "name": "晶科科技",
+      "raw_return": 0.1003717472118959,
+      "price": 2.96,
+      "prior": 2.69
+    },
+    {
+      "symbol": "sh600280",
+      "name": "中央商场",
+      "raw_return": 0.10034602076124566,
+      "price": 3.18,
+      "prior": 2.89
+    },
+    {
+      "symbol": "sh603112",
+      "name": "华翔股份",
+      "raw_return": 0.10031545741324921,
+      "price": 17.44,
+      "prior": 15.85
+    },
+    {
+      "symbol": "sh603038",
+      "name": "华立股份",
+      "raw_return": 0.1003062787136293,
+      "price": 14.37,
+      "prior": 13.06
+    },
+    {
+      "symbol": "sz000786",
+      "name": "北新建材",
+      "raw_return": 0.10027100271002709,
+      "price": 16.24,
+      "prior": 14.76
+    },
+    {
+      "symbol": "sz003010",
+      "name": "若羽臣",
+      "raw_return": 0.10018761726078806,
+      "price": 29.32,
+      "prior": 26.65
+    }
+  ],
+  "official_total_return_state": "INCOMPLETE",
+  "note": "D1 raw-price-only proxy, not D5, no corporate-action adjustment independently checked. This uses original eligible universe rather than later ranker; raw market archive can recover 17 names excluded by later adapter. No private data."
+}
