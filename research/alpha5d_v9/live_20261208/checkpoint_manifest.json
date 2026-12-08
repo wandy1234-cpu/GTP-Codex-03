@@ -1,0 +1,22 @@
+{
+  "schema": "v9-checkpoint-manifest-1",
+  "version": "V9.0-poc-2-fixed-refit-20261208",
+  "source_preregistration_commit": "8aa31645e5ffb4939ede9aed57a934444b0be364",
+  "model_sha256": "259f2c30da014f0406ac139fe7419d498f02dcb421567c25cac22961a0ec818b",
+  "full_ranking_sha256": "fb69eebb07eef110e663f93ffc4255022323efab2d53fa075db1dcc7450e18eb",
+  "reproduction_bundle": {
+    "path": "research/alpha5d_v9/live_20261208/reproduction_bundle.zip",
+    "bytes": 12071559,
+    "sha256": "084602acf17f836017d8b6b1f6a21dafd8a006957ce54e5eeda3253798632e0e",
+    "git_blob_sha": "0df9009700c0f7a3319c5e3bae9226bd154de0fe"
+  },
+  "rankings": {
+    "full_features": "reproduction_bundle.zip/v9_run_20261208/ranking.json",
+    "compact_scores": "research/alpha5d_v9/live_20261208/ranking_scores.json",
+    "compact_sha256": "314026805de04dfce931ecdfe55f7640dc9f715fca2ee9f6caa097a7cf434438"
+  },
+  "training_matrix": "reproduction_bundle.zip/v9_run_20261208/training_data.csv.gz",
+  "model": "research/alpha5d_v9/live_20261208/model.txt",
+  "future_inference": "research/alpha5d_v9/live_20261208/source/v9_infer.py",
+  "private_portfolio_data_included": false
+}

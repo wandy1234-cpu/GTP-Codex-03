@@ -1,0 +1,307 @@
+{
+  "schema_version": "1.0",
+  "purpose": "2026-12-08 V9首轮Top5公开证据复核；不修改模型、分数或排名",
+  "reviewed_at_bjt": "2026-12-08T09:43:57.000+08:00",
+  "market_price_date": "2026-12-07",
+  "cutoff_policy": "当日09:25信息单独列为补跑行动参考，不回灌12-07收盘特征，不称08:50冻结预测。公告日期与最晚已公开时间分列；未取得精确时间时记null。",
+  "price_independence_note": "所列公开行情是相对本次模型数据接口的独立页面核对；并不证明这些供应商彼此拥有独立底层数据源。所有价格均为元。",
+  "stocks": [
+    {
+      "rank": 1,
+      "code": "002900",
+      "name": "哈三联",
+      "expected_previous_close": 11.76,
+      "price_check": {
+        "matched": true,
+        "observed_previous_close": 11.76,
+        "price_date": "2026-12-07",
+        "source_url": "https://quote.cfi.cn/002900.html",
+        "source_ref": "turn434167144search0",
+        "retrieval_note": "搜索索引显示12-07 15:00收盘11.76/+10.01%；打开时页面已切12-08 09:25，昨收仍11.76。"
+      },
+      "known_facts": [
+        {
+          "fact": "12-07收盘涨10.01%，成交额4.852652亿元，换手21.86%。",
+          "source_url": "https://quote.cfi.cn/002900.html",
+          "source_ref": "turn434167144search0",
+          "event_date": "2026-12-07",
+          "published_at": null,
+          "source_type": "secondary_market_data"
+        },
+        {
+          "fact": "公司2026前三季营收6.2313亿元，归母净亏9429.49万元，较同期减亏；第三季单季净亏5010.10万元。",
+          "source_url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12674113&stockid=002900",
+          "source_ref": "turn975484696search1",
+          "event_date": "2026-09-30",
+          "document_date": "2026-10-28",
+          "published_at": null,
+          "source_type": "issuer_report_republished"
+        },
+        {
+          "fact": "人民财讯12-04 14:58援引公司消息，子公司北京哈三联科技研发的对乙酰氨基酚布洛芬片获批上市。",
+          "source_url": "https://finance.eastmoney.com/a/202612043947629464.html",
+          "source_ref": "turn696083146view1",
+          "event_date": null,
+          "published_at": "2026-12-04T14:58:00+08:00",
+          "source_type": "secondary_report_attributed_to_issuer",
+          "limitations": "本轮未直接取得公司官微原文或NMPA批件，不把后续销售利润视为已证实。"
+        }
+      ],
+      "post_cutoff_action_observation": {
+        "as_of_bjt": "2026-12-08T09:25:00+08:00",
+        "price": 11.1,
+        "change_pct": -5.61,
+        "source_url": "https://quote.cfi.cn/002900.html",
+        "source_ref": "turn399304867view0",
+        "note": "开盘集合竞价时点，不是09:43实时价，也不回写昨日模型输入。"
+      },
+      "market_theme_inference": "创新药、医美/敷料、镇痛药获批题材与资金关注可能相关；涨停原因属于市场解释。",
+      "risk_points": [
+        "仍处亏损，新产品批准不等于利润兑现。",
+        "昨日高换手涨停后，今日09:25已明显低开，强势延续需盘中验证。",
+        "模型提供5日+22.37%、量比3.23，本轮未用完整历史序列独立复算，不能把这两项标成公告证实。"
+      ],
+      "unverified": [
+        "NMPA原始批准文号/精确批准日",
+        "新药订单或收入贡献",
+        "截至当前全部最新公告的穷尽性"
+      ],
+      "action_implication": "保留Rank1，行动列应为等待企稳/承接验证，不能因排名第一直接追买。",
+      "source_quality_note": "CFI财务EPS字段与公告不一致；财务数字以发行人报告为准，CFI仅用于带日期行情核对。"
+    },
+    {
+      "rank": 2,
+      "code": "600356",
+      "name": "恒丰纸业",
+      "expected_previous_close": 10.58,
+      "price_check": {
+        "matched": true,
+        "observed_previous_close": 10.58,
+        "price_date": "2026-12-07",
+        "source_url": "https://data.cfi.cn/cfi_lhb_stock.aspx?stockcode=600356",
+        "source_ref": "turn434167144search2",
+        "retrieval_note": "12-07 15:00:02，收盘10.58/+9.98%。"
+      },
+      "known_facts": [
+        {
+          "fact": "12-07收盘涨9.98%，成交额1.394592亿元，换手4.47%。",
+          "source_url": "https://data.cfi.cn/cfi_lhb_stock.aspx?stockcode=600356",
+          "source_ref": "turn434167144search2",
+          "event_date": "2026-12-07",
+          "published_at": null,
+          "source_type": "secondary_market_data"
+        },
+        {
+          "fact": "12-04异动公告确认12-01至12-03三个交易日累计涨幅偏离超过20%；自查经营正常，无应披露未披露重大事项。",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225706184.PDF",
+          "source_ref": "turn800171869view2",
+          "event_date": "2026-12-03",
+          "document_date": "2026-12-04",
+          "published_at": null,
+          "source_type": "issuer_original_pdf"
+        },
+        {
+          "fact": "公告称董事、高管、控股股东在所述异动期间未买卖公司股票。",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225706184.PDF",
+          "source_ref": "turn800171869view2",
+          "event_date": "2026-12-03",
+          "document_date": "2026-12-04",
+          "published_at": null,
+          "source_type": "issuer_original_pdf"
+        }
+      ],
+      "market_theme_inference": "纸业/消费轮动与低价股资金偏好属于市场层面的解释，本轮未证实新增公司级催化。",
+      "risk_points": [
+        "已出现异动公告、随后再次涨停，短期拥挤与跳空风险上升。",
+        "公司明确经营及行业政策无重大变化，不能将价格强势包装为已确认重组或新业务。"
+      ],
+      "unverified": [
+        "12-04之后是否另有未索引的最新异动公告",
+        "新增重大订单或重组催化"
+      ],
+      "action_implication": "保留Rank2，只观察可交易回落和承接；一字板不能假设按前收成交。"
+    },
+    {
+      "rank": 3,
+      "code": "300946",
+      "name": "恒而达",
+      "expected_previous_close": 38.87,
+      "price_check": {
+        "matched": true,
+        "observed_previous_close": 38.87,
+        "price_date": "2026-12-07",
+        "source_url": "https://data.10jqka.com.cn/market/lhbgg/code/300946/?date=2026-12-07&rid=40",
+        "source_ref": "turn399304867view2",
+        "retrieval_note": "12-07龙虎榜历史行38.8700；因日收盘涨幅达到15%上榜。"
+      },
+      "known_facts": [
+        {
+          "fact": "12-07收盘38.87元，公开行情报道涨20.01%；龙虎榜列示买入7000.44万元、卖出4590.03万元。",
+          "source_url": "https://data.10jqka.com.cn/market/lhbgg/code/300946/?date=2026-12-07&rid=40",
+          "source_ref": "turn399304867view2",
+          "event_date": "2026-12-07",
+          "published_at": null,
+          "source_type": "secondary_market_data",
+          "additional_url": "https://www.dabanke.com/lhbd-300946-20261207.html"
+        },
+        {
+          "fact": "2026三季报：前三季归母净利3678.83万元，同比降16.49%；Q3单季758.64万元，同比增703.87%；前三季经营现金流-3338.01万元。",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225641739.PDF",
+          "source_ref": "turn395480468view0",
+          "event_date": "2026-09-30",
+          "document_date": "2026-10-30",
+          "published_at": null,
+          "source_type": "issuer_original_pdf"
+        },
+        {
+          "fact": "公司对Q3利润改善解释包括SMS整合与滚动功能部件；SMS当季收入同比增61.98%，滚动功能部件当季收入同比增60.20%。",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225641739.PDF",
+          "source_ref": "turn395480468view0",
+          "event_date": "2026-09-30",
+          "document_date": "2026-10-30",
+          "published_at": null,
+          "source_type": "issuer_original_pdf"
+        }
+      ],
+      "market_theme_inference": "人形机器人、行星滚柱丝杠、滚动功能部件是媒体归因；本轮未查到12-07新增重大订单公告。",
+      "risk_points": [
+        "单日20%涨停后追价波动大。",
+        "单季利润高增与前三季利润下降同时存在，不能只写703.87%。",
+        "经营现金流为负，不宜把题材热度直接解释成全年高增长。"
+      ],
+      "unverified": [
+        "12-07机器人题材是否对应新增公司订单",
+        "截至当前减持/异动公告的穷尽性"
+      ],
+      "action_implication": "保留Rank3，等待有成交的回落/承接，不在涨停价假设买入。"
+    },
+    {
+      "rank": 4,
+      "code": "603232",
+      "name": "格尔软件",
+      "expected_previous_close": 21.31,
+      "price_check": {
+        "matched": true,
+        "observed_previous_close": 21.31,
+        "price_date": "2026-12-07",
+        "source_url": "https://cn.investing.com/equities/shanghai-koal-software-historical-data",
+        "source_ref": "turn399304867view4",
+        "retrieval_note": "12-07开高低收均21.31，涨10.02%；12-04同样一字板。"
+      },
+      "known_facts": [
+        {
+          "fact": "12-08风险公告确认近10交易日股价涨79.23%，12-07再涨停。",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-12-08/1225710851.PDF",
+          "source_ref": "turn356094033view0",
+          "event_date": "2026-12-07",
+          "document_date": "2026-12-08",
+          "published_at": null,
+          "known_public_no_later_than_bjt": "2026-12-07T22:40:00+08:00",
+          "availability_evidence_url": "https://m.nbd.com.cn/articles/2026-12-07/4672131.html",
+          "source_type": "issuer_original_pdf"
+        },
+        {
+          "fact": "公告称抗量子密码业务仍在推广初期，收入占比极小、利润贡献有限，后续贡献存在重大不确定性。",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-12-08/1225710851.PDF",
+          "source_ref": "turn356094033view0",
+          "event_date": "2026-12-07",
+          "document_date": "2026-12-08",
+          "published_at": null,
+          "source_type": "issuer_original_pdf"
+        },
+        {
+          "fact": "前三季归母净亏8055.72万元、扣非净亏9849.70万元；实际控制人陆海天减持计划截至公告尚未实施完，减持期至12-09，计划上限465万股/总股本1.9996%。",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-12-08/1225710851.PDF",
+          "source_ref": "turn356094033view0",
+          "event_date": "2026-12-07",
+          "document_date": "2026-12-08",
+          "published_at": null,
+          "source_type": "issuer_original_pdf"
+        }
+      ],
+      "calculations": [
+        {
+          "metric": "过去5个有效交易日收盘累计涨幅",
+          "value_pct": 50.92,
+          "formula": "(21.31 / 14.12 - 1) * 100",
+          "start_close_date": "2026-11-30",
+          "end_close_date": "2026-12-07",
+          "source_url": "https://cn.investing.com/equities/shanghai-koal-software-historical-data",
+          "note": "只属过去动量，不是未来收益。"
+        }
+      ],
+      "market_theme_inference": "抗量子密码热度是市场主题；商业收入兑现没有得到证实。",
+      "risk_points": [
+        "公司明确提示业务贡献极小，不能把主题商业化当作未来五日确定性催化。",
+        "近10日涨79.23%、连续一字板，执行价格及可买入性风险很高。",
+        "实控人减持窗口尚未结束，且前三季亏损。"
+      ],
+      "unverified": [
+        "本轮未证明未来五日新增订单或业绩贡献"
+      ],
+      "action_implication": "保留Rank4用于如实检验模型；行动列宜明确暂不追高、仅观察，不以降风险名义从研究榜剔除。"
+    },
+    {
+      "rank": 5,
+      "code": "000521",
+      "name": "长虹美菱",
+      "expected_previous_close": 5.52,
+      "price_check": {
+        "matched": true,
+        "observed_previous_close": 5.52,
+        "price_date": "2026-12-07",
+        "source_url": "https://www.zhunshangshi.com/hq/detail.php?tab=flow&ts_code=000521.SZ",
+        "source_ref": "turn399304867view3",
+        "retrieval_note": "明确12-07历史收盘行5.52/+9.96%，与12-04 5.02区分。"
+      },
+      "known_facts": [
+        {
+          "fact": "12-08署期异动公告确认12-04和12-07两个交易日涨幅偏离累计25.40%。",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-12-08/1225712540.PDF",
+          "source_ref": "turn800171869view1",
+          "event_date": "2026-12-07",
+          "document_date": "2026-12-08",
+          "published_at": null,
+          "known_public_no_later_than_bjt": "2026-12-07T20:32:52+08:00",
+          "availability_evidence_url": "https://www.cfi.net.cn/p20261207001427.html",
+          "source_type": "issuer_original_pdf"
+        },
+        {
+          "fact": "前三季营收227.68亿元，同比降10.34%；归母净利844.87万元，同比降98.27%；扣非净亏8248.10万元；公司称经营环境未有重大变化、无应披露未披露重大事项。",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-12-08/1225712540.PDF",
+          "source_ref": "turn800171869view1",
+          "event_date": "2026-09-30",
+          "document_date": "2026-12-08",
+          "published_at": null,
+          "source_type": "issuer_original_pdf"
+        },
+        {
+          "fact": "香港长虹增持的是B股：计划1350万至2700万股，已增1452.9498万股，占总股本1.41%；计划仍实施中。",
+          "source_url": "https://static.cninfo.com.cn/finalpage/2026-12-08/1225712540.PDF",
+          "source_ref": "turn800171869view1",
+          "event_date": "2026-12-07",
+          "document_date": "2026-12-08",
+          "published_at": null,
+          "source_type": "issuer_original_pdf"
+        }
+      ],
+      "market_theme_inference": "消费/家电政策预期可以是市场主题，但本轮没有证实新增公司级订单或利润拐点。",
+      "risk_points": [
+        "利润大幅下降且扣非为负，与股价连续涨停背离。",
+        "不能把B股增持误称为A股新增直接买盘。",
+        "公告未确认新的重大事项。"
+      ],
+      "unverified": [
+        "近期家电政策对该公司具体销量、利润的增量贡献",
+        "截至当前公告检索的穷尽性"
+      ],
+      "action_implication": "保留Rank5，观察回落承接，避免将消费题材写成已实现的业绩改善。"
+    }
+  ],
+  "cross_name_summary": "五个昨收全部匹配。模型榜呈显著涨停/强动量集中，价格核验通过不等于事件质量或成交可执行性通过。三家存在近期异动/风险公告；格尔风险最明确，哈三联已观察到今日09:25低开。",
+  "limitations": [
+    "本文件为公开证据复核，不是全量公告数据库证明。",
+    "未取得每家最新全量公告API，未发现不能等同不存在。",
+    "未使用12-08盘中价格训练或改榜；新增竞价信息只能进入盘中补跑行动提示。"
+  ]
+}

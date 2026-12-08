@@ -1,0 +1,566 @@
+{
+  "schema": "v9_market_audit_v1",
+  "audit_created_at": "2026-12-08T01:37:27.194802+00:00",
+  "report_context": "2026-12-08 manual intraday rerun, based strictly on 2026-12-07 closed data; no live 2026-12-08 quotes used",
+  "market_asof": "2026-12-07T15:00:00+08:00",
+  "market_captured_at": "2026-12-07T20:52:25.308577+08:00",
+  "run_generated_at": "2026-12-08T05:00:46.246588+08:00",
+  "cutoff": "2026-12-08T08:50:00+08:00",
+  "is_live_intraday_data": false,
+  "forecast_sessions": [
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-14"
+  ],
+  "input_sha256": "b44d02dd88b1a20caa62d0e19dee900937eb1414f2f677a45393329c21d86852",
+  "market_file_sha256": "414e24b3a605cd86f09b476ce52816e33f54dba775b47399086dd442333a62b1",
+  "review_file_sha256": "84364f51b42086aff19c4b5d57b8723e1ea33d54f281255e97e95cb255aeca52",
+  "ranking_file_sha256": "5f41639b2bbf122fc5a44cc03ede22c3710648cb2a5113189b70fe0325c912e9",
+  "market_all_5223": {
+    "count": 5223,
+    "advancers": 1534,
+    "decliners": 3554,
+    "unchanged": 135,
+    "median_change_percent": -1.474,
+    "mean_change_percent": -1.4240151254068543,
+    "total_amount_CNY": 1573883654248.0,
+    "total_amount_CNY_yi": 15738.83654248,
+    "total_amount_CNY_wan_yi": 1.573883654248,
+    "advance_fraction": 0.2937009381581467,
+    "zero_trade_count": 1,
+    "zero_volume_count": 3,
+    "zero_amount_count": 3
+  },
+  "by_exchange": {
+    "sh": {
+      "count": 2318,
+      "advancers": 729,
+      "decliners": 1519,
+      "unchanged": 70,
+      "median_change_percent": -1.268,
+      "mean_change_percent": -1.3542157031924071,
+      "total_amount_CNY": 732825962087.0,
+      "total_amount_CNY_yi": 7328.25962087,
+      "total_amount_CNY_wan_yi": 0.732825962087,
+      "advance_fraction": 0.31449525452976707,
+      "zero_trade_count": 0,
+      "zero_volume_count": 2,
+      "zero_amount_count": 2
+    },
+    "sz": {
+      "count": 2905,
+      "advancers": 805,
+      "decliners": 2035,
+      "unchanged": 65,
+      "median_change_percent": -1.635,
+      "mean_change_percent": -1.4797104991394148,
+      "total_amount_CNY": 841057692161.0,
+      "total_amount_CNY_yi": 8410.57692161,
+      "total_amount_CNY_wan_yi": 0.841057692161,
+      "advance_fraction": 0.27710843373493976,
+      "zero_trade_count": 1,
+      "zero_volume_count": 1,
+      "zero_amount_count": 1
+    }
+  },
+  "eligible_3654": {
+    "count": 3654,
+    "advancers": 1149,
+    "decliners": 2422,
+    "unchanged": 83,
+    "median_change_percent": -1.555,
+    "mean_change_percent": -1.437440065681445,
+    "total_amount_CNY": 1508076023429.0,
+    "total_amount_CNY_yi": 15080.76023429,
+    "total_amount_CNY_wan_yi": 1.508076023429,
+    "advance_fraction": 0.31444991789819376,
+    "zero_trade_count": 0,
+    "zero_volume_count": 0,
+    "zero_amount_count": 0
+  },
+  "unit_notes": {
+    "changepercent": "percent, e.g. -1 means -1%; provider field used as reported",
+    "amount": "CNY yuan; sum of individual Shanghai+Shenzhen A-share records, no BSE, ETFs, funds or bonds",
+    "all_universe": "includes ST/new listings/zero volume records in the original 5223-row source; eligibility filters are applied only in the separate 3654 ranking scope"
+  },
+  "review_cross_source_audit": {
+    "sample_count": 20,
+    "passed_independent": 20,
+    "board_counts": {
+      "sh_main": 5,
+      "star": 5,
+      "sz_main": 5,
+      "chinext": 5
+    },
+    "checks": [
+      {
+        "symbol": "sh605018",
+        "board": "sh_main",
+        "security_date": "2026-12-07",
+        "sina_close": 11.75,
+        "tencent_close": 11.75,
+        "daily_close": 11.75,
+        "identity_matches": true,
+        "source_urls": [
+          "https://qt.gtimg.cn/q=sh605018,sh600769,sh600527,sh600674,sh600235,sh688845,sh688165,sh688816,sh688553,sh688081,sz002388,sz002949,sz002735,sz000301,sz000536,sz301209,sz301618,sz301032,sz301299,sz301311",
+          "https://finance.sina.com.cn/realstock/company/sh605018/hisdata_klc2/klc_kl.js"
+        ],
+        "market_raw_close": 11.75,
+        "all_four_closes_agree": true,
+        "board_matches_symbol": true,
+        "security_date_matches": true,
+        "passed_independent": true
+      },
+      {
+        "symbol": "sh600769",
+        "board": "sh_main",
+        "security_date": "2026-12-07",
+        "sina_close": 9.87,
+        "tencent_close": 9.87,
+        "daily_close": 9.87,
+        "identity_matches": true,
+        "source_urls": [
+          "https://qt.gtimg.cn/q=sh605018,sh600769,sh600527,sh600674,sh600235,sh688845,sh688165,sh688816,sh688553,sh688081,sz002388,sz002949,sz002735,sz000301,sz000536,sz301209,sz301618,sz301032,sz301299,sz301311",
+          "https://finance.sina.com.cn/realstock/company/sh600769/hisdata_klc2/klc_kl.js"
+        ],
+        "market_raw_close": 9.87,
+        "all_four_closes_agree": true,
+        "board_matches_symbol": true,
+        "security_date_matches": true,
+        "passed_independent": true
+      },
+      {
+        "symbol": "sh600527",
+        "board": "sh_main",
+        "security_date": "2026-12-07",
+        "sina_close": 1.82,
+        "tencent_close": 1.82,
+        "daily_close": 1.82,
+        "identity_matches": true,
+        "source_urls": [
+          "https://qt.gtimg.cn/q=sh605018,sh600769,sh600527,sh600674,sh600235,sh688845,sh688165,sh688816,sh688553,sh688081,sz002388,sz002949,sz002735,sz000301,sz000536,sz301209,sz301618,sz301032,sz301299,sz301311",
+          "https://finance.sina.com.cn/realstock/company/sh600527/hisdata_klc2/klc_kl.js"
+        ],
+        "market_raw_close": 1.82,
+        "all_four_closes_agree": true,
+        "board_matches_symbol": true,
+        "security_date_matches": true,
+        "passed_independent": true
+      },
+      {
+        "symbol": "sh600674",
+        "board": "sh_main",
+        "security_date": "2026-12-07",
+        "sina_close": 18.8,
+        "tencent_close": 18.8,
+        "daily_close": 18.8,
+        "identity_matches": true,
+        "source_urls": [
+          "https://qt.gtimg.cn/q=sh605018,sh600769,sh600527,sh600674,sh600235,sh688845,sh688165,sh688816,sh688553,sh688081,sz002388,sz002949,sz002735,sz000301,sz000536,sz301209,sz301618,sz301032,sz301299,sz301311",
+          "https://finance.sina.com.cn/realstock/company/sh600674/hisdata_klc2/klc_kl.js"
+        ],
+        "market_raw_close": 18.8,
+        "all_four_closes_agree": true,
+        "board_matches_symbol": true,
+        "security_date_matches": true,
+        "passed_independent": true
+      },
+      {
+        "symbol": "sh600235",
+        "board": "sh_main",
+        "security_date": "2026-12-07",
+        "sina_close": 5.67,
+        "tencent_close": 5.67,
+        "daily_close": 5.67,
+        "identity_matches": true,
+        "source_urls": [
+          "https://qt.gtimg.cn/q=sh605018,sh600769,sh600527,sh600674,sh600235,sh688845,sh688165,sh688816,sh688553,sh688081,sz002388,sz002949,sz002735,sz000301,sz000536,sz301209,sz301618,sz301032,sz301299,sz301311",
+          "https://finance.sina.com.cn/realstock/company/sh600235/hisdata_klc2/klc_kl.js"
+        ],
+        "market_raw_close": 5.67,
+        "all_four_closes_agree": true,
+        "board_matches_symbol": true,
+        "security_date_matches": true,
+        "passed_independent": true
+      },
+      {
+        "symbol": "sh688845",
+        "board": "star",
+        "security_date": "2026-12-07",
+        "sina_close": 55.5,
+        "tencent_close": 55.5,
+        "daily_close": 55.5,
+        "identity_matches": true,
+        "source_urls": [
+          "https://qt.gtimg.cn/q=sh605018,sh600769,sh600527,sh600674,sh600235,sh688845,sh688165,sh688816,sh688553,sh688081,sz002388,sz002949,sz002735,sz000301,sz000536,sz301209,sz301618,sz301032,sz301299,sz301311",
+          "https://finance.sina.com.cn/realstock/company/sh688845/hisdata_klc2/klc_kl.js"
+        ],
+        "market_raw_close": 55.5,
+        "all_four_closes_agree": true,
+        "board_matches_symbol": true,
+        "security_date_matches": true,
+        "passed_independent": true
+      },
+      {
+        "symbol": "sh688165",
+        "board": "star",
+        "security_date": "2026-12-07",
+        "sina_close": 14.1,
+        "tencent_close": 14.1,
+        "daily_close": 14.1,
+        "identity_matches": true,
+        "source_urls": [
+          "https://qt.gtimg.cn/q=sh605018,sh600769,sh600527,sh600674,sh600235,sh688845,sh688165,sh688816,sh688553,sh688081,sz002388,sz002949,sz002735,sz000301,sz000536,sz301209,sz301618,sz301032,sz301299,sz301311",
+          "https://finance.sina.com.cn/realstock/company/sh688165/hisdata_klc2/klc_kl.js"
+        ],
+        "market_raw_close": 14.1,
+        "all_four_closes_agree": true,
+        "board_matches_symbol": true,
+        "security_date_matches": true,
+        "passed_independent": true
+      },
+      {
+        "symbol": "sh688816",
+        "board": "star",
+        "security_date": "2026-12-07",
+        "sina_close": 42.55,
+        "tencent_close": 42.55,
+        "daily_close": 42.55,
+        "identity_matches": true,
+        "source_urls": [
+          "https://qt.gtimg.cn/q=sh605018,sh600769,sh600527,sh600674,sh600235,sh688845,sh688165,sh688816,sh688553,sh688081,sz002388,sz002949,sz002735,sz000301,sz000536,sz301209,sz301618,sz301032,sz301299,sz301311",
+          "https://finance.sina.com.cn/realstock/company/sh688816/hisdata_klc2/klc_kl.js"
+        ],
+        "market_raw_close": 42.55,
+        "all_four_closes_agree": true,
+        "board_matches_symbol": true,
+        "security_date_matches": true,
+        "passed_independent": true
+      },
+      {
+        "symbol": "sh688553",
+        "board": "star",
+        "security_date": "2026-12-07",
+        "sina_close": 9.63,
+        "tencent_close": 9.63,
+        "daily_close": 9.63,
+        "identity_matches": true,
+        "source_urls": [
+          "https://qt.gtimg.cn/q=sh605018,sh600769,sh600527,sh600674,sh600235,sh688845,sh688165,sh688816,sh688553,sh688081,sz002388,sz002949,sz002735,sz000301,sz000536,sz301209,sz301618,sz301032,sz301299,sz301311",
+          "https://finance.sina.com.cn/realstock/company/sh688553/hisdata_klc2/klc_kl.js"
+        ],
+        "market_raw_close": 9.63,
+        "all_four_closes_agree": true,
+        "board_matches_symbol": true,
+        "security_date_matches": true,
+        "passed_independent": true
+      },
+      {
+        "symbol": "sh688081",
+        "board": "star",
+        "security_date": "2026-12-07",
+        "sina_close": 28.52,
+        "tencent_close": 28.52,
+        "daily_close": 28.52,
+        "identity_matches": true,
+        "source_urls": [
+          "https://qt.gtimg.cn/q=sh605018,sh600769,sh600527,sh600674,sh600235,sh688845,sh688165,sh688816,sh688553,sh688081,sz002388,sz002949,sz002735,sz000301,sz000536,sz301209,sz301618,sz301032,sz301299,sz301311",
+          "https://finance.sina.com.cn/realstock/company/sh688081/hisdata_klc2/klc_kl.js"
+        ],
+        "market_raw_close": 28.52,
+        "all_four_closes_agree": true,
+        "board_matches_symbol": true,
+        "security_date_matches": true,
+        "passed_independent": true
+      },
+      {
+        "symbol": "sz002388",
+        "board": "sz_main",
+        "security_date": "2026-12-07",
+        "sina_close": 5.0,
+        "tencent_close": 5.0,
+        "daily_close": 5.0,
+        "identity_matches": true,
+        "source_urls": [
+          "https://qt.gtimg.cn/q=sh605018,sh600769,sh600527,sh600674,sh600235,sh688845,sh688165,sh688816,sh688553,sh688081,sz002388,sz002949,sz002735,sz000301,sz000536,sz301209,sz301618,sz301032,sz301299,sz301311",
+          "https://finance.sina.com.cn/realstock/company/sz002388/hisdata_klc2/klc_kl.js"
+        ],
+        "market_raw_close": 5.0,
+        "all_four_closes_agree": true,
+        "board_matches_symbol": true,
+        "security_date_matches": true,
+        "passed_independent": true
+      },
+      {
+        "symbol": "sz002949",
+        "board": "sz_main",
+        "security_date": "2026-12-07",
+        "sina_close": 10.16,
+        "tencent_close": 10.16,
+        "daily_close": 10.16,
+        "identity_matches": true,
+        "source_urls": [
+          "https://qt.gtimg.cn/q=sh605018,sh600769,sh600527,sh600674,sh600235,sh688845,sh688165,sh688816,sh688553,sh688081,sz002388,sz002949,sz002735,sz000301,sz000536,sz301209,sz301618,sz301032,sz301299,sz301311",
+          "https://finance.sina.com.cn/realstock/company/sz002949/hisdata_klc2/klc_kl.js"
+        ],
+        "market_raw_close": 10.16,
+        "all_four_closes_agree": true,
+        "board_matches_symbol": true,
+        "security_date_matches": true,
+        "passed_independent": true
+      },
+      {
+        "symbol": "sz002735",
+        "board": "sz_main",
+        "security_date": "2026-12-07",
+        "sina_close": 9.23,
+        "tencent_close": 9.23,
+        "daily_close": 9.23,
+        "identity_matches": true,
+        "source_urls": [
+          "https://qt.gtimg.cn/q=sh605018,sh600769,sh600527,sh600674,sh600235,sh688845,sh688165,sh688816,sh688553,sh688081,sz002388,sz002949,sz002735,sz000301,sz000536,sz301209,sz301618,sz301032,sz301299,sz301311",
+          "https://finance.sina.com.cn/realstock/company/sz002735/hisdata_klc2/klc_kl.js"
+        ],
+        "market_raw_close": 9.23,
+        "all_four_closes_agree": true,
+        "board_matches_symbol": true,
+        "security_date_matches": true,
+        "passed_independent": true
+      },
+      {
+        "symbol": "sz000301",
+        "board": "sz_main",
+        "security_date": "2026-12-07",
+        "sina_close": 8.97,
+        "tencent_close": 8.97,
+        "daily_close": 8.97,
+        "identity_matches": true,
+        "source_urls": [
+          "https://qt.gtimg.cn/q=sh605018,sh600769,sh600527,sh600674,sh600235,sh688845,sh688165,sh688816,sh688553,sh688081,sz002388,sz002949,sz002735,sz000301,sz000536,sz301209,sz301618,sz301032,sz301299,sz301311",
+          "https://finance.sina.com.cn/realstock/company/sz000301/hisdata_klc2/klc_kl.js"
+        ],
+        "market_raw_close": 8.97,
+        "all_four_closes_agree": true,
+        "board_matches_symbol": true,
+        "security_date_matches": true,
+        "passed_independent": true
+      },
+      {
+        "symbol": "sz000536",
+        "board": "sz_main",
+        "security_date": "2026-12-07",
+        "sina_close": 4.37,
+        "tencent_close": 4.37,
+        "daily_close": 4.37,
+        "identity_matches": true,
+        "source_urls": [
+          "https://qt.gtimg.cn/q=sh605018,sh600769,sh600527,sh600674,sh600235,sh688845,sh688165,sh688816,sh688553,sh688081,sz002388,sz002949,sz002735,sz000301,sz000536,sz301209,sz301618,sz301032,sz301299,sz301311",
+          "https://finance.sina.com.cn/realstock/company/sz000536/hisdata_klc2/klc_kl.js"
+        ],
+        "market_raw_close": 4.37,
+        "all_four_closes_agree": true,
+        "board_matches_symbol": true,
+        "security_date_matches": true,
+        "passed_independent": true
+      },
+      {
+        "symbol": "sz301209",
+        "board": "chinext",
+        "security_date": "2026-12-07",
+        "sina_close": 48.59,
+        "tencent_close": 48.59,
+        "daily_close": 48.59,
+        "identity_matches": true,
+        "source_urls": [
+          "https://qt.gtimg.cn/q=sh605018,sh600769,sh600527,sh600674,sh600235,sh688845,sh688165,sh688816,sh688553,sh688081,sz002388,sz002949,sz002735,sz000301,sz000536,sz301209,sz301618,sz301032,sz301299,sz301311",
+          "https://finance.sina.com.cn/realstock/company/sz301209/hisdata_klc2/klc_kl.js"
+        ],
+        "market_raw_close": 48.59,
+        "all_four_closes_agree": true,
+        "board_matches_symbol": true,
+        "security_date_matches": true,
+        "passed_independent": true
+      },
+      {
+        "symbol": "sz301618",
+        "board": "chinext",
+        "security_date": "2026-12-07",
+        "sina_close": 32.27,
+        "tencent_close": 32.27,
+        "daily_close": 32.27,
+        "identity_matches": true,
+        "source_urls": [
+          "https://qt.gtimg.cn/q=sh605018,sh600769,sh600527,sh600674,sh600235,sh688845,sh688165,sh688816,sh688553,sh688081,sz002388,sz002949,sz002735,sz000301,sz000536,sz301209,sz301618,sz301032,sz301299,sz301311",
+          "https://finance.sina.com.cn/realstock/company/sz301618/hisdata_klc2/klc_kl.js"
+        ],
+        "market_raw_close": 32.27,
+        "all_four_closes_agree": true,
+        "board_matches_symbol": true,
+        "security_date_matches": true,
+        "passed_independent": true
+      },
+      {
+        "symbol": "sz301032",
+        "board": "chinext",
+        "security_date": "2026-12-07",
+        "sina_close": 8.06,
+        "tencent_close": 8.06,
+        "daily_close": 8.06,
+        "identity_matches": true,
+        "source_urls": [
+          "https://qt.gtimg.cn/q=sh605018,sh600769,sh600527,sh600674,sh600235,sh688845,sh688165,sh688816,sh688553,sh688081,sz002388,sz002949,sz002735,sz000301,sz000536,sz301209,sz301618,sz301032,sz301299,sz301311",
+          "https://finance.sina.com.cn/realstock/company/sz301032/hisdata_klc2/klc_kl.js"
+        ],
+        "market_raw_close": 8.06,
+        "all_four_closes_agree": true,
+        "board_matches_symbol": true,
+        "security_date_matches": true,
+        "passed_independent": true
+      },
+      {
+        "symbol": "sz301299",
+        "board": "chinext",
+        "security_date": "2026-12-07",
+        "sina_close": 37.16,
+        "tencent_close": 37.16,
+        "daily_close": 37.16,
+        "identity_matches": true,
+        "source_urls": [
+          "https://qt.gtimg.cn/q=sh605018,sh600769,sh600527,sh600674,sh600235,sh688845,sh688165,sh688816,sh688553,sh688081,sz002388,sz002949,sz002735,sz000301,sz000536,sz301209,sz301618,sz301032,sz301299,sz301311",
+          "https://finance.sina.com.cn/realstock/company/sz301299/hisdata_klc2/klc_kl.js"
+        ],
+        "market_raw_close": 37.16,
+        "all_four_closes_agree": true,
+        "board_matches_symbol": true,
+        "security_date_matches": true,
+        "passed_independent": true
+      },
+      {
+        "symbol": "sz301311",
+        "board": "chinext",
+        "security_date": "2026-12-07",
+        "sina_close": 20.2,
+        "tencent_close": 20.2,
+        "daily_close": 20.2,
+        "identity_matches": true,
+        "source_urls": [
+          "https://qt.gtimg.cn/q=sh605018,sh600769,sh600527,sh600674,sh600235,sh688845,sh688165,sh688816,sh688553,sh688081,sz002388,sz002949,sz002735,sz000301,sz000536,sz301209,sz301618,sz301032,sz301299,sz301311",
+          "https://finance.sina.com.cn/realstock/company/sz301311/hisdata_klc2/klc_kl.js"
+        ],
+        "market_raw_close": 20.2,
+        "all_four_closes_agree": true,
+        "board_matches_symbol": true,
+        "security_date_matches": true,
+        "passed_independent": true
+      }
+    ],
+    "verification_scope": "recomputed archived cross-source close equality and compared market raw records; no fresh online prices requested"
+  },
+  "closed_market_cross_source_audit": {
+    "sample_count": 20,
+    "passed_independent": 20,
+    "archived_reported_count": 20,
+    "same_time_snapshot_gate_count": 0,
+    "note": "Earlier same-time snapshot checks are false because after-close source update times differ. Later 15:00 minute/daily-close frozen verification passes 20/20; do not portray the earlier false flags as 20/20 same-time live validation."
+  },
+  "ranking_audit": {
+    "reported_health": "COMPLETE",
+    "input_count": 5223,
+    "eligible_count": 3654,
+    "unique_ranking_count": 3654,
+    "all_ranks_contiguous": true,
+    "ranking_review_eligible_sets_agree": true,
+    "top20_matches_review": true,
+    "top5_matches_review": true,
+    "reference_close_matches_market_count": 3654,
+    "reference_close_mismatches": [],
+    "excluded_count": 1569,
+    "exclusion_reason_counts": {
+      "liquidity_lt_50m": 1360,
+      "st": 192,
+      "listing_lt_60_sessions": 14,
+      "known_suspension": 2,
+      "technical_warmup_60_bars": 1
+    },
+    "overlap_between_eligible_and_excluded": [],
+    "unaccounted_market_symbols": [],
+    "industry_counts": {
+      "食品饮料": 83,
+      "计算机": 261,
+      "家用电器": 69,
+      "公用事业": 104,
+      "农林牧渔": 65,
+      "轻工制造": 70,
+      "商贸零售": 76,
+      "纺织服饰": 51,
+      "医药生物": 309,
+      "社会服务": 44,
+      "环保": 57,
+      "交通运输": 81,
+      "建筑装饰": 75,
+      "电子": 453,
+      "通信": 105,
+      "石油石化": 33,
+      "机械设备": 347,
+      "基础化工": 252,
+      "房地产": 49,
+      "美容护理": 17,
+      "汽车": 186,
+      "银行": 42,
+      "建筑材料": 41,
+      "有色金属": 119,
+      "煤炭": 32,
+      "非银金融": 73,
+      "钢铁": 29,
+      "国防军工": 117,
+      "电力设备": 284,
+      "传媒": 118,
+      "综合": 12
+    },
+    "top20_industry_counts": {
+      "食品饮料": 8,
+      "计算机": 8,
+      "家用电器": 2,
+      "公用事业": 1,
+      "农林牧渔": 1
+    }
+  },
+  "industry_classification_caveat": {
+    "required_codes": 5014,
+    "attempts": [],
+    "classification": "Eastmoney first-level industry",
+    "fallback": false,
+    "source_url": "https://82.push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90+t%3A2+f%3A%2150&fields=f12%2Cf13%2Cf14",
+    "covered_required_codes": 5014,
+    "membership_count": 5224,
+    "snapshot": {
+      "route": "verified_recent_snapshot",
+      "snapshot_path": "data/alpha5d/industry/2026-12-01-232333-f183f4e5bdcd.json",
+      "observed_at": "2026-12-01T23:23:33.101381+08:00",
+      "boards_sha256": "f183f4e5bdcde474f3f0be13deb0aa68f68114a572d72ea8097ba95150d91819",
+      "live_error": "Industry/profile access failed: [{'url': 'https://82.push2.eastmoney.com/api/qt/clist/get?pn=4&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90+t%3A2+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'HTTPError: HTTP Error 502: Bad Gateway'}, {'url': 'https://79.push2.eastmoney.com/api/qt/clist/get?pn=4&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90+t%3A2+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://push2.eastmoney.com/api/qt/clist/get?pn=4&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90+t%3A2+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'HTTPError: HTTP Error 502: Bad Gateway'}]"
+    }
+  },
+  "manual_market_score": {
+    "components_in_given_order": [
+      35,
+      30,
+      25,
+      48,
+      25
+    ],
+    "weights_in_given_order": [
+      0.2,
+      0.25,
+      0.2,
+      0.25,
+      0.1
+    ],
+    "recomputed_score": 34.0,
+    "label": "subjective research component scores from earlier report; not a V9 machine-learned probability",
+    "component_names": "not supplied in this audit; do not invent"
+  },
+  "private_portfolio_data_used": false
+}

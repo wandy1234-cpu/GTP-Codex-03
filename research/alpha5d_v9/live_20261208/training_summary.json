@@ -1,0 +1,85 @@
+{
+  "version": "V9.0-poc-2-fixed-refit-20261208",
+  "status": "TRAINED_AND_FULL_UNIVERSE_INFERRED_EXPERIMENTAL",
+  "forecast_date": "2026-12-08",
+  "previous_session": "2026-12-07",
+  "sessions": [
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-14"
+  ],
+  "cutoff": "2026-12-08T09:36:19.469666+08:00",
+  "fit_started_at": "2026-12-08T09:40:59.558732+08:00",
+  "fit_completed_at": "2026-12-08T09:41:01.635639+08:00",
+  "generated_at": "2026-12-08T09:41:01.723327+08:00",
+  "artifact_count": 20,
+  "verified_snapshot_rows": 75028,
+  "train_rows": 45062,
+  "train_date_count": 12,
+  "new_training_rows_vs_previous_poc": 3699,
+  "new_training_dates_vs_previous_poc": 1,
+  "train_missing_proxy_labels": 29,
+  "prediction_rows": 3654,
+  "raw_count": 5223,
+  "input_sha256": "b44d02dd88b1a20caa62d0e19dee900937eb1414f2f677a45393329c21d86852",
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "lightgbm": "4.6.0",
+    "scikit-learn": "1.8.0"
+  },
+  "validated_superiority": false,
+  "model_sha256": "259f2c30da014f0406ac139fe7419d498f02dcb421567c25cac22961a0ec818b",
+  "ranking_sha256": "fb69eebb07eef110e663f93ffc4255022323efab2d53fa075db1dcc7450e18eb",
+  "independent_validation": {
+    "status": "PASS",
+    "passed": 149,
+    "total": 149,
+    "max_score_diff": 0.0
+  },
+  "top5": [
+    {
+      "rank": 1,
+      "symbol": "sz002900",
+      "name": "哈三联",
+      "raw_close": 11.76,
+      "score": 1.126399093101611,
+      "v8_rank": 46
+    },
+    {
+      "rank": 2,
+      "symbol": "sh600356",
+      "name": "恒丰纸业",
+      "raw_close": 10.58,
+      "score": 1.097850441306979,
+      "v8_rank": 42
+    },
+    {
+      "rank": 3,
+      "symbol": "sz300946",
+      "name": "恒而达",
+      "raw_close": 38.87,
+      "score": 0.7778051620648205,
+      "v8_rank": 103
+    },
+    {
+      "rank": 4,
+      "symbol": "sh603232",
+      "name": "格尔软件",
+      "raw_close": 21.31,
+      "score": 0.7446000871782483,
+      "v8_rank": 35
+    },
+    {
+      "rank": 5,
+      "symbol": "sz000521",
+      "name": "长虹美菱",
+      "raw_close": 5.52,
+      "score": 0.7017093733982195,
+      "v8_rank": 33
+    }
+  ]
+}
