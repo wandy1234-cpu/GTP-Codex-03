@@ -1,0 +1,569 @@
+{
+  "schema_version": "alpha5d-publication-v1",
+  "cohort_id": "2026-12-08",
+  "forecast_date": "2026-12-08",
+  "previous_session": "2026-12-07",
+  "sessions": [
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-14"
+  ],
+  "cutoff": "2026-12-08T08:50:00+08:00",
+  "source_ranker_configured_cutoff": "2026-12-08T08:50:00+08:00",
+  "generated_at": "2026-12-08T08:51:07.223+08:00",
+  "rank_generated_at": "2026-12-08T05:00:46.246588+08:00",
+  "freeze_verified_at": "2026-12-08T08:51:07.223+08:00",
+  "delivered_at": null,
+  "run_kind": "scheduled_research",
+  "is_0850_live_prediction": true,
+  "publication_state": "PUBLISHED_RESEARCH",
+  "formal_research_selection": true,
+  "selection_delivery_count": 5,
+  "model_version": "V8.0-bootstrap-1",
+  "model_state": "HEURISTIC_NOT_TRAINED_OR_VALIDATED",
+  "model_blob_sha": "711cb65bdfd10e3ea6a428c09a8d07375cd3cbce",
+  "source_repo_commit": "e561a79f67a60078f18021441ca907cf455ecca8",
+  "data_commit": "23d859a1dc2055ad99da9d67026b11a1235f0d3c",
+  "input_sha256": "b44d02dd88b1a20caa62d0e19dee900937eb1414f2f677a45393329c21d86852",
+  "input_hash": "b44d02dd88b1a20caa62d0e19dee900937eb1414f2f677a45393329c21d86852",
+  "ranking_path": "data/alpha5d/runs/20261208T045906/ranking.json",
+  "review_path": "data/alpha5d/runs/20261208T045906/review.json",
+  "receipt_path": "data/alpha5d/runs/20261208T045906/receipt.json",
+  "workflow_run_id": "47917496795",
+  "workflow_run_attempt": 1,
+  "evidence_artifact": "alpha5d-public-evidence-47917496795-1",
+  "artifact_id": 16103294864,
+  "artifact_sha256": "sha256:0b7098c4f180e5ef757b42ba885d6b75fe8292fa2e6fa2f0a3f45e0e91d20ee2",
+  "coverage": {
+    "raw_count": 5223,
+    "sh_pages": 24,
+    "sz_pages": 30,
+    "missing_pages": 0,
+    "history_success": 5029,
+    "history_missing_count": 0,
+    "required_industry_codes": 5014,
+    "covered_industry_codes": 5014,
+    "eligible_count": 3654,
+    "verified_histories_eligible": 3654,
+    "independent_samples": 20,
+    "industry": "Eastmoney first-level; cached 2026-12-01",
+    "technical_warmup": [
+      "sh603448"
+    ]
+  },
+  "evidence_review": {
+    "status": "PASSED_FOR_SCHEDULED_RESEARCH",
+    "top20_checked": 20,
+    "top20": [
+      {
+        "rank": 1,
+        "symbol": "sh603919",
+        "name": "金徽酒",
+        "score": 87.79030933,
+        "sector": "食品饮料",
+        "catalyst_points": 0,
+        "earnings_points": 0
+      },
+      {
+        "rank": 2,
+        "symbol": "sh600809",
+        "name": "山西汾酒",
+        "score": 87.31899373,
+        "sector": "食品饮料",
+        "catalyst_points": 0,
+        "earnings_points": 0
+      },
+      {
+        "rank": 3,
+        "symbol": "sz002197",
+        "name": "证通电子",
+        "score": 84.8119354,
+        "sector": "计算机",
+        "catalyst_points": 0,
+        "earnings_points": 0
+      },
+      {
+        "rank": 4,
+        "symbol": "sz002268",
+        "name": "电科网安",
+        "score": 84.75882836,
+        "sector": "计算机",
+        "catalyst_points": 0,
+        "earnings_points": 0
+      },
+      {
+        "rank": 5,
+        "symbol": "sz002568",
+        "name": "百润股份",
+        "score": 84.69997263,
+        "sector": "食品饮料",
+        "catalyst_points": 0,
+        "earnings_points": 0
+      },
+      {
+        "rank": 6,
+        "symbol": "sz000555",
+        "name": "神州信息",
+        "score": 84.31426225,
+        "sector": "计算机",
+        "catalyst_points": 0,
+        "earnings_points": 0
+      },
+      {
+        "rank": 7,
+        "symbol": "sh600839",
+        "name": "四川长虹",
+        "score": 83.79846805,
+        "sector": "家用电器",
+        "catalyst_points": 0,
+        "earnings_points": 0
+      },
+      {
+        "rank": 8,
+        "symbol": "sz300047",
+        "name": "天源迪科",
+        "score": 83.23767243,
+        "sector": "计算机",
+        "catalyst_points": 0,
+        "earnings_points": 0
+      },
+      {
+        "rank": 9,
+        "symbol": "sz002065",
+        "name": "东华软件",
+        "score": 83.20418571,
+        "sector": "计算机",
+        "catalyst_points": 0,
+        "earnings_points": 0
+      },
+      {
+        "rank": 10,
+        "symbol": "sh600132",
+        "name": "重庆啤酒",
+        "score": 83.09959075,
+        "sector": "食品饮料",
+        "catalyst_points": 0,
+        "earnings_points": 0
+      },
+      {
+        "rank": 11,
+        "symbol": "sz000995",
+        "name": "皇台酒业",
+        "score": 83.06028988,
+        "sector": "食品饮料",
+        "catalyst_points": 0,
+        "earnings_points": 0
+      },
+      {
+        "rank": 12,
+        "symbol": "sh603080",
+        "name": "新疆火炬",
+        "score": 82.94812483,
+        "sector": "公用事业",
+        "catalyst_points": 0,
+        "earnings_points": 0
+      },
+      {
+        "rank": 13,
+        "symbol": "sz002086",
+        "name": "东方海洋",
+        "score": 82.93087873,
+        "sector": "农林牧渔",
+        "catalyst_points": 0,
+        "earnings_points": 0
+      },
+      {
+        "rank": 14,
+        "symbol": "sz002642",
+        "name": "荣联科技",
+        "score": 82.79090245,
+        "sector": "计算机",
+        "catalyst_points": 0,
+        "earnings_points": 0
+      },
+      {
+        "rank": 15,
+        "symbol": "sz002261",
+        "name": "拓维信息",
+        "score": 82.75504903,
+        "sector": "计算机",
+        "catalyst_points": 0,
+        "earnings_points": 0
+      },
+      {
+        "rank": 16,
+        "symbol": "sz000596",
+        "name": "古井贡酒",
+        "score": 82.70881692,
+        "sector": "食品饮料",
+        "catalyst_points": 0,
+        "earnings_points": 0
+      },
+      {
+        "rank": 17,
+        "symbol": "sz000860",
+        "name": "顺鑫农业",
+        "score": 82.58515981,
+        "sector": "食品饮料",
+        "catalyst_points": 0,
+        "earnings_points": 0
+      },
+      {
+        "rank": 18,
+        "symbol": "sh603112",
+        "name": "华翔股份",
+        "score": 82.38310977,
+        "sector": "家用电器",
+        "catalyst_points": 0,
+        "earnings_points": 0
+      },
+      {
+        "rank": 19,
+        "symbol": "sh600410",
+        "name": "华胜天成",
+        "score": 82.2137753,
+        "sector": "计算机",
+        "catalyst_points": 0,
+        "earnings_points": 0
+      },
+      {
+        "rank": 20,
+        "symbol": "sz000568",
+        "name": "泸州老窖",
+        "score": 82.11805305,
+        "sector": "食品饮料",
+        "catalyst_points": 0,
+        "earnings_points": 0
+      }
+    ],
+    "top20_sector_counts": {
+      "食品饮料": 8,
+      "计算机": 8,
+      "家用电器": 2,
+      "公用事业": 1,
+      "农林牧渔": 1
+    },
+    "ranker_top5_unchanged": true,
+    "rank_input_hash_matched": true,
+    "rank_order_verified": {
+      "success": true,
+      "from": "independent JS recomputation of published feature rows using actual engine formula, original raw bars not independently downloaded",
+      "score_and_symbol_rows": 3654,
+      "max_unrounded_diff": 4.99761654282338e-9,
+      "n_sectors": 31
+    },
+    "independent_previous_close_checks": "20/20 triple-source; five selected independently cross-checked dated public quotations",
+    "ranker_output_blob_sha": "76a8fad30de82e7e0e6c3637e9f22d93cb565fc0",
+    "review_blob_sha": "a29d6d4cc5138c182530c254763cb758bad33cbe",
+    "receipt_blob_sha": "bb92c72d7df77a7987b9f2fb41df6d15c8b0f349",
+    "industry_assignment_audit": {
+      "ambiguous_memberships": {},
+      "scenarios_required": 1,
+      "scenarios_verified": 1,
+      "top5_order_invariant": true,
+      "selected_score_ranges": {
+        "sh603919": [
+          87.79030933,
+          87.79030933
+        ],
+        "sh600809": [
+          87.31899373,
+          87.31899373
+        ],
+        "sz002197": [
+          84.8119354,
+          84.8119354
+        ],
+        "sz002268": [
+          84.75882836,
+          84.75882836
+        ],
+        "sz002568": [
+          84.69997263,
+          84.69997263
+        ]
+      }
+    },
+    "positive_event_or_earnings_points_top20": 0,
+    "limitations": "Company announcements screened, not exhaustive verification of all primary release timestamps; date-only disclosures used as risk context not scoring. No incremental verified positive stock-specific event points.",
+    "top6_to20_review": "6-15 risk/announcement checks; 16-20 latest available corporate announcement lists (shareholder meeting, accountant change, board change/convertible bond, abnormal price, shareholder increase); no verified incremental earnings surprise",
+    "top6_to20_urls": [
+      "https://money.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/000596.phtml",
+      "https://money.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/000860.phtml",
+      "https://money.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/603112.phtml",
+      "https://money.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/600410.phtml",
+      "https://money.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/000568.phtml"
+    ]
+  },
+  "private_portfolio_data_included": false,
+  "market_prediction": {
+    "score": 34,
+    "weighted_sum": 34,
+    "components": [
+      35,
+      30,
+      25,
+      48,
+      25
+    ],
+    "weights": [
+      0.2,
+      0.25,
+      0.2,
+      0.25,
+      0.1
+    ],
+    "light": "RED",
+    "regime": "Distribution",
+    "risk_reference": "30%",
+    "confidence": "MEDIUM",
+    "calibrated": false,
+    "raw": {
+      "advancing": 1534,
+      "declining": 3554,
+      "flat": 135,
+      "median_pct": -1.474,
+      "amount_cny": 1573883654248,
+      "sh_pct": -0.5,
+      "sz_pct": -0.95,
+      "chinext_pct": -2.25,
+      "star_pct": -2.4,
+      "sp500_pct": -1.02,
+      "nasdaq_pct": -1.49,
+      "dow_pct": -0.67
+    },
+    "evidence": "指数普跌、缩量，宽度弱，食品饮料等防御方向及计算机局部活跃，隔夜美股科技走弱",
+    "sources": [
+      "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/strategy/rptid/849974596988/index.phtml",
+      "https://www.mrjjxw.com/articles/2026-12-08/4672237.html"
+    ]
+  },
+  "sector_capture": "SW strong3 and weak3 checked; food beverage rank exposure, technology narrow; Eastmoney industry model distinct from SW",
+  "heat": {
+    "version": "Heat-v0.1",
+    "H_prev": "UNVERIFIED",
+    "H_forecast": "UNVERIFIED",
+    "missing": "strict ST/IPO filtered universe, same-scope 20day median turnover, tails and full comparable industry breadth"
+  },
+  "historical_research": {
+    "dec07_D1_raw_mean": -0.026653315538345646,
+    "median": -0.039359802170627955,
+    "dec01_technical_D5_raw_mean": -0.013775924203364398,
+    "raw_top5": 0,
+    "raw_top20": 0,
+    "formal_total_return": "INCOMPLETE",
+    "diagnostic_commits": [
+      "b8b5261281155c99bb37b53ab1f40989c5016cae",
+      "dacb2a481fb63f8f85fbdea9a195f8f7433a0173"
+    ],
+    "v9": "NOT_RUN training; P0 raw coverage diagnostic recovered 103 excluded-by-later-ranker names, corporate actions still incomplete"
+  },
+  "source_urls": [
+    "https://github.com/wandy1234-cpu/GTP-Codex-03/blob/e561a79f67a60078f18021441ca907cf455ecca8/data/alpha5d/runs/20261208T045906/receipt.json",
+    "https://github.com/wandy1234-cpu/GTP-Codex-03/blob/e561a79f67a60078f18021441ca907cf455ecca8/data/alpha5d/runs/20261208T045906/review.json",
+    "https://github.com/wandy1234-cpu/GTP-Codex-03/blob/e561a79f67a60078f18021441ca907cf455ecca8/data/alpha5d/runs/20261208T045906/ranking.json",
+    "https://www.sse.com.cn/disclosure/dealinstruc/closed/c/c_20251222_10802510.shtml",
+    "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/strategy/rptid/849974596988/index.phtml",
+    "https://www.mrjjxw.com/articles/2026-12-08/4672237.html",
+    "https://www.peopleapp.com/column/30053717872-500007819230",
+    "https://www.cls.cn/detail/2555540",
+    "https://www.cls.cn/detail/2555576",
+    "https://keiicapital.cn/stocks/603919",
+    "https://www.peichacha.net/topic/h6zz.html",
+    "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80400931&gather=1&id=12745318",
+    "https://quote.cfi.cn/600809.html",
+    "https://quotejs.cfi.cn/quote8780_002197.html",
+    "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80102731&gather=1&id=12735106",
+    "https://quote.cfi.cn/002268.html",
+    "https://finance.sina.com.cn/jjxw/2026-12-04/doc-inkayuri5132530.shtml",
+    "https://www.cls.cn/detail/2555547",
+    "https://quote.cfi.cn/quote11641_002568.html"
+  ],
+  "performance_accounting": "NO_TRADE does not exempt research; adjusted total return previous close to D5; execution unverified",
+  "actual_start": "2026-12-08T08:36:40+08:00",
+  "top5": [
+    {
+      "symbol": "sh603919",
+      "name": "金徽酒",
+      "sector": "食品饮料",
+      "score": 87.79030933,
+      "features": {
+        "r5": 0.2463768115942031,
+        "r10": 0.25881570192947456,
+        "r20": 0.12753277711561384,
+        "breakout": 0.061562699722100156,
+        "close_pos": 1,
+        "volume_ratio": 1.7942220477764326,
+        "trend": 0.039875471948069174,
+        "above_ma10": true,
+        "overheat": 0.055172303968405695,
+        "sector": "食品饮料"
+      },
+      "penalty": 0,
+      "reference_raw_close": 18.92,
+      "catalyst_points": 0,
+      "earnings_points": 0,
+      "rank": 1,
+      "research_card": {
+        "logic": "食品饮料相对强势，5日24.64%、60日突破6.16%、收盘最强，轮动延续假设",
+        "risk": "连续两涨停，12月8日日期公告前三季归母净利润同比-44.9%，股东质押比例62.01%；公告精确首次时刻未独立确认，未授予事件分",
+        "confirm": "不追高，观察板块扩散及18.92附近回踩承接；跌回前一平台且不能收复即证伪",
+        "sources": [
+          "https://keiicapital.cn/stocks/603919",
+          "https://www.peichacha.net/topic/h6zz.html",
+          "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80400931&gather=1&id=12745318"
+        ]
+      },
+      "execution_state": "WAIT",
+      "execution_fill": "UNVERIFIED"
+    },
+    {
+      "symbol": "sh600809",
+      "name": "山西汾酒",
+      "sector": "食品饮料",
+      "score": 87.31899373,
+      "features": {
+        "r5": 0.20263355906696767,
+        "r10": 0.2372658306239357,
+        "r20": 0.22381316998468614,
+        "breakout": 0.08535922857530909,
+        "close_pos": 0.9880450070323497,
+        "volume_ratio": 1.4316980394085648,
+        "trend": 0.044398839859753236,
+        "above_ma10": true,
+        "overheat": 0.008893819426317645,
+        "sector": "食品饮料"
+      },
+      "penalty": 0,
+      "reference_raw_close": 159.83,
+      "catalyst_points": 0,
+      "earnings_points": 0,
+      "rank": 2,
+      "research_card": {
+        "logic": "白酒核心品种，5日+20.26%，60日突破+8.54%，收盘接近日高",
+        "risk": "政策预期与价格修复不等于实际需求复苏，行业集中",
+        "confirm": "观察159.83附近承接和同业广度，若板块回落不追",
+        "sources": [
+          "https://quote.cfi.cn/600809.html"
+        ]
+      },
+      "execution_state": "WAIT",
+      "execution_fill": "UNVERIFIED"
+    },
+    {
+      "symbol": "sz002197",
+      "name": "证通电子",
+      "sector": "计算机",
+      "score": 84.8119354,
+      "features": {
+        "r5": 0.27517564402810324,
+        "r10": 0.8271812080536913,
+        "r20": 1.0129390018484288,
+        "breakout": 0.054211035818005904,
+        "close_pos": 1,
+        "volume_ratio": 2.468295092510541,
+        "trend": 0.17618917441224724,
+        "above_ma10": true,
+        "overheat": 0.11554328878558975,
+        "sector": "计算机"
+      },
+      "penalty": 0,
+      "reference_raw_close": 10.89,
+      "catalyst_points": 0,
+      "earnings_points": 0,
+      "rank": 3,
+      "research_card": {
+        "logic": "计算机局部强势，20日+101.29%，昨日收在日高",
+        "risk": "换手44.64%，亏损与异常波动提示，算力概念不等同新增订单",
+        "confirm": "不做追高，缩量回踩并重新走强后复核",
+        "sources": [
+          "https://quotejs.cfi.cn/quote8780_002197.html",
+          "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80102731&gather=1&id=12735106"
+        ]
+      },
+      "execution_state": "NO_TRADE_CHASE",
+      "execution_fill": "UNVERIFIED"
+    },
+    {
+      "symbol": "sz002268",
+      "name": "电科网安",
+      "sector": "计算机",
+      "score": 84.75882836,
+      "features": {
+        "r5": 0.377777777777778,
+        "r10": 0.5643397813288478,
+        "r20": 0.3546977421704298,
+        "breakout": 0.09994086339444119,
+        "close_pos": 1,
+        "volume_ratio": 2.544223063458467,
+        "trend": 0.1197798640336678,
+        "above_ma10": true,
+        "overheat": 0.19431916738941904,
+        "sector": "计算机"
+      },
+      "penalty": 0,
+      "reference_raw_close": 18.6,
+      "catalyst_points": 0,
+      "earnings_points": 0,
+      "rank": 4,
+      "research_card": {
+        "logic": "网络安全局部强势，5日+37.78%，成交量比2.54，PQC主题延续",
+        "risk": "抗量子业务尚未产生收入，标准未发布，连续涨停兑现风险",
+        "confirm": "等待分歧后真实承接，不追板",
+        "sources": [
+          "https://quote.cfi.cn/002268.html",
+          "https://finance.sina.com.cn/jjxw/2026-12-04/doc-inkayuri5132530.shtml",
+          "https://www.cls.cn/detail/2555547"
+        ]
+      },
+      "execution_state": "NO_TRADE_CHASE",
+      "execution_fill": "UNVERIFIED"
+    },
+    {
+      "symbol": "sz002568",
+      "name": "百润股份",
+      "sector": "食品饮料",
+      "score": 84.69997263,
+      "features": {
+        "r5": 0.1650246305418721,
+        "r10": 0.1643076923076925,
+        "r20": 0.09300982091276744,
+        "breakout": -0.033707865168539186,
+        "close_pos": 1,
+        "volume_ratio": 1.4802985873823689,
+        "trend": 0.026259014978734063,
+        "above_ma10": true,
+        "overheat": 0,
+        "sector": "食品饮料"
+      },
+      "penalty": 0,
+      "reference_raw_close": 18.92,
+      "catalyst_points": 0,
+      "earnings_points": 0,
+      "rank": 5,
+      "research_card": {
+        "logic": "饮料轮动扩散，5日+16.50%，收盘涨停，尚未突破60日高点",
+        "risk": "白酒与饮料共同拥挤，未确认新增业绩催化",
+        "confirm": "观察约19.58历史突破位能否有效站稳，弱则不做",
+        "sources": [
+          "https://quote.cfi.cn/quote11641_002568.html"
+        ]
+      },
+      "execution_state": "WAIT",
+      "execution_fill": "UNVERIFIED"
+    }
+  ],
+  "baselines": {
+    "momentum20_top5": [
+      "sh600410",
+      "sz301391",
+      "sz000158",
+      "sz002197",
+      "sz002642"
+    ]
+  },
+  "cohort_path": "data/alpha5d/cohorts/2026-12-08.json",
+  "cohort_commit": "3e975087d55e9382d5e8aae6beb1f92a2bc48a6c"
+}
