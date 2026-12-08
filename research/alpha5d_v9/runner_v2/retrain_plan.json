@@ -1,0 +1,25 @@
+{
+  "version": "V9.0-poc-1-fixed-parameter-refit",
+  "registered_at": "2026-12-08 01:37:36 UTC",
+  "forecast_date": "2026-12-08",
+  "sessions": [
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-14"
+  ],
+  "run_kind": "late_research",
+  "is_0850_live_prediction": false,
+  "purpose": "Repair deterministic execution and produce a real dated V9 full-universe ranking; no hyperparameter search or change to the hypothesis.",
+  "parameter_policy": "FEATURES, PARAMS, SEED and same-vintage adjusted-close proxy labels remain those of c13173732e96cedc21c345fe286e8112f8d0bd52.",
+  "prediction_input_sha256": "b44d02dd88b1a20caa62d0e19dee900937eb1414f2f677a45393329c21d86852",
+  "feature_snapshot_generated_at": "2026-12-08T05:00:46.246588+08:00",
+  "input_configured_cutoff": "2026-12-08T08:50:00+08:00",
+  "expected_prediction_rows": 3654,
+  "expected_training_rows_for_reconciliation_only": 45062,
+  "expected_training_dates_for_reconciliation_only": 12,
+  "labels": "Only original scheduled feature dates with D5 before prediction date, and label observation at or before prediction input cutoff. Missing outcomes remain disclosed; no certified total returns.",
+  "evaluation_policy": "The four original walk-forward dates are previously seen diagnostics. The newly matured December 1 date is a fixed-parameter incremental diagnostic; one date does not validate effectiveness. This late run creates no historical live prediction.",
+  "publication_policy": "New immutable experimental late cohort/publication; preserve original V8 08:50 record. Store complete rankings, weights, source, manifest, hashes and reload verification. Public market data only."
+}
