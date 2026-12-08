@@ -1,0 +1,1033 @@
+{
+  "schema": "alpha5d-v9-top20-risk-review-1",
+  "forecast_date": "2026-12-08",
+  "previous_session": "2026-12-07",
+  "ranking_source": "data/alpha5d/research/v9/runs/20261208-late-094133-repair/evidence.zip#full_ranking.json",
+  "risk_review_started_at": "2026-12-08T09:42:14+08:00",
+  "risk_review_compiled_at_utc": "2026-12-08 01:48:45 UTC",
+  "risk_review_is_after_0850": true,
+  "model_or_ranking_changed": false,
+  "scope": "Public-company evidence risk review only. Top5 prior-close prices were independently cross-checked. Ranks6-20 received targeted announcement/event screening with explicit source-access limits. This is not exhaustive disclosure clearance.",
+  "all_announcement_pages_exhaustively_reviewed": false,
+  "top5_independent_previous_close_verified": 5,
+  "coverage": {
+    "ranked_symbols_screened": 20,
+    "full_announcements_review_completed": 0,
+    "meaning": "20 means each symbol has an actual query/review record, not that all 20 have fully verified original disclosures."
+  },
+  "timing_policy": "Document dates, observed disclosure timestamps, retrieval time and input cutoff are separate. Sources with only a 12/8 document date are not declared available before08:50 without additional evidence. No retrieved material or observed intraday price was added to model scores.",
+  "source_access_legend": {
+    "OPEN_PDF": "Official issuer PDF opened",
+    "OPEN": "Web page opened",
+    "SEARCH_FULL_EXTRACT": "Announcement text obtained through search extraction; may not be a successful direct open",
+    "SEARCH_DIRECTORY_EXTRACT": "Only directory/search entries confirmed",
+    "DELEGATED": "Evidence reviewed by delegated agent; direct source URLs and query references retained",
+    "OPEN_FAILED": "Read attempted but failed; content not assumed verified"
+  },
+  "items": [
+    {
+      "rank": 1,
+      "symbol": "sz002900",
+      "name": "哈三联",
+      "review_level": "ISSUER_REPORT_MIRROR_READ",
+      "price_check": {
+        "date": "2026-12-07",
+        "expected": 11.76,
+        "observed": 11.76,
+        "status": "MATCH",
+        "source": {
+          "url": "https://data.cfi.cn/002900.html",
+          "source_ref": "turn907107982view1",
+          "title": "哈三联行情：12/7 15:00",
+          "document_date": "2026-12-07",
+          "access_method": "OPEN",
+          "availability_relative_to_0850": "BEFORE_0850"
+        }
+      },
+      "findings": [
+        "公司2026年前三季度归母净亏损9429.49万元，扣非净亏损10775.04万元；同比减亏但尚未扭亏。",
+        "冻结特征：近5日+22.37%，MA10偏离+16.59%，昨日成交量/此前20日均量3.23倍。"
+      ],
+      "sources": [
+        {
+          "url": "https://jinguxun.com/article/news/10978086",
+          "source_ref": "turn602909524view1",
+          "title": "哈三联2026三季报全文转载",
+          "document_date": "2026-10-28",
+          "access_method": "OPEN",
+          "availability_relative_to_0850": "BEFORE_0850"
+        },
+        {
+          "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12664658&stockid=002900",
+          "source_ref": "turn602909524search1",
+          "title": "哈三联2026三季报公司公告转载",
+          "document_date": "2026-10-28",
+          "access_method": "SEARCH_FULL_EXTRACT",
+          "availability_relative_to_0850": "BEFORE_0850"
+        }
+      ],
+      "gaps": [
+        "本轮未取得巨潮三季报PDF直链；官方指定报纸检索页存在，但正文直接打开失败。",
+        "未完成全部公告目录逐条穷尽核验。"
+      ],
+      "risk_screen_attempted": true,
+      "full_announcement_review_complete": false,
+      "model_score_changed": false,
+      "unchanged_model_score": 1.126399093101611,
+      "reference_raw_close": 11.76,
+      "archived_feature_context": {
+        "r1": 0.1000935453695042,
+        "r5": 0.2237252861602499,
+        "r20": 0.1666666666666667,
+        "ma10_dist": 0.1658570437196391,
+        "vol_surge": 3.2322191115089747
+      }
+    },
+    {
+      "rank": 2,
+      "symbol": "sh600356",
+      "name": "恒丰纸业",
+      "review_level": "ISSUER_ORIGINAL_READ",
+      "price_check": {
+        "date": "2026-12-07",
+        "expected": 10.58,
+        "observed": 10.58,
+        "status": "MATCH",
+        "source": {
+          "url": "https://cn.investing.com/equities/hengfeng-historical-data",
+          "source_ref": "turn287443340view2",
+          "title": "恒丰纸业带日期历史行情",
+          "document_date": "2026-12-07",
+          "access_method": "OPEN",
+          "availability_relative_to_0850": "BEFORE_0850"
+        }
+      },
+      "findings": [
+        "12/4官方异动公告：12/1至12/3涨幅偏离累计超过20%；生产经营正常，未披露应披露未披露的重大事项。",
+        "冻结特征近5日+24.91%，MA10偏离+18.46%；不能把涨幅当成新经营催化。"
+      ],
+      "sources": [
+        {
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225706184.PDF",
+          "source_ref": "turn390099383view0",
+          "title": "股票交易异常波动公告2026-036",
+          "document_date": "2026-12-04",
+          "access_method": "OPEN_PDF",
+          "availability_relative_to_0850": "BEFORE_0850"
+        }
+      ],
+      "gaps": [
+        "定向异动公告快筛，不构成全部公告目录核验。"
+      ],
+      "risk_screen_attempted": true,
+      "full_announcement_review_complete": false,
+      "model_score_changed": false,
+      "unchanged_model_score": 1.097850441306979,
+      "reference_raw_close": 10.58,
+      "archived_feature_context": {
+        "r1": 0.0997920997920998,
+        "r5": 0.2491145218417945,
+        "r20": 0.2105263157894736,
+        "ma10_dist": 0.1846377785242412,
+        "vol_surge": 1.3382293911914889
+      }
+    },
+    {
+      "rank": 3,
+      "symbol": "sz300946",
+      "name": "恒而达",
+      "review_level": "ISSUER_ORIGINAL_READ",
+      "price_check": {
+        "date": "2026-12-07",
+        "expected": 38.87,
+        "observed": 38.87,
+        "status": "MATCH",
+        "source": {
+          "url": "https://www.zhunshangshi.com/hq/detail.php?tab=flow&ts_code=300946.SZ",
+          "source_ref": "turn287443340view3",
+          "title": "恒而达历史行情12/7行",
+          "document_date": "2026-12-07",
+          "access_method": "OPEN",
+          "availability_relative_to_0850": "BEFORE_0850"
+        },
+        "note": "页面同时出现12/8盘中数据，本记录只取12/7历史行，不以盘中报价替代前收。"
+      },
+      "findings": [
+        "官方三季报：前三季归母净利润3678.83万元，同比-16.49%；经营现金流净额-3338.01万元。",
+        "12/7上涨20.01%；冻结特征MA10偏离+20.20%，量比2.79倍，追高波动风险较高。"
+      ],
+      "sources": [
+        {
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225641739.PDF",
+          "source_ref": "turn287443340view0",
+          "title": "2026年第三季度报告2026-060",
+          "document_date": "2026-10-30",
+          "access_method": "OPEN_PDF",
+          "availability_relative_to_0850": "BEFORE_0850"
+        },
+        {
+          "url": "https://stock.stockstar.com/RB2026120700026162.shtml",
+          "source_ref": "turn380760320search2",
+          "title": "12/7恒而达龙虎榜及收盘价报道",
+          "document_date": "2026-12-07",
+          "access_method": "SEARCH_EXTRACT_OPEN_FAILED",
+          "availability_relative_to_0850": "BEFORE_0850"
+        }
+      ],
+      "gaps": [
+        "未取得近几日新增经营催化的完整原始公告；未据此断言没有新事件。"
+      ],
+      "risk_screen_attempted": true,
+      "full_announcement_review_complete": false,
+      "model_score_changed": false,
+      "unchanged_model_score": 0.7778051620648205,
+      "reference_raw_close": 38.87,
+      "archived_feature_context": {
+        "r1": 0.2000617474529173,
+        "r5": 0.1188831318364995,
+        "r20": 0.2124142233312538,
+        "ma10_dist": 0.2020286359278842,
+        "vol_surge": 2.788505817931194
+      }
+    },
+    {
+      "rank": 4,
+      "symbol": "sh603232",
+      "name": "格尔软件",
+      "review_level": "ISSUER_ORIGINAL_READ",
+      "price_check": {
+        "date": "2026-12-07",
+        "expected": 21.31,
+        "observed": 21.31,
+        "status": "MATCH",
+        "source": {
+          "url": "https://m.nbd.com.cn/articles/2026-12-07/4672131.html",
+          "source_ref": "turn390099383view2",
+          "title": "每经12/7 22:40盘后报道",
+          "document_date": "2026-12-07",
+          "access_method": "OPEN",
+          "availability_relative_to_0850": "BEFORE_0850"
+        }
+      },
+      "findings": [
+        "官方风险提示：近10个交易日+79.23%；抗量子相关业务收入占比极小，未来收入利润不确定。",
+        "前三季归母净亏8055.72万元、扣非净亏9849.70万元；实控人之一陆海天减持期至12/9，计划尚未实施完毕。",
+        "冻结特征近5日+50.92%，MA10偏离+40.95%，风险审阅建议不追涨；排名不变。"
+      ],
+      "sources": [
+        {
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-08/1225710851.PDF",
+          "source_ref": "turn907107982view0",
+          "title": "股票交易风险提示公告2026-066",
+          "document_date": "2026-12-08",
+          "access_method": "OPEN_PDF",
+          "availability_relative_to_0850": "BEFORE_0850"
+        },
+        {
+          "url": "https://m.nbd.com.cn/articles/2026-12-07/4672131.html",
+          "source_ref": "turn390099383view2",
+          "title": "盘前可得性佐证：12/7 22:40报道同一公告",
+          "document_date": "2026-12-07",
+          "access_method": "OPEN",
+          "availability_relative_to_0850": "BEFORE_0850"
+        }
+      ],
+      "availability_note": "公告落款12/8；12/7 22:40报道已经载明同一公告关键风险，确认08:50前公开。",
+      "gaps": [
+        "未穷尽所有历史公告；不将风险审阅倒填为模型事件特征。"
+      ],
+      "risk_screen_attempted": true,
+      "full_announcement_review_complete": false,
+      "model_score_changed": false,
+      "unchanged_model_score": 0.7446000871782483,
+      "reference_raw_close": 21.31,
+      "archived_feature_context": {
+        "r1": 0.1001548786783685,
+        "r5": 0.5092067988668556,
+        "r20": 0.5498181818181818,
+        "ma10_dist": 0.4094847542826905,
+        "vol_surge": 0.5419617811868758
+      }
+    },
+    {
+      "rank": 5,
+      "symbol": "sz000521",
+      "name": "长虹美菱",
+      "review_level": "ISSUER_ORIGINAL_READ",
+      "price_check": {
+        "date": "2026-12-07",
+        "expected": 5.52,
+        "observed": 5.52,
+        "status": "MATCH",
+        "source": {
+          "url": "https://cn.investing.com/equities/meiling-a-historical-data",
+          "source_ref": "turn390099383view3",
+          "title": "长虹美菱带日期历史行情",
+          "document_date": "2026-12-07",
+          "access_method": "OPEN",
+          "availability_relative_to_0850": "BEFORE_0850"
+        }
+      },
+      "findings": [
+        "官方异动公告：12/4和12/7两日涨幅累计偏离25.40%；前三季归母净利润844.87万元，同比-98.27%，扣非净亏8248.10万元。",
+        "控股股东一致行动人增持的是B股，不能表述为本次A股买入。",
+        "冻结特征近5日+12.65%，MA10偏离+14.31%，量比1.77倍。"
+      ],
+      "sources": [
+        {
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-08/1225712540.PDF",
+          "source_ref": "turn602909524view0",
+          "title": "股票交易异常波动公告2026-086",
+          "document_date": "2026-12-08",
+          "access_method": "OPEN_PDF",
+          "availability_relative_to_0850": "BEFORE_0850"
+        },
+        {
+          "url": "https://www.cfi.net.cn/p20261207001427.html",
+          "source_ref": "turn287443340view1",
+          "title": "12/7 20:32:52公告转载及公开时间佐证",
+          "document_date": "2026-12-07",
+          "access_method": "OPEN",
+          "availability_relative_to_0850": "BEFORE_0850"
+        }
+      ],
+      "availability_note": "公告落款12/8；12/7 20:32:52全文转载证明08:50前可得。",
+      "gaps": [
+        "未穷尽全部公告。"
+      ],
+      "risk_screen_attempted": true,
+      "full_announcement_review_complete": false,
+      "model_score_changed": false,
+      "unchanged_model_score": 0.7017093733982195,
+      "reference_raw_close": 5.52,
+      "archived_feature_context": {
+        "r1": 0.0996015936254979,
+        "r5": 0.1265306122448977,
+        "r20": 0.3629629629629629,
+        "ma10_dist": 0.1430938082418722,
+        "vol_surge": 1.7705703102350576
+      }
+    },
+    {
+      "rank": 6,
+      "symbol": "sz300235",
+      "name": "方直科技",
+      "review_level": "DIRECTORY_SEARCH_ONLY",
+      "findings": [
+        "检索到公告目录最新可见条目为11/26投资者关系活动记录，另有11/17工商变更、11/11回购股份注销、10/27三季报。",
+        "本轮没有证实独立的新增重大经营催化或风险事件；这一结论只表示本轮未取得证据，不表示无风险。"
+      ],
+      "sources": [
+        {
+          "url": "https://money.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/300235.phtml",
+          "source_ref": "turn714151195search3",
+          "title": "方直科技公告目录",
+          "document_date": "2026-11-26",
+          "access_method": "SEARCH_DIRECTORY_EXTRACT",
+          "availability_relative_to_0850": "BEFORE_0850"
+        }
+      ],
+      "gaps": [
+        "官方公告全文及完整最新目录未取得；11/26投资者记录原文未读。"
+      ],
+      "risk_screen_attempted": true,
+      "full_announcement_review_complete": false,
+      "model_score_changed": false,
+      "unchanged_model_score": 0.6357592329738079,
+      "reference_raw_close": 10.82,
+      "archived_feature_context": {
+        "r1": 0.0962512664640324,
+        "r5": 0.1684665226781858,
+        "r20": 0.1486199575371549,
+        "ma10_dist": 0.1549957301451749,
+        "vol_surge": 2.469748351722361
+      }
+    },
+    {
+      "rank": 7,
+      "symbol": "sz000555",
+      "name": "神州信息",
+      "review_level": "OFFICIAL_DIRECTORY_AND_ISSUER_MIRROR_SEARCH",
+      "findings": [
+        "12/5异动公告转载称12/3和12/4涨幅偏离累计超过20%；公司没有抗量子密码相关收入，对利润未形成贡献。",
+        "再融资获深交所审核通过，但当时仍需证监会注册；募投建设、研发和效益存在不确定性。",
+        "官方目录同时确认12/5对应异动公告及12/3审核通过、12/4担保进展等条目。"
+      ],
+      "sources": [
+        {
+          "url": "https://www.cninfo.com.cn/new/disclosure/stock?orgId=gssz0000555&stockCode=000555",
+          "source_ref": "turn916075791search4",
+          "title": "巨潮官方神州信息公告目录",
+          "document_date": "2026-12-04",
+          "access_method": "SEARCH_DIRECTORY_EXTRACT",
+          "availability_relative_to_0850": "BEFORE_0850"
+        },
+        {
+          "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12743634&stockid=000555",
+          "source_ref": "turn374204729search1",
+          "title": "12/5股票交易异常波动公告转载",
+          "document_date": "2026-12-05",
+          "access_method": "SEARCH_FULL_EXTRACT",
+          "availability_relative_to_0850": "BEFORE_0850"
+        }
+      ],
+      "gaps": [
+        "当前只取得官方目录与公告转载搜索全文，未直接打开官方PDF。",
+        "不冒称复用旧V8审阅；这是本次重新检索所得。"
+      ],
+      "risk_screen_attempted": true,
+      "full_announcement_review_complete": false,
+      "model_score_changed": false,
+      "unchanged_model_score": 0.6120702419870596,
+      "reference_raw_close": 12.98,
+      "archived_feature_context": {
+        "r1": 0.0999999999999998,
+        "r5": 0.4047619047619049,
+        "r20": 0.3691983122362869,
+        "ma10_dist": 0.3420181968569065,
+        "vol_surge": 2.7597200633884404
+      }
+    },
+    {
+      "rank": 8,
+      "symbol": "sz000536",
+      "name": "华映科技",
+      "review_level": "OFFICIAL_DIRECTORY_AND_ISSUER_MIRROR_SEARCH",
+      "findings": [
+        "12/8异动公告转载：12/2至12/7四个交易日连续涨停、累计+46.64%；前三季归母净亏6.83亿元。",
+        "公告披露截至12/4公司PB36.54、行业4.36，提示估值和情绪风险。",
+        "巨潮较早目录还包含11月诉讼执行/和解、控股股东短期资金拆借进展等条目，具体影响尚未逐项核查。"
+      ],
+      "sources": [
+        {
+          "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12745447&stockid=000536",
+          "source_ref": "turn938516533search0",
+          "title": "12/8股票交易异常波动公告转载",
+          "document_date": "2026-12-08",
+          "access_method": "SEARCH_FULL_EXTRACT",
+          "availability_relative_to_0850": "INTRADAY_PUBLICATION_TIME_UNVERIFIED"
+        },
+        {
+          "url": "https://www.cninfo.com.cn/new/disclosure/stock?orgId=gssz0000536&stockCode=000536",
+          "source_ref": "turn714151195search1",
+          "title": "巨潮官方华映科技公告目录",
+          "document_date": "2026-11-27",
+          "access_method": "SEARCH_DIRECTORY_EXTRACT",
+          "availability_relative_to_0850": "BEFORE_0850"
+        }
+      ],
+      "gaps": [
+        "12/8公告的原始PDF及首次发布小时未取得，因此不宣称该条已于08:50前确证。",
+        "诉讼、和解和资金拆借条目未读完整原文。"
+      ],
+      "risk_screen_attempted": true,
+      "full_announcement_review_complete": false,
+      "model_score_changed": false,
+      "unchanged_model_score": 0.6065670969444892,
+      "reference_raw_close": 4.37,
+      "archived_feature_context": {
+        "r1": 0.1007556675062972,
+        "r5": 0.4096774193548387,
+        "r20": 0.4327868852459018,
+        "ma10_dist": 0.3339438339438341,
+        "vol_surge": 4.190492527527187
+      }
+    },
+    {
+      "rank": 9,
+      "symbol": "sz000062",
+      "name": "深圳华强",
+      "review_level": "ISSUER_ORIGINAL_READ",
+      "findings": [
+        "官方异动公告：12/3、4、7三个交易日涨幅偏离累计超过20%。",
+        "AI算力综合服务收入占2026上半年总收入不到0.4%，公司尚未开展国产芯片设计和生产。",
+        "截至12/4滚动PE40.44/PB4.14高于公告列示批发业PE15.25/PB1.38，提示主题与估值偏离风险。"
+      ],
+      "sources": [
+        {
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-08/1225712445.PDF",
+          "source_ref": "turn714151195view0",
+          "title": "股票交易异常波动公告2026-070",
+          "document_date": "2026-12-08",
+          "access_method": "OPEN_PDF",
+          "availability_relative_to_0850": "BEFORE_0850"
+        },
+        {
+          "url": "https://www.cninfo.com.cn/new/commonUrl?url=disclosure%2Flist%2Fnotice",
+          "source_ref": "turn938516533search3",
+          "title": "巨潮目录列明该公告12/7 16:00",
+          "document_date": "2026-12-07",
+          "access_method": "SEARCH_DIRECTORY_EXTRACT",
+          "availability_relative_to_0850": "BEFORE_0850"
+        }
+      ],
+      "availability_note": "08:50前公开的依据是巨潮目录搜索提取的12/7 16:00；PDF本身只有12/8落款日期。",
+      "gaps": [
+        "未核验目录时间的时区及全量公告清单；不把公告数据作为新的模型因子。"
+      ],
+      "risk_screen_attempted": true,
+      "full_announcement_review_complete": false,
+      "model_score_changed": false,
+      "unchanged_model_score": 0.5884194203911822,
+      "reference_raw_close": 29.34,
+      "archived_feature_context": {
+        "r1": 0.1001124859392574,
+        "r5": 0.4496047430830041,
+        "r20": 0.5217842323651452,
+        "ma10_dist": 0.3543205317577547,
+        "vol_surge": 3.239658970618057
+      }
+    },
+    {
+      "rank": 10,
+      "symbol": "sh603112",
+      "name": "华翔股份",
+      "review_level": "DIRECTORY_SEARCH_ORIGINAL_FETCH_FAILED",
+      "findings": [
+        "12/8公告目录显示“翔26转债”开始转股；12/5目录含董事会换届和闲置资金现金管理等事项。",
+        "转股起止日期、转股价及潜在稀释量本轮未取得原文，不能把目录标题定性为已发生重大利好或利空。"
+      ],
+      "sources": [
+        {
+          "url": "https://q.stock.sohu.com/cn/603112/bw.shtml",
+          "source_ref": "turn374204729search2",
+          "title": "重大事项目录及上交所原文链接",
+          "document_date": "2026-12-08",
+          "access_method": "SEARCH_DIRECTORY_EXTRACT",
+          "availability_relative_to_0850": "INTRADAY_PUBLICATION_TIME_UNVERIFIED"
+        },
+        {
+          "url": "http://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-12-08/603112_20261208_XTBL.pdf",
+          "source_ref": "turn714151195view2",
+          "title": "关于翔26转债开始转股的公告",
+          "document_date": "2026-12-08",
+          "access_method": "OPEN_FAILED",
+          "availability_relative_to_0850": "INTRADAY_PUBLICATION_TIME_UNVERIFIED"
+        },
+        {
+          "url": "https://www.cninfo.com.cn/new/commonUrl/pageOfSearch?code=603112&endDate=2026-12-05&name=%E5%8D%8E%E7%BF%94%E8%82%A1%E4%BB%BD&orgId=9900039758&startDate=2026-12-05&url=disclosure%2Flist%2Fsearch",
+          "source_ref": "turn374204729search4",
+          "title": "12/5巨潮公告目录",
+          "document_date": "2026-12-04",
+          "access_method": "SEARCH_DIRECTORY_EXTRACT",
+          "availability_relative_to_0850": "BEFORE_0850"
+        }
+      ],
+      "gaps": [
+        "12/8上交所原文打开失败；该公告08:50前可得性未确证。"
+      ],
+      "risk_screen_attempted": true,
+      "full_announcement_review_complete": false,
+      "model_score_changed": false,
+      "unchanged_model_score": 0.5884007194742293,
+      "reference_raw_close": 17.44,
+      "archived_feature_context": {
+        "r1": 0.1003154574132492,
+        "r5": 0.1094147582697202,
+        "r20": 0.0738916256157637,
+        "ma10_dist": 0.1467648605996845,
+        "vol_surge": 3.388517627125443
+      }
+    },
+    {
+      "rank": 11,
+      "symbol": "sh603919",
+      "name": "金徽酒",
+      "review_level": "ISSUER_MIRROR_AND_OFFICIAL_EVENT_SEARCH",
+      "findings": [
+        "2026三季报公司公告转载：前三季归母净利润1.7841亿元，同比-44.90%；第三季度归母净亏3564.38万元。",
+        "官方公告安排12/8 11:00—12:00举行三季报业绩说明会；本次复核时尚未到会议时间，不能预填会议成果。"
+      ],
+      "sources": [
+        {
+          "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12667991&stockid=603919",
+          "source_ref": "turn916075791search0",
+          "title": "2026年第三季度报告公司公告转载",
+          "document_date": "2026-10-28",
+          "access_method": "SEARCH_FULL_EXTRACT",
+          "availability_relative_to_0850": "BEFORE_0850"
+        },
+        {
+          "url": "https://big5.sse.com.cn/site/cht/www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-11-28/603919_20261128_D6IJ.pdf",
+          "source_ref": "turn916075791search8",
+          "title": "召开三季度业绩说明会的官方公告",
+          "document_date": "2026-11-28",
+          "access_method": "SEARCH_PDF_EXTRACT",
+          "availability_relative_to_0850": "BEFORE_0850"
+        }
+      ],
+      "gaps": [
+        "三季报官方PDF未直接读回；业绩说明会实际结果尚未发生。",
+        "未复用旧V8结论作为唯一证据，以上为本次重新检索。"
+      ],
+      "risk_screen_attempted": true,
+      "full_announcement_review_complete": false,
+      "model_score_changed": false,
+      "unchanged_model_score": 0.5832204842006238,
+      "reference_raw_close": 18.92,
+      "archived_feature_context": {
+        "r1": 0.1,
+        "r5": 0.2463768115942031,
+        "r20": 0.1275327771156138,
+        "ma10_dist": 0.2051723039684057,
+        "vol_surge": 4.219456940478905
+      }
+    },
+    {
+      "rank": 12,
+      "symbol": "sh601919",
+      "name": "中远海控",
+      "review_level": "ISSUER_MIRROR_READ_AND_OFFICIAL_DIRECTORY",
+      "findings": [
+        "12/1公告：马时亨任满六年，于11/29辞任独立非执行董事及审计委员会主席等职务；公司称不影响正常董事会运作，但需补选审计委员会主席。",
+        "这是任期届满治理变更，未据此认定经营恶化。官方目录另见12/8 H股翌日披露报表。"
+      ],
+      "sources": [
+        {
+          "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12732957&stockid=601919",
+          "source_ref": "turn797288744view1",
+          "title": "独立非执行董事辞任公告",
+          "document_date": "2026-12-01",
+          "access_method": "DELEGATED_OPEN_FULL_TEXT",
+          "availability_relative_to_0850": "BEFORE_0850"
+        },
+        {
+          "url": "https://www.sse.com.cn/assortment/stock/list/info/company/index.shtml?COMPANY_CODE=601919",
+          "source_ref": "turn255040819search3",
+          "title": "上交所公告目录：H股翌日披露报表",
+          "document_date": "2026-12-08",
+          "access_method": "DELEGATED_SEARCH_DIRECTORY",
+          "availability_relative_to_0850": "INTRADAY_PUBLICATION_TIME_UNVERIFIED"
+        }
+      ],
+      "gaps": [
+        "12/8 H股翌日披露报表正文及首次公开时点未核；官方目录直接打开仅动态框架。",
+        "官方PDF空页面，辞任事项以公司公告全文转载核验；未穷尽资本变动与全部公告。"
+      ],
+      "risk_screen_attempted": true,
+      "full_announcement_review_complete": false,
+      "model_score_changed": false,
+      "delegated_review_window": {
+        "started_at": "2026-12-08T09:45:38+08:00",
+        "completed_at": "2026-12-08T09:46:50+08:00"
+      },
+      "unchanged_model_score": 0.5596382971090877,
+      "reference_raw_close": 18.15,
+      "archived_feature_context": {
+        "r1": 0.0128348214285711,
+        "r5": 0.0359589041095889,
+        "r20": 0.0473167916907097,
+        "ma10_dist": 0.0229386236825788,
+        "vol_surge": 0.90648225206675
+      }
+    },
+    {
+      "rank": 13,
+      "symbol": "sh603983",
+      "name": "丸美生物",
+      "review_level": "OFFICIAL_DIRECTORY_SEARCH_ONLY",
+      "findings": [
+        "巨潮目录/全文搜索最新可见条目为10/30三季报与主要经营数据、10/28闲置募集资金理财；新浪目录另见11/3三季报交流纪要。",
+        "未取得12月新增重大事项原文，不能断言当前没有风险，也不新增催化分。"
+      ],
+      "sources": [
+        {
+          "url": "https://www.cninfo.com.cn/new/disclosure/stock?orgId=9900029039&stockCode=603983",
+          "source_ref": "turn938516533search2",
+          "title": "丸美生物巨潮官方公告目录",
+          "document_date": "2026-10-30",
+          "access_method": "SEARCH_DIRECTORY_EXTRACT",
+          "availability_relative_to_0850": "BEFORE_0850"
+        },
+        {
+          "url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=603983",
+          "source_ref": "turn916075791search3",
+          "title": "丸美生物巨潮全文搜索目录",
+          "document_date": "2026-10-30",
+          "access_method": "SEARCH_DIRECTORY_EXTRACT",
+          "availability_relative_to_0850": "BEFORE_0850"
+        },
+        {
+          "url": "https://money.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/603983.phtml",
+          "source_ref": "turn916075791search2",
+          "title": "丸美生物公告/交流纪要目录",
+          "document_date": "2026-11-03",
+          "access_method": "SEARCH_DIRECTORY_EXTRACT",
+          "availability_relative_to_0850": "BEFORE_0850"
+        }
+      ],
+      "gaps": [
+        "官方目录打开返回主要为动态模板，未取得可穷尽的最新公告清单；季报、经营数据和交流纪要原文未逐项审阅。"
+      ],
+      "risk_screen_attempted": true,
+      "full_announcement_review_complete": false,
+      "model_score_changed": false,
+      "unchanged_model_score": 0.5572593807989302,
+      "reference_raw_close": 30.72,
+      "archived_feature_context": {
+        "r1": 0.0998925886143931,
+        "r5": 0.0420624151967434,
+        "r20": 0.2858936793637505,
+        "ma10_dist": 0.0516946251283805,
+        "vol_surge": 0.7366532010496363
+      }
+    },
+    {
+      "rank": 14,
+      "symbol": "sz002268",
+      "name": "电科网安",
+      "review_level": "ISSUER_ORIGINAL_READ",
+      "findings": [
+        "官方12/5异动公告：量子信息安全新业务仍在布局/培育阶段，尚未产生业务收入，提示市场情绪过热风险。",
+        "前三季归母净亏2.1266亿元；公告称12/4静态PE247.95对比行业65.91，估值明显偏高。"
+      ],
+      "sources": [
+        {
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-05/1225709738.PDF",
+          "source_ref": "turn714151195view1",
+          "title": "股票交易异常波动公告2026-056",
+          "document_date": "2026-12-05",
+          "access_method": "OPEN_PDF",
+          "availability_relative_to_0850": "BEFORE_0850"
+        }
+      ],
+      "gaps": [
+        "此处为本次重开官方PDF所得，未把旧V8报告复述当成本次核验；仍非全部公告穷尽。"
+      ],
+      "risk_screen_attempted": true,
+      "full_announcement_review_complete": false,
+      "model_score_changed": false,
+      "unchanged_model_score": 0.5032029581240027,
+      "reference_raw_close": 18.6,
+      "archived_feature_context": {
+        "r1": 0.0999408633944411,
+        "r5": 0.377777777777778,
+        "r20": 0.3546977421704298,
+        "ma10_dist": 0.3443191673894192,
+        "vol_surge": 11.751546623316676
+      }
+    },
+    {
+      "rank": 15,
+      "symbol": "sh600926",
+      "name": "杭州银行",
+      "review_level": "ISSUER_MIRROR_READ_AND_OFFICIAL_DIRECTORY",
+      "findings": [
+        "12/5公告：浙江金融监管局核准王中益董事任职资格。",
+        "12/1公告：周明独立董事资格获核准，唐荣汉任期届满不再继续履职。",
+        "从上述常规治理事件未证实新增重大经营不利事项，不代表风险已被排除。"
+      ],
+      "sources": [
+        {
+          "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12741790&stockid=600926",
+          "source_ref": "turn797288744view2",
+          "title": "董事任职资格获监管机构核准公告",
+          "document_date": "2026-12-05",
+          "access_method": "DELEGATED_OPEN_FULL_TEXT",
+          "availability_relative_to_0850": "BEFORE_0850"
+        },
+        {
+          "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80058614&gather=1&id=12730689",
+          "source_ref": "turn255040819search0",
+          "title": "独立董事任职资格获监管核准公告",
+          "document_date": "2026-12-01",
+          "access_method": "DELEGATED_SEARCH_FULL_EXTRACT",
+          "availability_relative_to_0850": "BEFORE_0850"
+        },
+        {
+          "url": "https://www.sse.com.cn/assortment/stock/list/info/company/index.shtml?COMPANY_CODE=600926&tabActive=1",
+          "source_ref": "turn255040819search1",
+          "title": "上交所杭州银行公告目录",
+          "document_date": "2026-12-01",
+          "access_method": "DELEGATED_SEARCH_DIRECTORY",
+          "availability_relative_to_0850": "BEFORE_0850"
+        }
+      ],
+      "gaps": [
+        "官方目录搜索快照只到12/1，已通过额外检索补12/5；不能据旧索引排除后来事项。",
+        "官方12/5 PDF打开失败，使用公告全文转载；未全面核查资产质量、监管及全部临时公告。"
+      ],
+      "risk_screen_attempted": true,
+      "full_announcement_review_complete": false,
+      "model_score_changed": false,
+      "delegated_review_window": {
+        "started_at": "2026-12-08T09:45:38+08:00",
+        "completed_at": "2026-12-08T09:46:50+08:00"
+      },
+      "unchanged_model_score": 0.44484672234699546,
+      "reference_raw_close": 18.09,
+      "archived_feature_context": {
+        "r1": 0.0111794298490777,
+        "r5": 0.0444572748267897,
+        "r20": 0.048695652173913,
+        "ma10_dist": 0.0240009056945544,
+        "vol_surge": 1.1802231765473792
+      }
+    },
+    {
+      "rank": 16,
+      "symbol": "sh600018",
+      "name": "上港集团",
+      "review_level": "ISSUER_ORIGINAL_READ",
+      "findings": [
+        "11月预计母港集装箱吞吐量481.7万标准箱，同比+7.2%；母港货物吞吐量5003.3万吨，同比+2.7%。",
+        "公司明确上述快速统计可能与最终数据存在差异；吞吐增长不直接等于利润增长。",
+        "另识别11/26控股子公司对外出借资金进展公告目录条目，具体敞口未核。"
+      ],
+      "sources": [
+        {
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-08/1225712316.PDF",
+          "source_ref": "turn446684245view0",
+          "title": "2026年11月份主要生产数据提示性公告",
+          "document_date": "2026-12-08",
+          "access_method": "DELEGATED_OPEN_PDF",
+          "availability_relative_to_0850": "BEFORE_0850"
+        },
+        {
+          "url": "https://www.cninfo.com.cn/new/commonUrl/pageOfSearch?code=600018&endDate=2026-12-08&name=%E4%B8%8A%E6%B8%AF%E9%9B%86%E5%9B%A2&orgId=9900001281&startDate=2026-12-08&url=disclosure%2Flist%2Fsearch",
+          "source_ref": "turn184257936search0",
+          "title": "巨潮目录：12/7 16:00公开记录",
+          "document_date": "2026-12-07",
+          "access_method": "DELEGATED_SEARCH_DIRECTORY",
+          "availability_relative_to_0850": "BEFORE_0850"
+        },
+        {
+          "url": "https://www.sse.com.cn/assortment/stock/list/info/company/index.shtml?COMPANY_CODE=600018",
+          "source_ref": "turn763506935search5",
+          "title": "上交所目录：对外出借资金进展",
+          "document_date": "2026-11-26",
+          "access_method": "DELEGATED_SEARCH_DIRECTORY",
+          "availability_relative_to_0850": "BEFORE_0850"
+        }
+      ],
+      "availability_note": "12/8落款与12/7 16:00目录记录分别保留；目录小时的时区未另核。",
+      "gaps": [
+        "11/26出借资金原文未成功读取，金额、回收和剩余敞口尚未核验。",
+        "未穷尽全量公告。"
+      ],
+      "risk_screen_attempted": true,
+      "full_announcement_review_complete": false,
+      "model_score_changed": false,
+      "delegated_review_window": {
+        "started_at": "2026-12-08T09:45:38+08:00",
+        "completed_at": "2026-12-08T09:46:50+08:00"
+      },
+      "unchanged_model_score": 0.41576231043374356,
+      "reference_raw_close": 6.02,
+      "archived_feature_context": {
+        "r1": 0.0083752093802345,
+        "r5": 0.0290598290598289,
+        "r20": 0.0469565217391303,
+        "ma10_dist": 0.0180957212920682,
+        "vol_surge": 1.0701912215936449
+      }
+    },
+    {
+      "rank": 17,
+      "symbol": "sh600519",
+      "name": "贵州茅台",
+      "review_level": "OFFICIAL_SEARCH_INDEX_ONLY",
+      "findings": [
+        "官方11/28中期利润分配方案索引摘录：每股现金红利25.60元含税。",
+        "本轮没有核实实施、登记和除息日期；不把分红方案直接计入五日总回报。"
+      ],
+      "sources": [
+        {
+          "url": "https://big5.sse.com.cn/site/cht/www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-11-28/600519_20261128_3ZUX.pdf",
+          "source_ref": "turn763506935search7",
+          "title": "2026年中期利润分配方案公告",
+          "document_date": "2026-11-28",
+          "access_method": "DELEGATED_SEARCH_PDF_EXTRACT_OPEN_FAILED",
+          "availability_relative_to_0850": "BEFORE_0850"
+        },
+        {
+          "url": "https://www.sse.com.cn/assortment/stock/list/info/announcement/index.shtml?productId=600519",
+          "source_ref": "turn763506935search3",
+          "title": "上交所官方公告目录",
+          "document_date": "2026-11-28",
+          "access_method": "DELEGATED_SEARCH_DIRECTORY",
+          "availability_relative_to_0850": "BEFORE_0850"
+        }
+      ],
+      "gaps": [
+        "官方PDF多种直链未成功打开，不能声称已读完整原文。",
+        "后续实施公告、登记日、除息日未核；近期全部公告及经营风险未穷尽。"
+      ],
+      "risk_screen_attempted": true,
+      "full_announcement_review_complete": false,
+      "model_score_changed": false,
+      "delegated_review_window": {
+        "started_at": "2026-12-08T09:45:38+08:00",
+        "completed_at": "2026-12-08T09:46:50+08:00"
+      },
+      "unchanged_model_score": 0.3951282888779308,
+      "reference_raw_close": 1532.88,
+      "archived_feature_context": {
+        "r1": 0.0131394580304031,
+        "r5": 0.0459774820880245,
+        "r20": 0.0608239503387566,
+        "ma10_dist": 0.0332568946480786,
+        "vol_surge": 1.0687616999147724
+      }
+    },
+    {
+      "rank": 18,
+      "symbol": "sh601225",
+      "name": "陕西煤业",
+      "review_level": "ISSUER_MIRROR_READ_OFFICIAL_LOCATOR_FOUND",
+      "findings": [
+        "11月煤炭产量1512万吨，同比+2.23%；自产煤销量1333万吨，同比-1.62%；总发电量50.85亿千瓦时，同比+62.06%。",
+        "公司说明数据来自内部统计，可能与定期报告存在差异，不是未来经营预测。",
+        "销量下滑是本轮已核事实；产量和发电增长不直接推出煤价、利润或股价改善。"
+      ],
+      "sources": [
+        {
+          "url": "https://cfi.net.cn/p20261204000640.html",
+          "source_ref": "turn797288744view0",
+          "title": "11月主要运营数据公告全文转载，12/4 16:22:46",
+          "document_date": "2026-12-04",
+          "access_method": "DELEGATED_OPEN_FULL_TEXT",
+          "availability_relative_to_0850": "BEFORE_0850"
+        },
+        {
+          "url": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-12-05/601225_20261205_YYKP.pdf",
+          "source_ref": "turn446684245search0",
+          "title": "上交所11月主要运营数据公告PDF直链定位",
+          "document_date": "2026-12-05",
+          "access_method": "DELEGATED_SEARCH_LOCATOR_ONLY",
+          "availability_relative_to_0850": "BEFORE_0850"
+        },
+        {
+          "url": "https://epaper.stcn.com/att/202612/05/ZQ05B028-SS-ZN_eBook.pdf",
+          "source_ref": "turn446684245search7",
+          "title": "指定信息披露报刊副本索引",
+          "document_date": "2026-12-05",
+          "access_method": "DELEGATED_SEARCH_EXTRACT",
+          "availability_relative_to_0850": "BEFORE_0850"
+        }
+      ],
+      "gaps": [
+        "官方目录快照只到11/24，额外检索补到12/5公告；未把旧目录当作最新。",
+        "官方PDF本轮只定位未直接打开，使用公告全文转载与指定报刊索引。",
+        "不同转载累计售电量字段不一致，因此不引用该字段；未穷尽其他公告。"
+      ],
+      "risk_screen_attempted": true,
+      "full_announcement_review_complete": false,
+      "model_score_changed": false,
+      "delegated_review_window": {
+        "started_at": "2026-12-08T09:45:38+08:00",
+        "completed_at": "2026-12-08T09:46:50+08:00"
+      },
+      "unchanged_model_score": 0.38747676664332925,
+      "reference_raw_close": 28.14,
+      "archived_feature_context": {
+        "r1": 0.0334190231362467,
+        "r5": 0.036845983787767,
+        "r20": 0.0602863602110024,
+        "ma10_dist": 0.0233843692039132,
+        "vol_surge": 0.9637975271212796
+      }
+    },
+    {
+      "rank": 19,
+      "symbol": "sz003010",
+      "name": "若羽臣",
+      "review_level": "ISSUER_MIRROR_SEARCH_ONLY",
+      "findings": [
+        "12/8董事会决议公告转载：会议12/7召开，审议2022股票期权激励计划行权价格及权益数量调整，行权价由6.19元/份调至3.91元/份，涉及既往分红送转调整。",
+        "不可直接把行权价调整解读成新的低价增发、利好或利空；具体归属、行权条件和稀释影响仍需完整相关公告。"
+      ],
+      "sources": [
+        {
+          "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12745715&stockid=003010",
+          "source_ref": "turn714151195search4",
+          "title": "第四届董事会第二十次会议决议公告转载",
+          "document_date": "2026-12-08",
+          "access_method": "SEARCH_FULL_EXTRACT",
+          "availability_relative_to_0850": "INTRADAY_PUBLICATION_TIME_UNVERIFIED"
+        }
+      ],
+      "gaps": [
+        "未取得原始PDF、相关激励计划全部配套公告及首次公开小时；08:50前可得性未确证。",
+        "10/8 H股备案旧公告仅检索到，未当作当前上市进度结论。"
+      ],
+      "risk_screen_attempted": true,
+      "full_announcement_review_complete": false,
+      "model_score_changed": false,
+      "unchanged_model_score": 0.38354188606735884,
+      "reference_raw_close": 29.32,
+      "archived_feature_context": {
+        "r1": 0.100187617260788,
+        "r5": 0.0611653999276149,
+        "r20": 0.0486409155937053,
+        "ma10_dist": 0.0763187841856025,
+        "vol_surge": 1.881865427109704
+      }
+    },
+    {
+      "rank": 20,
+      "symbol": "sz300502",
+      "name": "新易盛",
+      "review_level": "ISSUER_ORIGINAL_READ",
+      "findings": [
+        "11/18经营情况公告称当时订单充足，没有需求预期下修或砍单，1.6T光模块进入放量阶段；这是公司当时的表述，不能改写为12/8独立核实的订单状态。",
+        "12/2官方回购进展：截至11/30已回购4278253股、占总股本0.3067%，支付809855748.47元（不含费用）；方案资金8—10亿元，拟用于股权激励/员工持股。",
+        "公告中的积极经营表述和回购均不保证股价止跌，未用作本轮新事件加分。"
+      ],
+      "sources": [
+        {
+          "url": "https://static.cninfo.com.cn/finalpage/2026-11-18/1225678180.PDF",
+          "source_ref": "turn255040819view0",
+          "title": "关于公司近期生产经营情况的公告",
+          "document_date": "2026-11-18",
+          "access_method": "DELEGATED_OPEN_PDF",
+          "availability_relative_to_0850": "BEFORE_0850"
+        },
+        {
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-02/1225702597.PDF",
+          "source_ref": "turn255040819view1",
+          "title": "关于回购公司股份的进展公告",
+          "document_date": "2026-12-02",
+          "access_method": "DELEGATED_OPEN_PDF",
+          "availability_relative_to_0850": "BEFORE_0850"
+        },
+        {
+          "url": "https://www.cninfo.com.cn/new/fulltextSearch?keyWord=%E6%96%B0%E6%98%93%E7%9B%9B",
+          "source_ref": "turn763506935search2",
+          "title": "巨潮公告目录",
+          "document_date": "2026-12-02",
+          "access_method": "DELEGATED_SEARCH_DIRECTORY",
+          "availability_relative_to_0850": "BEFORE_0850"
+        }
+      ],
+      "gaps": [
+        "没有独立核实11/18之后订单/交付变化；未穷尽海外客户、技术、行业及全量公告风险。"
+      ],
+      "risk_screen_attempted": true,
+      "full_announcement_review_complete": false,
+      "model_score_changed": false,
+      "delegated_review_window": {
+        "started_at": "2026-12-08T09:45:38+08:00",
+        "completed_at": "2026-12-08T09:46:50+08:00"
+      },
+      "unchanged_model_score": 0.363040334602724,
+      "reference_raw_close": 180.63,
+      "archived_feature_context": {
+        "r1": -0.0807633587786259,
+        "r5": -0.2486272878535774,
+        "r20": 0.0263068181818182,
+        "ma10_dist": -0.1196295845010357,
+        "vol_surge": 0.9676517166880996
+      }
+    }
+  ],
+  "ranking_sha256": "7288c88b607935c31e35b06d6f21ee8b357640f1bb0a788120cdc05308cde5fe",
+  "model_sha256": "259f2c30da014f0406ac139fe7419d498f02dcb421567c25cac22961a0ec818b",
+  "risk_review_completed_at": "2026-12-08T09:49:00.557958+08:00",
+  "verification": {
+    "top20_rank_symbols_match_archived_ranking": true,
+    "top5_independent_previous_closes_match": true,
+    "all_items_have_sources_and_explicit_gaps": true,
+    "only_public_market_company_data": true
+  }
+}

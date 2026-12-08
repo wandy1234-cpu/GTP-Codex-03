@@ -38,3 +38,7 @@ The 20 snapshots contain 75,028 eligible stock-date observations. Mature proxy l
 
 Model scores are uncalibrated relative ranking outputs, not rise probabilities or V8 scores out of 100. Model inference used the morning price features; later risk review cannot change those scores. Existing V8 08:50 records are immutable. This training archive is not itself a publication: use its separate late experimental cohort/publication and actual publication time. Replays with the same prediction date, model hash and input hash do not add independent forecast samples. Public market research only.
 
+
+## Large training file access
+
+The complete gzip is stored for normal Git downloads. If the connector cannot return the complete 7.96 MB file, read `training_parts/manifest.json`, fetch its nine smaller binary parts with base64 encoding, concatenate decoded bytes in index order and verify the full SHA256. This preserves the exact training rows; it is not a lossy summary.

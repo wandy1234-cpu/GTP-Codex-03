@@ -1,0 +1,63 @@
+{
+  "schema": "github-binary-parts-v1",
+  "file": "training_rows.csv.gz",
+  "total_bytes": 7962551,
+  "sha256": "2aea0db590d5a59556a3f93f06ba492dccd197d0e5644e1b7d7e3ae01f7fab13",
+  "method": "Fetch each path with encoding=base64, decode separately, concatenate decoded bytes in numeric index order, verify full SHA256, then gunzip.",
+  "parts": [
+    {
+      "index": 0,
+      "path": "training_parts/part-00.bin",
+      "sha": "cfbd6683714746598d43f0e3cbe8d2ed01cb8196",
+      "base64_characters": 1200000
+    },
+    {
+      "index": 1,
+      "path": "training_parts/part-01.bin",
+      "sha": "368db8f4b199657d090f2a08d7bef174908ae0a8",
+      "base64_characters": 1200000
+    },
+    {
+      "index": 2,
+      "path": "training_parts/part-02.bin",
+      "sha": "3f78ac1cf472094a820277d3c7e23fa45c569564",
+      "base64_characters": 1200000
+    },
+    {
+      "index": 3,
+      "path": "training_parts/part-03.bin",
+      "sha": "75c89be436be94c352f790de2c2d7ef9c9980f93",
+      "base64_characters": 1200000
+    },
+    {
+      "index": 4,
+      "path": "training_parts/part-04.bin",
+      "sha": "8ab05534c091f869b4edcd62ac4c085ded9cd286",
+      "base64_characters": 1200000
+    },
+    {
+      "index": 5,
+      "path": "training_parts/part-05.bin",
+      "sha": "783596ff06c916f74a51388f33b318ae6cdc1cdc",
+      "base64_characters": 1200000
+    },
+    {
+      "index": 6,
+      "path": "training_parts/part-06.bin",
+      "sha": "01caafe2020b4eb505ba9fc46d11de09d394da6c",
+      "base64_characters": 1200000
+    },
+    {
+      "index": 7,
+      "path": "training_parts/part-07.bin",
+      "sha": "38d2b6385ee484adefb6c6a76fe9cdcafbbc4d13",
+      "base64_characters": 1200000
+    },
+    {
+      "index": 8,
+      "path": "training_parts/part-08.bin",
+      "sha": "7778af218d9ae6357587e3217b8a97e7eff76abc",
+      "base64_characters": 1016736
+    }
+  ]
+}

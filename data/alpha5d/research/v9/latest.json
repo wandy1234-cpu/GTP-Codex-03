@@ -1,0 +1,16 @@
+{
+  "schema": "alpha5d-v9-primary-result-pointer-v1",
+  "forecast_date": "2026-12-08",
+  "checkpoint": "V9-fixed-parameter-refit-20261208-259f2c30da01",
+  "model_sha256": "259f2c30da014f0406ac139fe7419d498f02dcb421567c25cac22961a0ec818b",
+  "input_sha256": "b44d02dd88b1a20caa62d0e19dee900937eb1414f2f677a45393329c21d86852",
+  "run_kind": "late_research",
+  "is_0850_live_prediction": false,
+  "validation_status": "EFFECTIVENESS_NOT_PASSED",
+  "cohort_path": "data/alpha5d/research/v9/cohorts/2026-12-08-v9-late-094133-repair.json",
+  "publication_path": "data/alpha5d/research/v9/publications/2026-12-08-v9-late-094133-repair.json",
+  "model_path": "data/alpha5d/research/v9/runs/20261208-late-094133-repair/model.txt",
+  "run_path": "data/alpha5d/research/v9/runs/20261208-late-094133-repair",
+  "source_code_path": "research/alpha5d_v9/runner_v2/alpha5d_v9_research.py",
+  "requires_exact_target_date_and_new_daily_input": true
+}
