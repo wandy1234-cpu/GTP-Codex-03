@@ -1,0 +1,290 @@
+{
+  "record_type": "MATURED_PREFREEZE_TECHNICAL_DIAGNOSTIC",
+  "recorded_at": "2026-12-08T00:42:28.222Z",
+  "forecast_date": "2026-12-01",
+  "previous_session": "2026-11-30",
+  "D5": "2026-12-07",
+  "is_0850_live_prediction": false,
+  "source_rank_commit": "0d3fa5865fc514fd5990ca36e2f4ce025b316e5c",
+  "input_sha256": "c87964530605112e0aa2343f2b56bcf94021c6b9dd9458a9d15cb6adc441ce09",
+  "raw_market_commit": "e561a79f67a60078f18021441ca907cf455ecca8",
+  "source_urls": [
+    "https://github.com/wandy1234-cpu/GTP-Codex-03/blob/0d3fa5865fc514fd5990ca36e2f4ce025b316e5c/data/alpha5d/runs/20261201T042945/review.json",
+    "https://github.com/wandy1234-cpu/GTP-Codex-03/blob/e561a79f67a60078f18021441ca907cf455ecca8/data/alpha5d/market/2026-11-30.json",
+    "https://github.com/wandy1234-cpu/GTP-Codex-03/blob/e561a79f67a60078f18021441ca907cf455ecca8/data/alpha5d/market/2026-12-07.json"
+  ],
+  "original_eligible": 3700,
+  "raw_price_pairs": 3700,
+  "missing": [],
+  "zero_volume_at_D5": [],
+  "later_excluded_count": 103,
+  "later_excluded_raw_price_recovered": 103,
+  "selected": [
+    {
+      "symbol": "sz301391",
+      "reference": 82.56,
+      "final": 79.41,
+      "volume5": 12363763,
+      "name": "卡莱特",
+      "raw_return": -0.038154069767441956,
+      "rank": 1,
+      "raw_rank": 1509,
+      "model_reference": 82.56
+    },
+    {
+      "symbol": "sh688820",
+      "reference": 145.58,
+      "final": 139.85,
+      "volume5": 29638218,
+      "name": "盛合晶微",
+      "raw_return": -0.039359802170627955,
+      "rank": 2,
+      "raw_rank": 1537,
+      "model_reference": 145.58
+    },
+    {
+      "symbol": "sz301316",
+      "reference": 46.38,
+      "final": 53.24,
+      "volume5": 38157917,
+      "name": "慧博云通",
+      "raw_return": 0.1479085812850367,
+      "rank": 3,
+      "raw_rank": 53,
+      "model_reference": 46.38
+    },
+    {
+      "symbol": "sz300339",
+      "reference": 41.63,
+      "final": 39.99,
+      "volume5": 98899324,
+      "name": "润和软件",
+      "raw_return": -0.0393946673072304,
+      "rank": 4,
+      "raw_rank": 1540,
+      "model_reference": 41.63
+    },
+    {
+      "symbol": "sh603206",
+      "reference": 16.62,
+      "final": 14.96,
+      "volume5": 17231500,
+      "name": "嘉环科技",
+      "raw_return": -0.09987966305655838,
+      "rank": 5,
+      "raw_rank": 2978,
+      "model_reference": 16.62
+    }
+  ],
+  "raw_mean": -0.013775924203364398,
+  "raw_median": -0.039359802170627955,
+  "baseline": [
+    {
+      "symbol": "sz301391",
+      "reference": 82.56,
+      "final": 79.41,
+      "volume5": 12363763,
+      "name": "卡莱特",
+      "raw_return": -0.038154069767441956
+    },
+    {
+      "symbol": "sz300324",
+      "reference": 6.7,
+      "final": 6.21,
+      "volume5": 446080237,
+      "name": "旋极信息",
+      "raw_return": -0.07313432835820899
+    },
+    {
+      "symbol": "sz002771",
+      "reference": 21.84,
+      "final": 16.19,
+      "volume5": 64141949,
+      "name": "真视通",
+      "raw_return": -0.25869963369963367
+    },
+    {
+      "symbol": "sh600410",
+      "reference": 22.99,
+      "final": 28.49,
+      "volume5": 453525410,
+      "name": "华胜天成",
+      "raw_return": 0.23923444976076547
+    },
+    {
+      "symbol": "sh688629",
+      "reference": 133.2,
+      "final": 139.6,
+      "volume5": 44100359,
+      "name": "华丰科技",
+      "raw_return": 0.048048048048048075
+    }
+  ],
+  "baseline_raw_mean": -0.016541106803294216,
+  "raw_top5_capture": 0,
+  "raw_top20_capture": 0,
+  "raw_top20": [
+    {
+      "symbol": "sh603232",
+      "reference": 14.12,
+      "final": 21.31,
+      "volume5": 5318163,
+      "name": "格尔软件",
+      "raw_return": 0.5092067988668556
+    },
+    {
+      "symbol": "sz000062",
+      "reference": 20.24,
+      "final": 29.34,
+      "volume5": 152711035,
+      "name": "深圳华强",
+      "raw_return": 0.44960474308300413
+    },
+    {
+      "symbol": "sz000158",
+      "reference": 16.8,
+      "final": 23.72,
+      "volume5": 327468019,
+      "name": "常山北明",
+      "raw_return": 0.4119047619047618
+    },
+    {
+      "symbol": "sz000536",
+      "reference": 3.1,
+      "final": 4.37,
+      "volume5": 324815076,
+      "name": "华映科技",
+      "raw_return": 0.4096774193548387
+    },
+    {
+      "symbol": "sz000555",
+      "reference": 9.24,
+      "final": 12.98,
+      "volume5": 52556219,
+      "name": "神州信息",
+      "raw_return": 0.4047619047619049
+    },
+    {
+      "symbol": "sh688030",
+      "reference": 13.3,
+      "final": 18.65,
+      "volume5": 23918254,
+      "name": "山石网科",
+      "raw_return": 0.4022556390977441
+    },
+    {
+      "symbol": "sz002268",
+      "reference": 13.5,
+      "final": 18.6,
+      "volume5": 162832278,
+      "name": "电科网安",
+      "raw_return": 0.377777777777778
+    },
+    {
+      "symbol": "sz301311",
+      "reference": 14.71,
+      "final": 20.2,
+      "volume5": 22195556,
+      "name": "昆船智能",
+      "raw_return": 0.37321549966009515
+    },
+    {
+      "symbol": "sh600198",
+      "reference": 6.17,
+      "final": 8.34,
+      "volume5": 166886171,
+      "name": "大唐电信",
+      "raw_return": 0.35170178282009723
+    },
+    {
+      "symbol": "sh688262",
+      "reference": 24.68,
+      "final": 33.11,
+      "volume5": 61162973,
+      "name": "国芯科技",
+      "raw_return": 0.3415721231766613
+    },
+    {
+      "symbol": "sz002642",
+      "reference": 10.08,
+      "final": 13.45,
+      "volume5": 229816607,
+      "name": "荣联科技",
+      "raw_return": 0.33432539682539675
+    },
+    {
+      "symbol": "sz003029",
+      "reference": 16.64,
+      "final": 21.89,
+      "volume5": 50983545,
+      "name": "吉大正元",
+      "raw_return": 0.3155048076923077
+    },
+    {
+      "symbol": "sz002261",
+      "reference": 25.37,
+      "final": 33,
+      "volume5": 276184858,
+      "name": "拓维信息",
+      "raw_return": 0.3007489160425698
+    },
+    {
+      "symbol": "sz002197",
+      "reference": 8.54,
+      "final": 10.89,
+      "volume5": 238355652,
+      "name": "证通电子",
+      "raw_return": 0.27517564402810324
+    },
+    {
+      "symbol": "sz002065",
+      "reference": 6.27,
+      "final": 7.99,
+      "volume5": 386761724,
+      "name": "东华软件",
+      "raw_return": 0.2743221690590112
+    },
+    {
+      "symbol": "sh600839",
+      "reference": 7.29,
+      "final": 9.26,
+      "volume5": 921907200,
+      "name": "四川长虹",
+      "raw_return": 0.270233196159122
+    },
+    {
+      "symbol": "sh600356",
+      "reference": 8.47,
+      "final": 10.58,
+      "volume5": 13342321,
+      "name": "恒丰纸业",
+      "raw_return": 0.2491145218417945
+    },
+    {
+      "symbol": "sz000034",
+      "reference": 23.49,
+      "final": 29.3,
+      "volume5": 217547062,
+      "name": "神州数码",
+      "raw_return": 0.247339293316305
+    },
+    {
+      "symbol": "sh603919",
+      "reference": 15.18,
+      "final": 18.92,
+      "volume5": 35000716,
+      "name": "金徽酒",
+      "raw_return": 0.2463768115942031
+    },
+    {
+      "symbol": "sz002104",
+      "reference": 8.65,
+      "final": 10.77,
+      "volume5": 150371043,
+      "name": "恒宝股份",
+      "raw_return": 0.24508670520231202
+    }
+  ],
+  "formal_total_return_state": "INCOMPLETE",
+  "note": "Raw-price-only diagnostic, corporate actions and lawful suspension valuations not independently resolved. Dec 1 had prefreeze evidence but no formal scheduled cohort. This is not official forecast performance and never uses the later rank universe to select outcome codes."
+}
