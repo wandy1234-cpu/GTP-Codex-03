@@ -1,0 +1,46 @@
+{
+  "schema": "v9-publication-readback-1",
+  "checked_at": "2026-12-08T09:53:05+08:00",
+  "source_commit": "2e36451f810c49ff2378de836f22788beb49d4c2",
+  "files": [
+    {
+      "path": "data/alpha5d/research/v9/cohorts/2026-12-08-late-094101-v9.json",
+      "pass": true,
+      "remote_blob_sha": "d305f09c233ff48320fabecbd0057dd16a3eb3ec",
+      "chars": 79826
+    },
+    {
+      "path": "data/alpha5d/research/v9/publications/2026-12-08-late-094101-v9.json",
+      "pass": true,
+      "remote_blob_sha": "2a7907244ee627c2cd45b812716805e79878b05c",
+      "chars": 91112
+    },
+    {
+      "path": "research/alpha5d_v9/live_20261208/ranking_scores.json",
+      "pass": true,
+      "remote_blob_sha": "4599ca8ff2a6be5c6d2aaf3617cad4c6b753965e",
+      "chars": 691244
+    },
+    {
+      "path": "research/alpha5d_v9/live_20261208/model.txt",
+      "pass": true,
+      "remote_blob_sha": "8c083c8fd8b7e48d0f5eeffbc25e813d65a2757d",
+      "chars": 111362
+    },
+    {
+      "path": "research/alpha5d_v9/live_20261208/training_summary.json",
+      "pass": true,
+      "remote_blob_sha": "30357f962f1ca03aa096177b3fe040bda2e1543e",
+      "chars": 2167
+    }
+  ],
+  "binary_bundle": {
+    "bytes": 12071559,
+    "sha256": "084602acf17f836017d8b6b1f6a21dafd8a006957ce54e5eeda3253798632e0e",
+    "local_git_blob_sha1": "0df9009700c0f7a3319c5e3bae9226bd154de0fe",
+    "remote_git_blob_sha1": "0df9009700c0f7a3319c5e3bae9226bd154de0fe",
+    "content_address_matches": true
+  },
+  "status": "PASS",
+  "private_portfolio_data_included": false
+}
