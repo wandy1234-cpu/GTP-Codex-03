@@ -1,0 +1,73 @@
+{
+  "schema": "v9-persistence-readback-v1",
+  "checked_at": "2026-12-08T01:52:21.000Z",
+  "publication_commit": "25caea1f10454770abb437092183f6aa56c165a2",
+  "published_at": "2026-12-08T01:50:35Z",
+  "code_commit": "3b59e9bb9f1cf4bc8f6af6b60d904ef341834c88",
+  "artifact_commit": "279363beb800e100d175b61e2533dbbbfef676e2",
+  "publication_exact": true,
+  "cohort_exact": true,
+  "pointer_exact": true,
+  "evidence_zip_exact": true,
+  "training_rows_exact_after_part_reassembly": true,
+  "training_parts": [
+    {
+      "part": 0,
+      "equal": true,
+      "isError": false,
+      "blob_sha": "cfbd6683714746598d43f0e3cbe8d2ed01cb8196"
+    },
+    {
+      "part": 1,
+      "equal": true,
+      "isError": false,
+      "blob_sha": "368db8f4b199657d090f2a08d7bef174908ae0a8"
+    },
+    {
+      "part": 2,
+      "equal": true,
+      "isError": false,
+      "blob_sha": "3f78ac1cf472094a820277d3c7e23fa45c569564"
+    },
+    {
+      "part": 3,
+      "equal": true,
+      "isError": false,
+      "blob_sha": "75c89be436be94c352f790de2c2d7ef9c9980f93"
+    },
+    {
+      "part": 4,
+      "equal": true,
+      "isError": false,
+      "blob_sha": "8ab05534c091f869b4edcd62ac4c085ded9cd286"
+    },
+    {
+      "part": 5,
+      "equal": true,
+      "isError": false,
+      "blob_sha": "783596ff06c916f74a51388f33b318ae6cdc1cdc"
+    },
+    {
+      "part": 6,
+      "equal": true,
+      "isError": false,
+      "blob_sha": "01caafe2020b4eb505ba9fc46d11de09d394da6c"
+    },
+    {
+      "part": 7,
+      "equal": true,
+      "isError": false,
+      "blob_sha": "38d2b6385ee484adefb6c6a76fe9cdcafbbc4d13"
+    },
+    {
+      "part": 8,
+      "equal": true,
+      "isError": false,
+      "blob_sha": "7778af218d9ae6357587e3217b8a97e7eff76abc"
+    }
+  ],
+  "training_rows_sha256": "2aea0db590d5a59556a3f93f06ba492dccd197d0e5644e1b7d7e3ae01f7fab13",
+  "evidence_zip_sha256": "e35a8ccf03a9c68c004bbb673c0be8ae1b8dcef6a35db619d2b4b84e511cf973",
+  "model_sha256": "259f2c30da014f0406ac139fe7419d498f02dcb421567c25cac22961a0ec818b",
+  "private_portfolio_data_included": false
+}
