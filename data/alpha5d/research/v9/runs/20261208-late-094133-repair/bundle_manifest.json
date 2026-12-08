@@ -1,0 +1,94 @@
+{
+  "bundle": "v9_refit_20261208_evidence.zip",
+  "bundle_bytes": 1374294,
+  "bundle_sha256": "e35a8ccf03a9c68c004bbb673c0be8ae1b8dcef6a35db619d2b4b84e511cf973",
+  "members": [
+    {
+      "path": "full_ranking.json",
+      "bytes": 953777,
+      "sha256": "7288c88b607935c31e35b06d6f21ee8b357640f1bb0a788120cdc05308cde5fe"
+    },
+    {
+      "path": "results.json",
+      "bytes": 3240469,
+      "sha256": "1d639fd431effdab59589aac61bf6375518f863a113fc828ad10b15243ade799"
+    },
+    {
+      "path": "inference_features.csv",
+      "bytes": 1987255,
+      "sha256": "a0d23c81c1b0b07108d17f469864346a4bba433955849b84d99d2fdf2f86bff5"
+    },
+    {
+      "path": "model.txt",
+      "bytes": 111362,
+      "sha256": "259f2c30da014f0406ac139fe7419d498f02dcb421567c25cac22961a0ec818b"
+    },
+    {
+      "path": "training_receipt.json",
+      "bytes": 6331,
+      "sha256": "337b1a3c1c1124dc585977166871987cddb42d437c484ac56411c73a1e885a41"
+    },
+    {
+      "path": "features.json",
+      "bytes": 427,
+      "sha256": "90fc2929a15c62f17fa67b06a8de83836994ca7d00cdb343aab9919c4dc503b6"
+    },
+    {
+      "path": "parameters.json",
+      "bytes": 424,
+      "sha256": "819410ebab135bbcbbf1947c4323c17d977063a66210aa65c5f42b633a326be5"
+    },
+    {
+      "path": "artifact_manifest.json",
+      "bytes": 2767,
+      "sha256": "3ddd4a71b71616bbfc0353a7aef9ef2b1415be74970c4b6b3e83503594d40497"
+    },
+    {
+      "path": "retrain_plan.json",
+      "bytes": 1690,
+      "sha256": "602e4672af115f211194f967cf482b3c348e33d3139aeedf36bfd51ef1ad7dc2"
+    },
+    {
+      "path": "runner.py",
+      "bytes": 26097,
+      "sha256": "705511499bc15cd7222c325a851d265f392e3005ffcfab639bc1514dac3cfcc5"
+    },
+    {
+      "path": "test_runner.py",
+      "bytes": 9312,
+      "sha256": "127f511cfd901458517050c918fc62572fff6a694f5cfd1ca6d65e9a44de1171"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 63,
+      "sha256": "fc59efb1f6fa971f0f5a4b62df396d37216bb839bf0c7c707778cc51df93d555"
+    },
+    {
+      "path": "prepare.log",
+      "bytes": 804,
+      "sha256": "7688509b5ec3bc10dfcdd187e9fba9d7df4cccd1fecff79398da93c832aed8b8"
+    },
+    {
+      "path": "training.log",
+      "bytes": 8862,
+      "sha256": "7ed7efb16a5914585dea6b7eae1244851f27f3cced715e6e3a92a792837b0872"
+    },
+    {
+      "path": "independent_replay.json",
+      "bytes": 19435,
+      "sha256": "45dbbb9839eaed6872d13b986baf51c1943cd4cbc40fca217b1768421d717e1a"
+    },
+    {
+      "path": "source_verification.json",
+      "bytes": 1727,
+      "sha256": "a7122a7e0cd51d8d618b3852b1fd0416e6bff88e6f17d28baafd9bbc81fdb0b0"
+    }
+  ],
+  "training_rows": {
+    "rows": 45062,
+    "sha256": "2aea0db590d5a59556a3f93f06ba492dccd197d0e5644e1b7d7e3ae01f7fab13",
+    "reproducible_from": "20 immutable source artifacts named in artifact_manifest.json plus the unchanged source and label rules",
+    "not_included_in_bundle": true,
+    "separate_file": "training_rows.csv.gz"
+  }
+}

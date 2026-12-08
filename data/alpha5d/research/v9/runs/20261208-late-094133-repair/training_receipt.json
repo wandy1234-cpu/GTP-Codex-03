@@ -1,0 +1,232 @@
+{
+  "version": "V9.0-poc-1",
+  "runner_version": "V9.0-runner-fix-20261208",
+  "forecast_date": "2026-12-08",
+  "previous_session": "2026-12-07",
+  "sessions": [
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-14"
+  ],
+  "created_at": "2026-12-08T09:41:33.587798+08:00",
+  "run_kind": "late_research",
+  "is_0850_live_prediction": false,
+  "prediction_timing_status": "LATE_RESEARCH_NOT_0850_PREDICTION",
+  "input_cutoff": "2026-12-08T08:50:00+08:00",
+  "input_generated_at": "2026-12-08T05:00:46.246588+08:00",
+  "input_sha256": "b44d02dd88b1a20caa62d0e19dee900937eb1414f2f677a45393329c21d86852",
+  "score_semantics": "Uncalibrated LambdaRank ranking score; higher ranks first; NOT an upward probability or V8 0-100 score",
+  "validation_status": "EXPERIMENTAL_NOT_VALIDATED",
+  "label_basis": "Same later vintage adjusted-close price ratio; NOT certified total return",
+  "model_sha256": "259f2c30da014f0406ac139fe7419d498f02dcb421567c25cac22961a0ec818b",
+  "features_sha256": "c2425b073127b8ac5496473b330509a0958de1788ba9feb99ddc79f0bff8eb7a",
+  "parameters_sha256": "d9480deaaf29055e32147bf72a6d304dfd72a60c6dd41cc98c67ac953c00f643",
+  "source_sha256": "705511499bc15cd7222c325a851d265f392e3005ffcfab639bc1514dac3cfcc5",
+  "started_at": "2026-12-08T09:41:02.994086+08:00",
+  "completed_at": "2026-12-08T09:41:33.638952+08:00",
+  "training_status": "TRAINED_AND_RELOAD_VERIFIED",
+  "train_dates": [
+    "2026-11-10",
+    "2026-11-13",
+    "2026-11-16",
+    "2026-11-17",
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-20",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-27",
+    "2026-11-30",
+    "2026-12-01"
+  ],
+  "train_rows": 45062,
+  "train_date_count": 12,
+  "train_group_sizes": [
+    3857,
+    3806,
+    3795,
+    3777,
+    3771,
+    3756,
+    3747,
+    3734,
+    3729,
+    3695,
+    3696,
+    3699
+  ],
+  "train_latest_d5": "2026-12-07",
+  "train_latest_label_observed_at": "2026-12-08T05:00:46.246588+08:00",
+  "missing_training_labels_by_date": {
+    "2026-11-10": [
+      "sh600185",
+      "sz000635"
+    ],
+    "2026-11-13": [
+      "sh600567"
+    ],
+    "2026-11-16": [
+      "sh600567",
+      "sh603580",
+      "sz000892"
+    ],
+    "2026-11-17": [
+      "sh600567",
+      "sh603580",
+      "sz000892"
+    ],
+    "2026-11-18": [
+      "sh600567",
+      "sz000892",
+      "sz300670"
+    ],
+    "2026-11-19": [
+      "sz000892",
+      "sz300670"
+    ],
+    "2026-11-20": [
+      "sz000892",
+      "sz300670"
+    ],
+    "2026-11-24": [
+      "sh603030",
+      "sh688059",
+      "sz300663",
+      "sz300670"
+    ],
+    "2026-11-25": [
+      "sh603030",
+      "sh688059",
+      "sz300663"
+    ],
+    "2026-11-27": [
+      "sh603030",
+      "sh688059",
+      "sz300663"
+    ],
+    "2026-11-30": [
+      "sh688059",
+      "sz300663"
+    ],
+    "2026-12-01": [
+      "sh603778"
+    ]
+  },
+  "missing_training_labels_total": 29,
+  "inference_rows": 3654,
+  "all_eligible_ranked": true,
+  "manifest_sha256": "3ddd4a71b71616bbfc0353a7aef9ef2b1415be74970c4b6b3e83503594d40497",
+  "inference_features_sha256": "a0d23c81c1b0b07108d17f469864346a4bba433955849b84d99d2fdf2f86bff5",
+  "training_rows_sha256": "2aea0db590d5a59556a3f93f06ba492dccd197d0e5644e1b7d7e3ae01f7fab13",
+  "full_ranking_sha256": "7288c88b607935c31e35b06d6f21ee8b357640f1bb0a788120cdc05308cde5fe",
+  "reload_verification": {
+    "rows": 3654,
+    "scores_exactly_equal": true,
+    "order_exactly_equal": true,
+    "max_abs_score_difference": 0.0
+  },
+  "python_version": "3.12.16",
+  "dependencies": {
+    "lightgbm": "4.6.0",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0"
+  },
+  "top5": [
+    {
+      "rank": 1,
+      "symbol": "sz002900",
+      "name": "哈三联",
+      "sector": "医药生物",
+      "raw_close": 11.76,
+      "r5": 0.2237252861602499,
+      "r20": 0.1666666666666667,
+      "ma10_dist": 0.1658570437196391,
+      "v8_rank": 46,
+      "shadow_score": 1.126399093101611
+    },
+    {
+      "rank": 2,
+      "symbol": "sh600356",
+      "name": "恒丰纸业",
+      "sector": "轻工制造",
+      "raw_close": 10.58,
+      "r5": 0.2491145218417945,
+      "r20": 0.2105263157894736,
+      "ma10_dist": 0.1846377785242412,
+      "v8_rank": 42,
+      "shadow_score": 1.097850441306979
+    },
+    {
+      "rank": 3,
+      "symbol": "sz300946",
+      "name": "恒而达",
+      "sector": "机械设备",
+      "raw_close": 38.87,
+      "r5": 0.1188831318364995,
+      "r20": 0.2124142233312538,
+      "ma10_dist": 0.2020286359278842,
+      "v8_rank": 103,
+      "shadow_score": 0.7778051620648205
+    },
+    {
+      "rank": 4,
+      "symbol": "sh603232",
+      "name": "格尔软件",
+      "sector": "计算机",
+      "raw_close": 21.31,
+      "r5": 0.5092067988668556,
+      "r20": 0.5498181818181818,
+      "ma10_dist": 0.4094847542826905,
+      "v8_rank": 35,
+      "shadow_score": 0.7446000871782483
+    },
+    {
+      "rank": 5,
+      "symbol": "sz000521",
+      "name": "长虹美菱",
+      "sector": "家用电器",
+      "raw_close": 5.52,
+      "r5": 0.1265306122448977,
+      "r20": 0.3629629629629629,
+      "ma10_dist": 0.1430938082418722,
+      "v8_rank": 33,
+      "shadow_score": 0.7017093733982195
+    }
+  ],
+  "feature_importance_gain": {
+    "r1": 127.23487976193428,
+    "r3": 1.145070105791092,
+    "r5": 0.804419994354248,
+    "r20": 2.9991689920425415,
+    "r60": 95.94061180576682,
+    "accel": 0.0,
+    "ma10_dist": 32.58026897907257,
+    "ma20_slope": 30.316834323108196,
+    "breakout20": 95.84415873885155,
+    "drawdown20": 608.7891371380538,
+    "prior_drawdown": 5.924633678048849,
+    "vol_contraction": 2.576478973031044,
+    "rv20": 149.62227281183004,
+    "range_contraction": 3.065820023417473,
+    "close_pos": 8.30283510684967,
+    "upper_wick": 62.93156073242426,
+    "vol_surge": 11.073145501315594,
+    "amt_ratio": 4.580643393099308,
+    "log_amt20": 144.34651466691867,
+    "up_amount_share": 3.832652661949396,
+    "sector_r5": 9.894507966004312,
+    "sector_accel": 12.498403599485755,
+    "sector_breadth": 10.493336642859504,
+    "market_breadth": 0.0,
+    "market_median": 0.0,
+    "ignition": 1.6034120321273804,
+    "reversal": 0.0,
+    "second_wave": 0.0
+  },
+  "publication_status": "NOT_PUBLISHED_BY_TRAINING_SCRIPT",
+  "publication_reference_prices_status": "UNVERIFIED",
+  "formal_total_return_status": "INCOMPLETE"
+}

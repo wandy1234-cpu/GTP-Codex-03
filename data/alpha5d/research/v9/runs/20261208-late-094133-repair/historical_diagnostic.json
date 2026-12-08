@@ -1,0 +1,1640 @@
+{
+  "version": "V9.0-poc-1",
+  "created_at": "2026-12-08T01:41:33.694260+00:00",
+  "label_basis": "Same later vintage adjusted-close price ratio, NOT certified total return",
+  "walk_forward_summary_proxy": {
+    "V8": {
+      "dates": 5,
+      "mean_proxy": 0.006072032044051911,
+      "mean_of_medians_proxy": -0.006833029321525896,
+      "top5_hits_proxy": 1,
+      "top20_hits_proxy": 1,
+      "top5pct_hits_proxy": 4,
+      "mean_ndcg5_proxy": 0.05839140887915166,
+      "complete_proxy_dates": 0,
+      "all5_label_dates": 5
+    },
+    "5D_momentum": {
+      "dates": 5,
+      "mean_proxy": 0.03096940547837578,
+      "mean_of_medians_proxy": 0.012139692100896982,
+      "top5_hits_proxy": 0,
+      "top20_hits_proxy": 2,
+      "top5pct_hits_proxy": 8,
+      "mean_ndcg5_proxy": 0.09472127835122794,
+      "complete_proxy_dates": 0,
+      "all5_label_dates": 5
+    },
+    "20D_momentum": {
+      "dates": 5,
+      "mean_proxy": -0.04313391133444504,
+      "mean_of_medians_proxy": -0.07311621891607076,
+      "top5_hits_proxy": 0,
+      "top20_hits_proxy": 0,
+      "top5pct_hits_proxy": 2,
+      "mean_ndcg5_proxy": 0.019310052195917454,
+      "complete_proxy_dates": 0,
+      "all5_label_dates": 5
+    },
+    "5D_reversal": {
+      "dates": 5,
+      "mean_proxy": 0.008028898234676549,
+      "mean_of_medians_proxy": -0.0003437753369099683,
+      "top5_hits_proxy": 0,
+      "top20_hits_proxy": 0,
+      "top5pct_hits_proxy": 1,
+      "mean_ndcg5_proxy": 0.013215571528571845,
+      "complete_proxy_dates": 0,
+      "all5_label_dates": 5
+    },
+    "early_phase_rule": {
+      "dates": 5,
+      "mean_proxy": -0.011256637403185724,
+      "mean_of_medians_proxy": -0.009332496060170304,
+      "top5_hits_proxy": 0,
+      "top20_hits_proxy": 0,
+      "top5pct_hits_proxy": 0,
+      "mean_ndcg5_proxy": 0.0073752862667752495,
+      "complete_proxy_dates": 0,
+      "all5_label_dates": 5
+    },
+    "random_seeded": {
+      "dates": 5,
+      "mean_proxy": 0.048985730490414284,
+      "mean_of_medians_proxy": 0.016500492317592652,
+      "top5_hits_proxy": 0,
+      "top20_hits_proxy": 1,
+      "top5pct_hits_proxy": 3,
+      "mean_ndcg5_proxy": 0.04239995036785662,
+      "complete_proxy_dates": 0,
+      "all5_label_dates": 5
+    },
+    "V9_LambdaRank": {
+      "dates": 5,
+      "mean_proxy": -0.03830425574672479,
+      "mean_of_medians_proxy": -0.0417412461316661,
+      "top5_hits_proxy": 0,
+      "top20_hits_proxy": 0,
+      "top5pct_hits_proxy": 0,
+      "mean_ndcg5_proxy": 0.0,
+      "complete_proxy_dates": 0,
+      "all5_label_dates": 5
+    },
+    "V9_linear_tail": {
+      "dates": 5,
+      "mean_proxy": -0.03067826152550105,
+      "mean_of_medians_proxy": -0.038841716603183696,
+      "top5_hits_proxy": 0,
+      "top20_hits_proxy": 0,
+      "top5pct_hits_proxy": 4,
+      "mean_ndcg5_proxy": 0.04549995282719706,
+      "complete_proxy_dates": 0,
+      "all5_label_dates": 5
+    }
+  },
+  "folds": [
+    {
+      "date": "2026-11-24",
+      "evaluation_use": "PREVIOUSLY_SEEN_PILOT_DIAGNOSTIC",
+      "independent_prospective": false,
+      "train_dates": [
+        "2026-11-10",
+        "2026-11-13",
+        "2026-11-16",
+        "2026-11-17"
+      ],
+      "train_rows": 15235,
+      "test_rows": 3738,
+      "test_coverage": 3734,
+      "train_latest_label_observed_at": "2026-11-24T03:27:45.446836+08:00",
+      "models": {
+        "V8": {
+          "eligible": 3738,
+          "verified_proxy_outcomes": 3734,
+          "complete_proxy_universe": false,
+          "formal_total_return_status": "INCOMPLETE",
+          "picks": [
+            "sh600467",
+            "sh601998",
+            "sh601916",
+            "sh601009",
+            "sz001201"
+          ],
+          "candidate_known": 5,
+          "returns_proxy": [
+            0.32698412698412693,
+            -0.02898550724637672,
+            -0.009803921568627527,
+            0.0015278838808250317,
+            0.0011254924029262536
+          ],
+          "ranks_among_verified": [
+            51,
+            3611,
+            3411,
+            3199,
+            3205
+          ],
+          "mean_proxy": 0.058169614890574796,
+          "median_proxy": 0.0011254924029262536,
+          "top5_capture_proxy": 0,
+          "top20_capture_proxy": 0,
+          "top5pct_capture_proxy": 1,
+          "ndcg5_proxy": 0.06783204105472322,
+          "ndcg20_proxy": 0.05631177069734687,
+          "capture_status": "INCOMPLETE_UNIVERSE_DIAGNOSTIC_ONLY"
+        },
+        "5D_momentum": {
+          "eligible": 3738,
+          "verified_proxy_outcomes": 3734,
+          "complete_proxy_universe": false,
+          "formal_total_return_status": "INCOMPLETE",
+          "picks": [
+            "sz301391",
+            "sz002771",
+            "sh603324",
+            "sz300721",
+            "sz002579"
+          ],
+          "candidate_known": 5,
+          "returns_proxy": [
+            0.4263994471319972,
+            0.2551724137931035,
+            0.25393700787401574,
+            0.06417624521072796,
+            0.4528173794976238
+          ],
+          "ranks_among_verified": [
+            16,
+            129,
+            130,
+            1669,
+            12
+          ],
+          "mean_proxy": 0.29050049870149364,
+          "median_proxy": 0.2551724137931035,
+          "top5_capture_proxy": 0,
+          "top20_capture_proxy": 2,
+          "top5pct_capture_proxy": 4,
+          "ndcg5_proxy": 0.29621707210771414,
+          "ndcg20_proxy": null,
+          "capture_status": "INCOMPLETE_UNIVERSE_DIAGNOSTIC_ONLY"
+        },
+        "20D_momentum": {
+          "eligible": 3738,
+          "verified_proxy_outcomes": 3734,
+          "complete_proxy_universe": false,
+          "formal_total_return_status": "INCOMPLETE",
+          "picks": [
+            "sz002148",
+            "sz002086",
+            "sh600715",
+            "sz002685",
+            "sz300949"
+          ],
+          "candidate_known": 5,
+          "returns_proxy": [
+            -0.004516711833785103,
+            0.09927360774818417,
+            0.06315789473684208,
+            0.014742014742014753,
+            0.08027923211169297
+          ],
+          "ranks_among_verified": [
+            3315,
+            1070,
+            1699,
+            2915,
+            1370
+          ],
+          "mean_proxy": 0.05058720750098977,
+          "median_proxy": 0.06315789473684208,
+          "top5_capture_proxy": 0,
+          "top20_capture_proxy": 0,
+          "top5pct_capture_proxy": 0,
+          "ndcg5_proxy": 0.0,
+          "ndcg20_proxy": 0.1081932988886426,
+          "capture_status": "INCOMPLETE_UNIVERSE_DIAGNOSTIC_ONLY"
+        },
+        "5D_reversal": {
+          "eligible": 3738,
+          "verified_proxy_outcomes": 3734,
+          "complete_proxy_universe": false,
+          "formal_total_return_status": "INCOMPLETE",
+          "picks": [
+            "sz300069",
+            "sz300872",
+            "sz002205",
+            "sz301096",
+            "sh603358"
+          ],
+          "candidate_known": 5,
+          "returns_proxy": [
+            0.09902912621359228,
+            0.16772151898734178,
+            0.0,
+            0.06427503736920781,
+            -0.08650829224562973
+          ],
+          "ranks_among_verified": [
+            1076,
+            394,
+            3250,
+            1667,
+            3720
+          ],
+          "mean_proxy": 0.04890347806490243,
+          "median_proxy": 0.06427503736920781,
+          "top5_capture_proxy": 0,
+          "top20_capture_proxy": 0,
+          "top5pct_capture_proxy": 0,
+          "ndcg5_proxy": 0.014265750982301838,
+          "ndcg20_proxy": 0.03790896526117868,
+          "capture_status": "INCOMPLETE_UNIVERSE_DIAGNOSTIC_ONLY"
+        },
+        "early_phase_rule": {
+          "eligible": 3738,
+          "verified_proxy_outcomes": 3734,
+          "complete_proxy_universe": false,
+          "formal_total_return_status": "INCOMPLETE",
+          "picks": [
+            "sh600371",
+            "sz300094",
+            "sh601136",
+            "sz002069",
+            "sh600975"
+          ],
+          "candidate_known": 5,
+          "returns_proxy": [
+            0.0678260869565217,
+            0.08127208480565362,
+            -0.019593067068575665,
+            0.08923076923076922,
+            -0.026915113871635588
+          ],
+          "ranks_among_verified": [
+            1590,
+            1360,
+            3542,
+            1234,
+            3594
+          ],
+          "mean_proxy": 0.03836415201054666,
+          "median_proxy": 0.0678260869565217,
+          "top5_capture_proxy": 0,
+          "top20_capture_proxy": 0,
+          "top5pct_capture_proxy": 0,
+          "ndcg5_proxy": 0.0,
+          "ndcg20_proxy": 0.017228153765066933,
+          "capture_status": "INCOMPLETE_UNIVERSE_DIAGNOSTIC_ONLY"
+        },
+        "random_seeded": {
+          "eligible": 3738,
+          "verified_proxy_outcomes": 3734,
+          "complete_proxy_universe": false,
+          "formal_total_return_status": "INCOMPLETE",
+          "picks": [
+            "sz002229",
+            "sh605016",
+            "sh600309",
+            "sz301225",
+            "sz002060"
+          ],
+          "candidate_known": 5,
+          "returns_proxy": [
+            0.08774038461538458,
+            -0.051989389920424456,
+            0.0024630541871921707,
+            0.1507092198581561,
+            0.003389830508474523
+          ],
+          "ranks_among_verified": [
+            1253,
+            3696,
+            3180,
+            505,
+            3164
+          ],
+          "mean_proxy": 0.03846261984975659,
+          "median_proxy": 0.003389830508474523,
+          "top5_capture_proxy": 0,
+          "top20_capture_proxy": 0,
+          "top5pct_capture_proxy": 0,
+          "ndcg5_proxy": 0.009737889989513762,
+          "ndcg20_proxy": 0.023451108909241354,
+          "capture_status": "INCOMPLETE_UNIVERSE_DIAGNOSTIC_ONLY"
+        },
+        "V9_LambdaRank": {
+          "eligible": 3738,
+          "verified_proxy_outcomes": 3734,
+          "complete_proxy_universe": false,
+          "formal_total_return_status": "INCOMPLETE",
+          "picks": [
+            "sh600018",
+            "sz300760",
+            "sh601658",
+            "sh601009",
+            "sh601169"
+          ],
+          "candidate_known": 5,
+          "returns_proxy": [
+            -0.01845637583892623,
+            -0.027247956403269713,
+            -0.015332197614991494,
+            0.0015278838808250317,
+            -0.027113237639553422
+          ],
+          "ranks_among_verified": [
+            3529,
+            3599,
+            3483,
+            3199,
+            3597
+          ],
+          "mean_proxy": -0.017324376723183165,
+          "median_proxy": -0.01845637583892623,
+          "top5_capture_proxy": 0,
+          "top20_capture_proxy": 0,
+          "top5pct_capture_proxy": 0,
+          "ndcg5_proxy": 0.0,
+          "ndcg20_proxy": 0.0,
+          "capture_status": "INCOMPLETE_UNIVERSE_DIAGNOSTIC_ONLY"
+        },
+        "V9_linear_tail": {
+          "eligible": 3738,
+          "verified_proxy_outcomes": 3734,
+          "complete_proxy_universe": false,
+          "formal_total_return_status": "INCOMPLETE",
+          "picks": [
+            "sz002771",
+            "sz300093",
+            "sh603324",
+            "sz300872",
+            "sh601009"
+          ],
+          "candidate_known": 5,
+          "returns_proxy": [
+            0.2551724137931035,
+            0.11162790697674407,
+            0.25393700787401574,
+            0.16772151898734178,
+            0.0015278838808250317
+          ],
+          "ranks_among_verified": [
+            129,
+            892,
+            130,
+            394,
+            3199
+          ],
+          "mean_proxy": 0.15799734630240603,
+          "median_proxy": 0.16772151898734178,
+          "top5_capture_proxy": 0,
+          "top20_capture_proxy": 0,
+          "top5pct_capture_proxy": 2,
+          "ndcg5_proxy": 0.11148595157159859,
+          "ndcg20_proxy": 0.10378103590775167,
+          "capture_status": "INCOMPLETE_UNIVERSE_DIAGNOSTIC_ONLY"
+        }
+      }
+    },
+    {
+      "date": "2026-11-25",
+      "evaluation_use": "PREVIOUSLY_SEEN_PILOT_DIAGNOSTIC",
+      "independent_prospective": false,
+      "train_dates": [
+        "2026-11-10",
+        "2026-11-13",
+        "2026-11-16",
+        "2026-11-17",
+        "2026-11-18"
+      ],
+      "train_rows": 19006,
+      "test_rows": 3732,
+      "test_coverage": 3729,
+      "train_latest_label_observed_at": "2026-11-25T03:04:45.753641+08:00",
+      "models": {
+        "V8": {
+          "eligible": 3732,
+          "verified_proxy_outcomes": 3729,
+          "complete_proxy_universe": false,
+          "formal_total_return_status": "INCOMPLETE",
+          "picks": [
+            "sz002548",
+            "sz001872",
+            "sz002685",
+            "sz002242",
+            "sh600467"
+          ],
+          "candidate_known": 5,
+          "returns_proxy": [
+            0.03956043956043964,
+            -0.012234616768621809,
+            -0.1698324022346368,
+            0.19058487874465047,
+            0.14984709480122316
+          ],
+          "ranks_among_verified": [
+            1961,
+            3458,
+            3722,
+            170,
+            327
+          ],
+          "mean_proxy": 0.03958507882061093,
+          "median_proxy": 0.03956043956043964,
+          "top5_capture_proxy": 0,
+          "top20_capture_proxy": 0,
+          "top5pct_capture_proxy": 1,
+          "ndcg5_proxy": 0.03796067513603074,
+          "ndcg20_proxy": 0.02303956102414465,
+          "capture_status": "INCOMPLETE_UNIVERSE_DIAGNOSTIC_ONLY"
+        },
+        "5D_momentum": {
+          "eligible": 3732,
+          "verified_proxy_outcomes": 3729,
+          "complete_proxy_universe": false,
+          "formal_total_return_status": "INCOMPLETE",
+          "picks": [
+            "sz301313",
+            "sz002579",
+            "sz002771",
+            "sz301391",
+            "sh603324"
+          ],
+          "candidate_known": 5,
+          "returns_proxy": [
+            0.06714975845410631,
+            0.2777777777777777,
+            0.13444893248701684,
+            0.28928571428571437,
+            0.34355828220858897
+          ],
+          "ranks_among_verified": [
+            1138,
+            56,
+            418,
+            46,
+            23
+          ],
+          "mean_proxy": 0.22244409304264084,
+          "median_proxy": 0.2777777777777777,
+          "top5_capture_proxy": 0,
+          "top20_capture_proxy": 0,
+          "top5pct_capture_proxy": 3,
+          "ndcg5_proxy": 0.10955727859370235,
+          "ndcg20_proxy": 0.1284417696154652,
+          "capture_status": "INCOMPLETE_UNIVERSE_DIAGNOSTIC_ONLY"
+        },
+        "20D_momentum": {
+          "eligible": 3732,
+          "verified_proxy_outcomes": 3729,
+          "complete_proxy_universe": false,
+          "formal_total_return_status": "INCOMPLETE",
+          "picks": [
+            "sz002148",
+            "sz002086",
+            "sz002685",
+            "sh600715",
+            "sz002242"
+          ],
+          "candidate_known": 5,
+          "returns_proxy": [
+            -0.13058720420683612,
+            -0.06387665198237891,
+            -0.1698324022346368,
+            -0.12420382165605104,
+            0.19058487874465047
+          ],
+          "ranks_among_verified": [
+            3716,
+            3695,
+            3722,
+            3714,
+            170
+          ],
+          "mean_proxy": -0.05958304026705048,
+          "median_proxy": -0.12420382165605104,
+          "top5_capture_proxy": 0,
+          "top20_capture_proxy": 0,
+          "top5pct_capture_proxy": 1,
+          "ndcg5_proxy": 0.026241015502468358,
+          "ndcg20_proxy": 0.07713126277859884,
+          "capture_status": "INCOMPLETE_UNIVERSE_DIAGNOSTIC_ONLY"
+        },
+        "5D_reversal": {
+          "eligible": 3732,
+          "verified_proxy_outcomes": 3729,
+          "complete_proxy_universe": false,
+          "formal_total_return_status": "INCOMPLETE",
+          "picks": [
+            "sz301096",
+            "sz300069",
+            "sh603358",
+            "sz002187",
+            "sz002419"
+          ],
+          "candidate_known": 5,
+          "returns_proxy": [
+            0.04663608562691124,
+            0.10086840347361381,
+            -0.050990099009900924,
+            -0.06768189509306266,
+            0.02970297029702973
+          ],
+          "ranks_among_verified": [
+            1709,
+            691,
+            3672,
+            3698,
+            2382
+          ],
+          "mean_proxy": 0.011707093058918238,
+          "median_proxy": 0.02970297029702973,
+          "top5_capture_proxy": 0,
+          "top20_capture_proxy": 0,
+          "top5pct_capture_proxy": 0,
+          "ndcg5_proxy": 0.014265750982301838,
+          "ndcg20_proxy": 0.037850884964915565,
+          "capture_status": "INCOMPLETE_UNIVERSE_DIAGNOSTIC_ONLY"
+        },
+        "early_phase_rule": {
+          "eligible": 3732,
+          "verified_proxy_outcomes": 3729,
+          "complete_proxy_universe": false,
+          "formal_total_return_status": "INCOMPLETE",
+          "picks": [
+            "sz300825",
+            "sh600975",
+            "sz002321",
+            "sz002385",
+            "sh600715"
+          ],
+          "candidate_known": 5,
+          "returns_proxy": [
+            0.04411764705882337,
+            -0.03757828810020869,
+            -0.005681818181818232,
+            -0.013513513513513487,
+            -0.12420382165605104
+          ],
+          "ranks_among_verified": [
+            1794,
+            3639,
+            3377,
+            3487,
+            3714
+          ],
+          "mean_proxy": -0.027371958878553614,
+          "median_proxy": -0.013513513513513487,
+          "top5_capture_proxy": 0,
+          "top20_capture_proxy": 0,
+          "top5pct_capture_proxy": 0,
+          "ndcg5_proxy": 0.0,
+          "ndcg20_proxy": 0.006648359951256712,
+          "capture_status": "INCOMPLETE_UNIVERSE_DIAGNOSTIC_ONLY"
+        },
+        "random_seeded": {
+          "eligible": 3732,
+          "verified_proxy_outcomes": 3729,
+          "complete_proxy_universe": false,
+          "formal_total_return_status": "INCOMPLETE",
+          "picks": [
+            "sh600399",
+            "sz300251",
+            "sz301153",
+            "sz300253",
+            "sz002311"
+          ],
+          "candidate_known": 5,
+          "returns_proxy": [
+            0.011142061281337101,
+            0.0009074410163338875,
+            0.10467412771560247,
+            0.016129032258064502,
+            -0.03076923076923066
+          ],
+          "ranks_among_verified": [
+            3035,
+            3274,
+            644,
+            2875,
+            3610
+          ],
+          "mean_proxy": 0.020416686300421462,
+          "median_proxy": 0.011142061281337101,
+          "top5_capture_proxy": 0,
+          "top20_capture_proxy": 0,
+          "top5pct_capture_proxy": 0,
+          "ndcg5_proxy": 0.011305340175787203,
+          "ndcg20_proxy": 0.025472176366001322,
+          "capture_status": "INCOMPLETE_UNIVERSE_DIAGNOSTIC_ONLY"
+        },
+        "V9_LambdaRank": {
+          "eligible": 3732,
+          "verified_proxy_outcomes": 3729,
+          "complete_proxy_universe": false,
+          "formal_total_return_status": "INCOMPLETE",
+          "picks": [
+            "sh601988",
+            "sh601816",
+            "sh601838",
+            "sh600036",
+            "sh601009"
+          ],
+          "candidate_known": 5,
+          "returns_proxy": [
+            -0.046604527296937426,
+            -0.01666666666666683,
+            0.006214149139579295,
+            -0.02711397058823528,
+            0.0031301305056636863
+          ],
+          "ranks_among_verified": [
+            3660,
+            3513,
+            3155,
+            3587,
+            3235
+          ],
+          "mean_proxy": -0.016208176981319312,
+          "median_proxy": -0.01666666666666683,
+          "top5_capture_proxy": 0,
+          "top20_capture_proxy": 0,
+          "top5pct_capture_proxy": 0,
+          "ndcg5_proxy": 0.0,
+          "ndcg20_proxy": 0.0,
+          "capture_status": "INCOMPLETE_UNIVERSE_DIAGNOSTIC_ONLY"
+        },
+        "V9_linear_tail": {
+          "eligible": 3732,
+          "verified_proxy_outcomes": 3729,
+          "complete_proxy_universe": false,
+          "formal_total_return_status": "INCOMPLETE",
+          "picks": [
+            "sz002642",
+            "sz002685",
+            "sz002242",
+            "sh601288",
+            "sh600261"
+          ],
+          "candidate_known": 5,
+          "returns_proxy": [
+            0.34149484536082486,
+            -0.1698324022346368,
+            0.19058487874465047,
+            -0.030264817150063017,
+            -0.19793814432989687
+          ],
+          "ranks_among_verified": [
+            24,
+            3722,
+            170,
+            3607,
+            3726
+          ],
+          "mean_proxy": 0.026808872078175727,
+          "median_proxy": -0.030264817150063017,
+          "top5_capture_proxy": 0,
+          "top20_capture_proxy": 0,
+          "top5pct_capture_proxy": 2,
+          "ndcg5_proxy": 0.10174806158208484,
+          "ndcg20_proxy": 0.08166490238866156,
+          "capture_status": "INCOMPLETE_UNIVERSE_DIAGNOSTIC_ONLY"
+        }
+      }
+    },
+    {
+      "date": "2026-11-27",
+      "evaluation_use": "PREVIOUSLY_SEEN_PILOT_DIAGNOSTIC",
+      "independent_prospective": false,
+      "train_dates": [
+        "2026-11-10",
+        "2026-11-13",
+        "2026-11-16",
+        "2026-11-17",
+        "2026-11-18",
+        "2026-11-19",
+        "2026-11-20"
+      ],
+      "train_rows": 26509,
+      "test_rows": 3698,
+      "test_coverage": 3695,
+      "train_latest_label_observed_at": "2026-11-27T01:54:05.792334+08:00",
+      "models": {
+        "V8": {
+          "eligible": 3698,
+          "verified_proxy_outcomes": 3695,
+          "complete_proxy_universe": false,
+          "formal_total_return_status": "INCOMPLETE",
+          "picks": [
+            "sh600467",
+            "sh600814",
+            "sz002548",
+            "sh603708",
+            "sh601939"
+          ],
+          "candidate_known": 5,
+          "returns_proxy": [
+            -0.08838383838383845,
+            -0.13819368879216531,
+            -0.21013133208255164,
+            -0.010328638497652642,
+            -0.04870384917517678
+          ],
+          "ranks_among_verified": [
+            3677,
+            3689,
+            3695,
+            3500,
+            3652
+          ],
+          "mean_proxy": -0.09914826938627697,
+          "median_proxy": -0.08838383838383845,
+          "top5_capture_proxy": 0,
+          "top20_capture_proxy": 0,
+          "top5pct_capture_proxy": 0,
+          "ndcg5_proxy": 0.0,
+          "ndcg20_proxy": 0.0,
+          "capture_status": "INCOMPLETE_UNIVERSE_DIAGNOSTIC_ONLY"
+        },
+        "5D_momentum": {
+          "eligible": 3698,
+          "verified_proxy_outcomes": 3695,
+          "complete_proxy_universe": false,
+          "formal_total_return_status": "INCOMPLETE",
+          "picks": [
+            "sh603960",
+            "sz301313",
+            "sz002579",
+            "sz002548",
+            "sz300703"
+          ],
+          "candidate_known": 5,
+          "returns_proxy": [
+            -0.003421309872922773,
+            0.16636713735558395,
+            0.046801872074882844,
+            -0.21013133208255164,
+            -0.0680981595092025
+          ],
+          "ranks_among_verified": [
+            3450,
+            1090,
+            2795,
+            3695,
+            3668
+          ],
+          "mean_proxy": -0.013696358406842024,
+          "median_proxy": -0.003421309872922773,
+          "top5_capture_proxy": 0,
+          "top20_capture_proxy": 0,
+          "top5pct_capture_proxy": 0,
+          "ndcg5_proxy": 0.0,
+          "ndcg20_proxy": 0.003175238601056064,
+          "capture_status": "INCOMPLETE_UNIVERSE_DIAGNOSTIC_ONLY"
+        },
+        "20D_momentum": {
+          "eligible": 3698,
+          "verified_proxy_outcomes": 3695,
+          "complete_proxy_universe": false,
+          "formal_total_return_status": "INCOMPLETE",
+          "picks": [
+            "sz000530",
+            "sz002148",
+            "sz002086",
+            "sh600467",
+            "sz002242"
+          ],
+          "candidate_known": 5,
+          "returns_proxy": [
+            -0.1131725417439704,
+            -0.11592920353982306,
+            -0.06498951781970641,
+            -0.08838383838383845,
+            -0.11718377088305476
+          ],
+          "ranks_among_verified": [
+            3682,
+            3683,
+            3665,
+            3677,
+            3685
+          ],
+          "mean_proxy": -0.09993177447407861,
+          "median_proxy": -0.1131725417439704,
+          "top5_capture_proxy": 0,
+          "top20_capture_proxy": 0,
+          "top5pct_capture_proxy": 0,
+          "ndcg5_proxy": 0.0,
+          "ndcg20_proxy": null,
+          "capture_status": "INCOMPLETE_UNIVERSE_DIAGNOSTIC_ONLY"
+        },
+        "5D_reversal": {
+          "eligible": 3698,
+          "verified_proxy_outcomes": 3695,
+          "complete_proxy_universe": false,
+          "formal_total_return_status": "INCOMPLETE",
+          "picks": [
+            "sh603358",
+            "sh603976",
+            "sz301209",
+            "sz301049",
+            "sz003038"
+          ],
+          "candidate_known": 5,
+          "returns_proxy": [
+            0.096231884057971,
+            0.03885480572597144,
+            0.32345798931520164,
+            0.06023355869698843,
+            0.027348394768133222
+          ],
+          "ranks_among_verified": [
+            2072,
+            2926,
+            189,
+            2589,
+            3094
+          ],
+          "mean_proxy": 0.10922532651285315,
+          "median_proxy": 0.06023355869698843,
+          "top5_capture_proxy": 0,
+          "top20_capture_proxy": 0,
+          "top5pct_capture_proxy": 0,
+          "ndcg5_proxy": 0.011305340175787203,
+          "ndcg20_proxy": 0.045518408399931695,
+          "capture_status": "INCOMPLETE_UNIVERSE_DIAGNOSTIC_ONLY"
+        },
+        "early_phase_rule": {
+          "eligible": 3698,
+          "verified_proxy_outcomes": 3695,
+          "complete_proxy_universe": false,
+          "formal_total_return_status": "INCOMPLETE",
+          "picks": [
+            "sh605136",
+            "sh601918",
+            "sh600865",
+            "sh601101",
+            "sh600395"
+          ],
+          "candidate_known": 5,
+          "returns_proxy": [
+            0.04423592493297579,
+            0.0031282586027110426,
+            -0.01741803278688525,
+            -0.01787394167450629,
+            -0.004255319148936287
+          ],
+          "ranks_among_verified": [
+            2846,
+            3394,
+            3555,
+            3560,
+            3456
+          ],
+          "mean_proxy": 0.001563377985071801,
+          "median_proxy": -0.004255319148936287,
+          "top5_capture_proxy": 0,
+          "top20_capture_proxy": 0,
+          "top5pct_capture_proxy": 0,
+          "ndcg5_proxy": 0.0,
+          "ndcg20_proxy": 0.0,
+          "capture_status": "INCOMPLETE_UNIVERSE_DIAGNOSTIC_ONLY"
+        },
+        "random_seeded": {
+          "eligible": 3698,
+          "verified_proxy_outcomes": 3695,
+          "complete_proxy_universe": false,
+          "formal_total_return_status": "INCOMPLETE",
+          "picks": [
+            "sz002275",
+            "sh600348",
+            "sh688679",
+            "sz002281",
+            "sz300957"
+          ],
+          "candidate_known": 5,
+          "returns_proxy": [
+            -0.08947006194081208,
+            -0.013767209011264159,
+            0.2820636451301832,
+            0.5630528177912559,
+            0.046875
+          ],
+          "ranks_among_verified": [
+            3678,
+            3521,
+            295,
+            14,
+            2794
+          ],
+          "mean_proxy": 0.15775083839387258,
+          "median_proxy": 0.046875,
+          "top5_capture_proxy": 0,
+          "top20_capture_proxy": 1,
+          "top5pct_capture_proxy": 1,
+          "ndcg5_proxy": 0.07947057010238355,
+          "ndcg20_proxy": 0.06880526434020916,
+          "capture_status": "INCOMPLETE_UNIVERSE_DIAGNOSTIC_ONLY"
+        },
+        "V9_LambdaRank": {
+          "eligible": 3698,
+          "verified_proxy_outcomes": 3695,
+          "complete_proxy_universe": false,
+          "formal_total_return_status": "INCOMPLETE",
+          "picks": [
+            "sh601658",
+            "sh600011",
+            "sh601988",
+            "sh601169",
+            "sh600000"
+          ],
+          "candidate_known": 5,
+          "returns_proxy": [
+            -0.04658901830282847,
+            -0.015424164524421635,
+            -0.04127829560585883,
+            -0.022222222222222143,
+            -0.034514925373134386
+          ],
+          "ranks_among_verified": [
+            3645,
+            3538,
+            3637,
+            3585,
+            3629
+          ],
+          "mean_proxy": -0.03200572520569309,
+          "median_proxy": -0.034514925373134386,
+          "top5_capture_proxy": 0,
+          "top20_capture_proxy": 0,
+          "top5pct_capture_proxy": 0,
+          "ndcg5_proxy": 0.0,
+          "ndcg20_proxy": 0.0,
+          "capture_status": "INCOMPLETE_UNIVERSE_DIAGNOSTIC_ONLY"
+        },
+        "V9_linear_tail": {
+          "eligible": 3698,
+          "verified_proxy_outcomes": 3695,
+          "complete_proxy_universe": false,
+          "formal_total_return_status": "INCOMPLETE",
+          "picks": [
+            "sh603960",
+            "sz002242",
+            "sh603708",
+            "sz300086",
+            "sh600814"
+          ],
+          "candidate_known": 5,
+          "returns_proxy": [
+            -0.003421309872922773,
+            -0.11718377088305476,
+            -0.010328638497652642,
+            -0.014545454545454528,
+            -0.13819368879216531
+          ],
+          "ranks_among_verified": [
+            3450,
+            3685,
+            3500,
+            3530,
+            3689
+          ],
+          "mean_proxy": -0.05673457251825,
+          "median_proxy": -0.014545454545454528,
+          "top5_capture_proxy": 0,
+          "top20_capture_proxy": 0,
+          "top5pct_capture_proxy": 0,
+          "ndcg5_proxy": 0.0,
+          "ndcg20_proxy": null,
+          "capture_status": "INCOMPLETE_UNIVERSE_DIAGNOSTIC_ONLY"
+        }
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "evaluation_use": "PREVIOUSLY_SEEN_PILOT_DIAGNOSTIC",
+      "independent_prospective": false,
+      "train_dates": [
+        "2026-11-10",
+        "2026-11-13",
+        "2026-11-16",
+        "2026-11-17",
+        "2026-11-18",
+        "2026-11-19",
+        "2026-11-20"
+      ],
+      "train_rows": 26509,
+      "test_rows": 3698,
+      "test_coverage": 3696,
+      "train_latest_label_observed_at": "2026-11-27T01:54:05.792334+08:00",
+      "models": {
+        "V8": {
+          "eligible": 3698,
+          "verified_proxy_outcomes": 3696,
+          "complete_proxy_universe": false,
+          "formal_total_return_status": "INCOMPLETE",
+          "picks": [
+            "sz002579",
+            "sz002771",
+            "sz301391",
+            "sz300324",
+            "sz002642"
+          ],
+          "candidate_known": 5,
+          "returns_proxy": [
+            -0.14123222748815167,
+            -0.26824644549763044,
+            0.08095930232558146,
+            0.05289256198347103,
+            0.5032751091703056
+          ],
+          "ranks_among_verified": [
+            3665,
+            3696,
+            323,
+            530,
+            5
+          ],
+          "mean_proxy": 0.045529660098715195,
+          "median_proxy": 0.05289256198347103,
+          "top5_capture_proxy": 1,
+          "top20_capture_proxy": 1,
+          "top5pct_capture_proxy": 1,
+          "ndcg5_proxy": 0.15224830767764275,
+          "ndcg20_proxy": null,
+          "capture_status": "INCOMPLETE_UNIVERSE_DIAGNOSTIC_ONLY"
+        },
+        "5D_momentum": {
+          "eligible": 3698,
+          "verified_proxy_outcomes": 3696,
+          "complete_proxy_universe": false,
+          "formal_total_return_status": "INCOMPLETE",
+          "picks": [
+            "sz300703",
+            "sh603960",
+            "sz002579",
+            "sz300394",
+            "sh600814"
+          ],
+          "candidate_known": 5,
+          "returns_proxy": [
+            -0.20579710144927543,
+            -0.18480675255442025,
+            -0.14123222748815167,
+            -0.1265885870919513,
+            -0.2518363064008394
+          ],
+          "ranks_among_verified": [
+            3692,
+            3686,
+            3665,
+            3653,
+            3695
+          ],
+          "mean_proxy": -0.18205219499692762,
+          "median_proxy": -0.18480675255442025,
+          "top5_capture_proxy": 0,
+          "top20_capture_proxy": 0,
+          "top5pct_capture_proxy": 0,
+          "ndcg5_proxy": 0.0,
+          "ndcg20_proxy": 0.04116834276970954,
+          "capture_status": "INCOMPLETE_UNIVERSE_DIAGNOSTIC_ONLY"
+        },
+        "20D_momentum": {
+          "eligible": 3698,
+          "verified_proxy_outcomes": 3696,
+          "complete_proxy_universe": false,
+          "formal_total_return_status": "INCOMPLETE",
+          "picks": [
+            "sz301391",
+            "sz002771",
+            "sh603324",
+            "sz300324",
+            "sz000530"
+          ],
+          "candidate_known": 5,
+          "returns_proxy": [
+            0.08095930232558146,
+            -0.26824644549763044,
+            -0.1532085561497325,
+            0.05289256198347103,
+            -0.1644012944983818
+          ],
+          "ranks_among_verified": [
+            323,
+            3696,
+            3674,
+            530,
+            3680
+          ],
+          "mean_proxy": -0.09040088636733845,
+          "median_proxy": -0.1532085561497325,
+          "top5_capture_proxy": 0,
+          "top20_capture_proxy": 0,
+          "top5pct_capture_proxy": 0,
+          "ndcg5_proxy": 0.03234857034108817,
+          "ndcg20_proxy": 0.05417376220177021,
+          "capture_status": "INCOMPLETE_UNIVERSE_DIAGNOSTIC_ONLY"
+        },
+        "5D_reversal": {
+          "eligible": 3698,
+          "verified_proxy_outcomes": 3696,
+          "complete_proxy_universe": false,
+          "formal_total_return_status": "INCOMPLETE",
+          "picks": [
+            "sh603358",
+            "sz000635",
+            "sz003038",
+            "sh603391",
+            "sh603976"
+          ],
+          "candidate_known": 5,
+          "returns_proxy": [
+            -0.08535300316122241,
+            -0.15000000000000002,
+            -0.06952491309385878,
+            -0.008820882088208748,
+            -0.02865761689291102
+          ],
+          "ranks_among_verified": [
+            3557,
+            3668,
+            3473,
+            1933,
+            2686
+          ],
+          "mean_proxy": -0.06847128304724019,
+          "median_proxy": -0.06952491309385878,
+          "top5_capture_proxy": 0,
+          "top20_capture_proxy": 0,
+          "top5pct_capture_proxy": 0,
+          "ndcg5_proxy": 0.0,
+          "ndcg20_proxy": 0.014817310595979856,
+          "capture_status": "INCOMPLETE_UNIVERSE_DIAGNOSTIC_ONLY"
+        },
+        "early_phase_rule": {
+          "eligible": 3698,
+          "verified_proxy_outcomes": 3696,
+          "complete_proxy_universe": false,
+          "formal_total_return_status": "INCOMPLETE",
+          "picks": [
+            "sh600858",
+            "sh603132",
+            "sz300592",
+            "sh603322",
+            "sz000715"
+          ],
+          "candidate_known": 5,
+          "returns_proxy": [
+            -0.03370786516853941,
+            0.05502063273727642,
+            -0.06361686919228027,
+            0.013636363636363669,
+            -0.012396694214875992
+          ],
+          "ranks_among_verified": [
+            2849,
+            511,
+            3433,
+            1166,
+            2063
+          ],
+          "mean_proxy": -0.008212886440411116,
+          "median_proxy": -0.012396694214875992,
+          "top5_capture_proxy": 0,
+          "top20_capture_proxy": 0,
+          "top5pct_capture_proxy": 0,
+          "ndcg5_proxy": 0.014265750982301838,
+          "ndcg20_proxy": 0.06528215464726589,
+          "capture_status": "INCOMPLETE_UNIVERSE_DIAGNOSTIC_ONLY"
+        },
+        "random_seeded": {
+          "eligible": 3698,
+          "verified_proxy_outcomes": 3696,
+          "complete_proxy_universe": false,
+          "formal_total_return_status": "INCOMPLETE",
+          "picks": [
+            "sh603393",
+            "sz001270",
+            "sh688456",
+            "sh688758",
+            "sz300331"
+          ],
+          "candidate_known": 5,
+          "returns_proxy": [
+            -0.004455445544554459,
+            0.025571273122959814,
+            0.1762199019816748,
+            -0.016990291262136026,
+            0.03447175231407584
+          ],
+          "ranks_among_verified": [
+            1765,
+            908,
+            106,
+            2241,
+            761
+          ],
+          "mean_proxy": 0.042963438122403996,
+          "median_proxy": 0.025571273122959814,
+          "top5_capture_proxy": 0,
+          "top20_capture_proxy": 0,
+          "top5pct_capture_proxy": 1,
+          "ndcg5_proxy": 0.03391602052736161,
+          "ndcg20_proxy": 0.048428919017458175,
+          "capture_status": "INCOMPLETE_UNIVERSE_DIAGNOSTIC_ONLY"
+        },
+        "V9_LambdaRank": {
+          "eligible": 3698,
+          "verified_proxy_outcomes": 3696,
+          "complete_proxy_universe": false,
+          "formal_total_return_status": "INCOMPLETE",
+          "picks": [
+            "sh600018",
+            "sz300760",
+            "sh601985",
+            "sh601288",
+            "sh600519"
+          ],
+          "candidate_known": 5,
+          "returns_proxy": [
+            0.011864406779660941,
+            0.01098901098901095,
+            -0.0080971659919028,
+            -0.012722646310432628,
+            0.027601945176451537
+          ],
+          "ranks_among_verified": [
+            1212,
+            1247,
+            1906,
+            2075,
+            868
+          ],
+          "mean_proxy": 0.0059271101285576,
+          "median_proxy": 0.01098901098901095,
+          "top5_capture_proxy": 0,
+          "top20_capture_proxy": 0,
+          "top5pct_capture_proxy": 0,
+          "ndcg5_proxy": 0.0,
+          "ndcg20_proxy": 0.010086110171772562,
+          "capture_status": "INCOMPLETE_UNIVERSE_DIAGNOSTIC_ONLY"
+        },
+        "V9_linear_tail": {
+          "eligible": 3698,
+          "verified_proxy_outcomes": 3696,
+          "complete_proxy_universe": false,
+          "formal_total_return_status": "INCOMPLETE",
+          "picks": [
+            "sz002242",
+            "sz300324",
+            "sz300829",
+            "sz300949",
+            "sh600825"
+          ],
+          "candidate_known": 5,
+          "returns_proxy": [
+            -0.15539739027283506,
+            0.05289256198347103,
+            -0.10152714932126694,
+            -0.026807333102732533,
+            -0.1917475728155339
+          ],
+          "ranks_among_verified": [
+            3675,
+            530,
+            3607,
+            2630,
+            3689
+          ],
+          "mean_proxy": -0.08451737670577948,
+          "median_proxy": -0.10152714932126694,
+          "top5_capture_proxy": 0,
+          "top20_capture_proxy": 0,
+          "top5pct_capture_proxy": 0,
+          "ndcg5_proxy": 0.014265750982301838,
+          "ndcg20_proxy": 0.032253393096254135,
+          "capture_status": "INCOMPLETE_UNIVERSE_DIAGNOSTIC_ONLY"
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "evaluation_use": "NEWLY_MATURED_RETROSPECTIVE_DIAGNOSTIC",
+      "independent_prospective": false,
+      "train_dates": [
+        "2026-11-10",
+        "2026-11-13",
+        "2026-11-16",
+        "2026-11-17",
+        "2026-11-18",
+        "2026-11-19",
+        "2026-11-20",
+        "2026-11-24"
+      ],
+      "train_rows": 30243,
+      "test_rows": 3700,
+      "test_coverage": 3699,
+      "train_latest_label_observed_at": "2026-12-01T04:30:25.590241+08:00",
+      "models": {
+        "V8": {
+          "eligible": 3700,
+          "verified_proxy_outcomes": 3699,
+          "complete_proxy_universe": false,
+          "formal_total_return_status": "INCOMPLETE",
+          "picks": [
+            "sz301391",
+            "sh688820",
+            "sz301316",
+            "sz300339",
+            "sh603206"
+          ],
+          "candidate_known": 5,
+          "returns_proxy": [
+            -0.038154069767441956,
+            -0.039359802170627955,
+            0.1479085812850367,
+            -0.0393946673072304,
+            -0.09987966305655838
+          ],
+          "ranks_among_verified": [
+            1513,
+            1540,
+            53,
+            1543,
+            2979
+          ],
+          "mean_proxy": -0.013775924203364398,
+          "median_proxy": -0.039359802170627955,
+          "top5_capture_proxy": 0,
+          "top20_capture_proxy": 0,
+          "top5pct_capture_proxy": 1,
+          "ndcg5_proxy": 0.03391602052736161,
+          "ndcg20_proxy": 0.06457411376861334,
+          "capture_status": "INCOMPLETE_UNIVERSE_DIAGNOSTIC_ONLY"
+        },
+        "5D_momentum": {
+          "eligible": 3700,
+          "verified_proxy_outcomes": 3699,
+          "complete_proxy_universe": false,
+          "formal_total_return_status": "INCOMPLETE",
+          "picks": [
+            "sz301316",
+            "sh688820",
+            "sz300703",
+            "sz002651",
+            "sh603960"
+          ],
+          "candidate_known": 5,
+          "returns_proxy": [
+            0.1479085812850367,
+            -0.039359802170627955,
+            -0.3353814644137225,
+            -0.28402366863905326,
+            -0.3008887008040626
+          ],
+          "ranks_among_verified": [
+            53,
+            1540,
+            3699,
+            3691,
+            3695
+          ],
+          "mean_proxy": -0.16234901094848592,
+          "median_proxy": -0.28402366863905326,
+          "top5_capture_proxy": 0,
+          "top20_capture_proxy": 0,
+          "top5pct_capture_proxy": 1,
+          "ndcg5_proxy": 0.06783204105472322,
+          "ndcg20_proxy": 0.06955938205926078,
+          "capture_status": "INCOMPLETE_UNIVERSE_DIAGNOSTIC_ONLY"
+        },
+        "20D_momentum": {
+          "eligible": 3700,
+          "verified_proxy_outcomes": 3699,
+          "complete_proxy_universe": false,
+          "formal_total_return_status": "INCOMPLETE",
+          "picks": [
+            "sz301391",
+            "sz300324",
+            "sz002771",
+            "sh600410",
+            "sh688629"
+          ],
+          "candidate_known": 5,
+          "returns_proxy": [
+            -0.038154069767441956,
+            -0.07313432835820899,
+            -0.25869963369963367,
+            0.23923444976076547,
+            0.04904826674078211
+          ],
+          "ranks_among_verified": [
+            1513,
+            2412,
+            3683,
+            21,
+            245
+          ],
+          "mean_proxy": -0.016341063064747408,
+          "median_proxy": -0.038154069767441956,
+          "top5_capture_proxy": 0,
+          "top20_capture_proxy": 0,
+          "top5pct_capture_proxy": 1,
+          "ndcg5_proxy": 0.03796067513603074,
+          "ndcg20_proxy": 0.03333192571255094,
+          "capture_status": "INCOMPLETE_UNIVERSE_DIAGNOSTIC_ONLY"
+        },
+        "5D_reversal": {
+          "eligible": 3700,
+          "verified_proxy_outcomes": 3699,
+          "complete_proxy_universe": false,
+          "formal_total_return_status": "INCOMPLETE",
+          "picks": [
+            "sh603391",
+            "sz000635",
+            "sz003038",
+            "sz301049",
+            "sh605378"
+          ],
+          "candidate_known": 5,
+          "returns_proxy": [
+            -0.004006556182844623,
+            -0.1746411483253587,
+            -0.08640552995391704,
+            -0.13718820861678005,
+            0.09614082599864604
+          ],
+          "ranks_among_verified": [
+            762,
+            3602,
+            2717,
+            3448,
+            96
+          ],
+          "mean_proxy": -0.061220123416050876,
+          "median_proxy": -0.08640552995391704,
+          "top5_capture_proxy": 0,
+          "top20_capture_proxy": 0,
+          "top5pct_capture_proxy": 1,
+          "ndcg5_proxy": 0.026241015502468358,
+          "ndcg20_proxy": 0.025452236494334753,
+          "capture_status": "INCOMPLETE_UNIVERSE_DIAGNOSTIC_ONLY"
+        },
+        "early_phase_rule": {
+          "eligible": 3700,
+          "verified_proxy_outcomes": 3699,
+          "complete_proxy_universe": false,
+          "formal_total_return_status": "INCOMPLETE",
+          "picks": [
+            "sh688220",
+            "sh600703",
+            "sz300536",
+            "sh688727",
+            "sh688593"
+          ],
+          "candidate_known": 5,
+          "returns_proxy": [
+            0.015042598509052096,
+            -0.08432304038004745,
+            -0.10031347962382442,
+            -0.0923455056179775,
+            -0.041189931350114506
+          ],
+          "ranks_among_verified": [
+            511,
+            2670,
+            2989,
+            2834,
+            1596
+          ],
+          "mean_proxy": -0.06062587169258236,
+          "median_proxy": -0.08432304038004745,
+          "top5_capture_proxy": 0,
+          "top20_capture_proxy": 0,
+          "top5pct_capture_proxy": 0,
+          "ndcg5_proxy": 0.022610680351574406,
+          "ndcg20_proxy": 0.06697558241092122,
+          "capture_status": "INCOMPLETE_UNIVERSE_DIAGNOSTIC_ONLY"
+        },
+        "random_seeded": {
+          "eligible": 3700,
+          "verified_proxy_outcomes": 3699,
+          "complete_proxy_universe": false,
+          "formal_total_return_status": "INCOMPLETE",
+          "picks": [
+            "sz001233",
+            "sh688550",
+            "sh603650",
+            "sh600000",
+            "sh603368"
+          ],
+          "candidate_known": 5,
+          "returns_proxy": [
+            0.07144610851951883,
+            -0.08113879003558722,
+            -0.07772909125547733,
+            0.01857282502443791,
+            -0.004475703324808178
+          ],
+          "ranks_among_verified": [
+            153,
+            2594,
+            2526,
+            471,
+            773
+          ],
+          "mean_proxy": -0.014664930214383198,
+          "median_proxy": -0.004475703324808178,
+          "top5_capture_proxy": 0,
+          "top20_capture_proxy": 0,
+          "top5pct_capture_proxy": 1,
+          "ndcg5_proxy": 0.07756993104423698,
+          "ndcg20_proxy": 0.05761735236327747,
+          "capture_status": "INCOMPLETE_UNIVERSE_DIAGNOSTIC_ONLY"
+        },
+        "V9_LambdaRank": {
+          "eligible": 3700,
+          "verified_proxy_outcomes": 3699,
+          "complete_proxy_universe": false,
+          "formal_total_return_status": "INCOMPLETE",
+          "picks": [
+            "sz002536",
+            "sz300133",
+            "sz002343",
+            "sh600838",
+            "sh603533"
+          ],
+          "candidate_known": 5,
+          "returns_proxy": [
+            -0.03201787043931492,
+            -0.150057273768614,
+            -0.2231182795698925,
+            -0.06315890113003741,
+            -0.19119822485207094
+          ],
+          "ranks_among_verified": [
+            1348,
+            3510,
+            3669,
+            2164,
+            3638
+          ],
+          "mean_proxy": -0.13191010995198596,
+          "median_proxy": -0.150057273768614,
+          "top5_capture_proxy": 0,
+          "top20_capture_proxy": 0,
+          "top5pct_capture_proxy": 0,
+          "ndcg5_proxy": 0.0,
+          "ndcg20_proxy": 0.04555059942449902,
+          "capture_status": "INCOMPLETE_UNIVERSE_DIAGNOSTIC_ONLY"
+        },
+        "V9_linear_tail": {
+          "eligible": 3700,
+          "verified_proxy_outcomes": 3699,
+          "complete_proxy_universe": false,
+          "formal_total_return_status": "INCOMPLETE",
+          "picks": [
+            "sz002242",
+            "sz301313",
+            "sz300339",
+            "sz300703",
+            "sz301052"
+          ],
+          "candidate_known": 5,
+          "returns_proxy": [
+            -0.21716627129609667,
+            -0.17719279991676207,
+            -0.0393946673072304,
+            -0.3353814644137225,
+            -0.21559268098647577
+          ],
+          "ranks_among_verified": [
+            3663,
+            3609,
+            1543,
+            3699,
+            3661
+          ],
+          "mean_proxy": -0.1969455767840575,
+          "median_proxy": -0.21559268098647577,
+          "top5_capture_proxy": 0,
+          "top20_capture_proxy": 0,
+          "top5pct_capture_proxy": 0,
+          "ndcg5_proxy": 0.0,
+          "ndcg20_proxy": 0.013723152917875047,
+          "capture_status": "INCOMPLETE_UNIVERSE_DIAGNOSTIC_ONLY"
+        }
+      }
+    }
+  ],
+  "formal_total_return_status": "INCOMPLETE",
+  "current_checkpoint_future_outcomes_available": false,
+  "previous_four_test_dates_already_seen": true,
+  "total_observations": 75028,
+  "mature_proxy_labels": 60348,
+  "missing_proxy_labels_all": 35,
+  "missing_proxy_labels_training": 29
+}
