@@ -1,19 +1,20 @@
 {
-  "cohort_id": "2026-12-07",
-  "forecast_date": "2026-12-07",
-  "previous_session": "2026-12-04",
+  "schema_version": "alpha5d-publication-v1",
+  "cohort_id": "2026-12-08",
+  "forecast_date": "2026-12-08",
+  "previous_session": "2026-12-07",
   "sessions": [
-    "2026-12-07",
     "2026-12-08",
     "2026-12-09",
     "2026-12-10",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-14"
   ],
-  "cutoff": "2026-12-07T08:50:00+08:00",
-  "source_ranker_configured_cutoff": "2026-12-07T08:50:00+08:00",
-  "generated_at": "2026-12-07T08:51:08.228+08:00",
-  "rank_generated_at": "2026-12-05T00:33:17.397863+08:00",
-  "freeze_verified_at": "2026-12-07T08:51:08.228+08:00",
+  "cutoff": "2026-12-08T08:50:00+08:00",
+  "source_ranker_configured_cutoff": "2026-12-08T08:50:00+08:00",
+  "generated_at": "2026-12-08T08:51:07.223+08:00",
+  "rank_generated_at": "2026-12-08T05:00:46.246588+08:00",
+  "freeze_verified_at": "2026-12-08T08:51:07.223+08:00",
   "delivered_at": null,
   "run_kind": "scheduled_research",
   "is_0850_live_prediction": true,
@@ -23,256 +24,289 @@
   "model_version": "V8.0-bootstrap-1",
   "model_state": "HEURISTIC_NOT_TRAINED_OR_VALIDATED",
   "model_blob_sha": "711cb65bdfd10e3ea6a428c09a8d07375cd3cbce",
-  "source_repo_commit": "e687c5ca3aceaaa0efc705e83aec6cca78918454",
-  "data_commit": "92004cd0b64935f683411e7d60d8e057e7edfe13",
-  "input_sha256": "e8a32f0ca143e7b7508f97c3ee8ce98c72f05303659f52020acb8a254944bec7",
-  "input_hash": "e8a32f0ca143e7b7508f97c3ee8ce98c72f05303659f52020acb8a254944bec7",
-  "ranking_path": "data/alpha5d/runs/20261205T003253/ranking.json",
-  "review_path": "data/alpha5d/runs/20261205T003253/review.json",
-  "receipt_path": "data/alpha5d/runs/20261205T003253/receipt.json",
-  "workflow_run_id": "47376938080",
+  "source_repo_commit": "e561a79f67a60078f18021441ca907cf455ecca8",
+  "data_commit": "23d859a1dc2055ad99da9d67026b11a1235f0d3c",
+  "input_sha256": "b44d02dd88b1a20caa62d0e19dee900937eb1414f2f677a45393329c21d86852",
+  "input_hash": "b44d02dd88b1a20caa62d0e19dee900937eb1414f2f677a45393329c21d86852",
+  "ranking_path": "data/alpha5d/runs/20261208T045906/ranking.json",
+  "review_path": "data/alpha5d/runs/20261208T045906/review.json",
+  "receipt_path": "data/alpha5d/runs/20261208T045906/receipt.json",
+  "workflow_run_id": "47917496795",
   "workflow_run_attempt": 1,
-  "evidence_artifact": "alpha5d-public-evidence-47376938080-1",
-  "artifact_id": 15860604808,
-  "artifact_sha256": "sha256:d9f641f2895ddbf76176f78c0b01b8ddf43b4a8815cd30a7251a81208445e4e7",
+  "evidence_artifact": "alpha5d-public-evidence-47917496795-1",
+  "artifact_id": 16103294864,
+  "artifact_sha256": "sha256:0b7098c4f180e5ef757b42ba885d6b75fe8292fa2e6fa2f0a3f45e0e91d20ee2",
   "coverage": {
     "raw_count": 5223,
     "sh_pages": 24,
-    "sh_rows": 2318,
     "sz_pages": 30,
-    "sz_rows": 2905,
     "missing_pages": 0,
     "history_success": 5029,
     "history_missing_count": 0,
     "required_industry_codes": 5014,
     "covered_industry_codes": 5014,
-    "industry": "Eastmoney first-level industry",
-    "industry_snapshot": "data/alpha5d/industry/2026-12-01-232333-f183f4e5bdcd.json",
-    "eligible_count": 3649,
-    "verified_histories_eligible": 3649,
+    "eligible_count": 3654,
+    "verified_histories_eligible": 3654,
     "independent_samples": 20,
-    "excluded_counts": {
-      "liquidity_lt_50m": 1365,
-      "st": 192,
-      "listing_lt_60_sessions": 15,
-      "known_suspension": 2
-    },
-    "technical_warmup": []
+    "industry": "Eastmoney first-level; cached 2026-12-01",
+    "technical_warmup": [
+      "sh603448"
+    ]
   },
   "evidence_review": {
     "status": "PASSED_FOR_SCHEDULED_RESEARCH",
     "top20_checked": 20,
+    "top20": [
+      {
+        "rank": 1,
+        "symbol": "sh603919",
+        "name": "金徽酒",
+        "score": 87.79030933,
+        "sector": "食品饮料",
+        "catalyst_points": 0,
+        "earnings_points": 0
+      },
+      {
+        "rank": 2,
+        "symbol": "sh600809",
+        "name": "山西汾酒",
+        "score": 87.31899373,
+        "sector": "食品饮料",
+        "catalyst_points": 0,
+        "earnings_points": 0
+      },
+      {
+        "rank": 3,
+        "symbol": "sz002197",
+        "name": "证通电子",
+        "score": 84.8119354,
+        "sector": "计算机",
+        "catalyst_points": 0,
+        "earnings_points": 0
+      },
+      {
+        "rank": 4,
+        "symbol": "sz002268",
+        "name": "电科网安",
+        "score": 84.75882836,
+        "sector": "计算机",
+        "catalyst_points": 0,
+        "earnings_points": 0
+      },
+      {
+        "rank": 5,
+        "symbol": "sz002568",
+        "name": "百润股份",
+        "score": 84.69997263,
+        "sector": "食品饮料",
+        "catalyst_points": 0,
+        "earnings_points": 0
+      },
+      {
+        "rank": 6,
+        "symbol": "sz000555",
+        "name": "神州信息",
+        "score": 84.31426225,
+        "sector": "计算机",
+        "catalyst_points": 0,
+        "earnings_points": 0
+      },
+      {
+        "rank": 7,
+        "symbol": "sh600839",
+        "name": "四川长虹",
+        "score": 83.79846805,
+        "sector": "家用电器",
+        "catalyst_points": 0,
+        "earnings_points": 0
+      },
+      {
+        "rank": 8,
+        "symbol": "sz300047",
+        "name": "天源迪科",
+        "score": 83.23767243,
+        "sector": "计算机",
+        "catalyst_points": 0,
+        "earnings_points": 0
+      },
+      {
+        "rank": 9,
+        "symbol": "sz002065",
+        "name": "东华软件",
+        "score": 83.20418571,
+        "sector": "计算机",
+        "catalyst_points": 0,
+        "earnings_points": 0
+      },
+      {
+        "rank": 10,
+        "symbol": "sh600132",
+        "name": "重庆啤酒",
+        "score": 83.09959075,
+        "sector": "食品饮料",
+        "catalyst_points": 0,
+        "earnings_points": 0
+      },
+      {
+        "rank": 11,
+        "symbol": "sz000995",
+        "name": "皇台酒业",
+        "score": 83.06028988,
+        "sector": "食品饮料",
+        "catalyst_points": 0,
+        "earnings_points": 0
+      },
+      {
+        "rank": 12,
+        "symbol": "sh603080",
+        "name": "新疆火炬",
+        "score": 82.94812483,
+        "sector": "公用事业",
+        "catalyst_points": 0,
+        "earnings_points": 0
+      },
+      {
+        "rank": 13,
+        "symbol": "sz002086",
+        "name": "东方海洋",
+        "score": 82.93087873,
+        "sector": "农林牧渔",
+        "catalyst_points": 0,
+        "earnings_points": 0
+      },
+      {
+        "rank": 14,
+        "symbol": "sz002642",
+        "name": "荣联科技",
+        "score": 82.79090245,
+        "sector": "计算机",
+        "catalyst_points": 0,
+        "earnings_points": 0
+      },
+      {
+        "rank": 15,
+        "symbol": "sz002261",
+        "name": "拓维信息",
+        "score": 82.75504903,
+        "sector": "计算机",
+        "catalyst_points": 0,
+        "earnings_points": 0
+      },
+      {
+        "rank": 16,
+        "symbol": "sz000596",
+        "name": "古井贡酒",
+        "score": 82.70881692,
+        "sector": "食品饮料",
+        "catalyst_points": 0,
+        "earnings_points": 0
+      },
+      {
+        "rank": 17,
+        "symbol": "sz000860",
+        "name": "顺鑫农业",
+        "score": 82.58515981,
+        "sector": "食品饮料",
+        "catalyst_points": 0,
+        "earnings_points": 0
+      },
+      {
+        "rank": 18,
+        "symbol": "sh603112",
+        "name": "华翔股份",
+        "score": 82.38310977,
+        "sector": "家用电器",
+        "catalyst_points": 0,
+        "earnings_points": 0
+      },
+      {
+        "rank": 19,
+        "symbol": "sh600410",
+        "name": "华胜天成",
+        "score": 82.2137753,
+        "sector": "计算机",
+        "catalyst_points": 0,
+        "earnings_points": 0
+      },
+      {
+        "rank": 20,
+        "symbol": "sz000568",
+        "name": "泸州老窖",
+        "score": 82.11805305,
+        "sector": "食品饮料",
+        "catalyst_points": 0,
+        "earnings_points": 0
+      }
+    ],
     "top20_sector_counts": {
-      "计算机": 15,
-      "通信": 1,
-      "电子": 2,
-      "家用电器": 1,
-      "机械设备": 1
+      "食品饮料": 8,
+      "计算机": 8,
+      "家用电器": 2,
+      "公用事业": 1,
+      "农林牧渔": 1
     },
     "ranker_top5_unchanged": true,
-    "independent_previous_close_checks": "20/20 exact across 4 boards; all five selected prices separately matched public dated sources",
     "rank_input_hash_matched": true,
     "rank_order_verified": {
       "success": true,
-      "from": "Today's independent re-computation of all published feature rows at 08:37, using actual engine formula; original raw bars not redownloaded",
-      "score_and_symbol_rows": 3649,
-      "maximum_unrounded_to_published_score_difference": 4.999165525987337e-9,
+      "from": "independent JS recomputation of published feature rows using actual engine formula, original raw bars not independently downloaded",
+      "score_and_symbol_rows": 3654,
+      "max_unrounded_diff": 4.99761654282338e-9,
       "n_sectors": 31
     },
-    "ranker_output_blob_sha": "1dcc99e7def493206655a475dbb5ccf53f19ec2e",
-    "review_blob_sha": "f819c4c0769da43b2f1493ce5731fb55f3fbd4a5",
-    "receipt_blob_sha": "3c7b87a229614b90ac99765d652e9e54f983d590",
-    "market_summary_blob_sha": "4ced658826b413c04559afe796de1cccdfdf793e",
+    "independent_previous_close_checks": "20/20 triple-source; five selected independently cross-checked dated public quotations",
+    "ranker_output_blob_sha": "76a8fad30de82e7e0e6c3637e9f22d93cb565fc0",
+    "review_blob_sha": "a29d6d4cc5138c182530c254763cb758bad33cbe",
+    "receipt_blob_sha": "bb92c72d7df77a7987b9f2fb41df6d15c8b0f349",
     "industry_assignment_audit": {
       "ambiguous_memberships": {},
       "scenarios_required": 1,
       "scenarios_verified": 1,
       "top5_order_invariant": true,
       "selected_score_ranges": {
-        "sz300366": [
-          89.90816886,
-          89.90816886
+        "sh603919": [
+          87.79030933,
+          87.79030933
         ],
-        "sz002642": [
-          89.08896531,
-          89.08896531
+        "sh600809": [
+          87.31899373,
+          87.31899373
         ],
-        "sh600410": [
-          88.28947368,
-          88.28947368
+        "sz002197": [
+          84.8119354,
+          84.8119354
         ],
-        "sz300541": [
-          88.26217596,
-          88.26217596
+        "sz002268": [
+          84.75882836,
+          84.75882836
         ],
-        "sh600198": [
-          88.05180921,
-          88.05180921
+        "sz002568": [
+          84.69997263,
+          84.69997263
         ]
       }
     },
     "positive_event_or_earnings_points_top20": 0,
-    "company_review_top6_to_20": [
-      {
-        "rank": 6,
-        "symbol": "sz000158",
-        "public_by": "2026-12-05",
-        "note": "昇腾服务器采购占比2.30%，前三季亏损；异动风险",
-        "source_urls": [
-          "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12742741&stockid=000158"
-        ]
-      },
-      {
-        "rank": 7,
-        "symbol": "sz000536",
-        "public_by": "2026-12-04",
-        "note": "前三季营收下降10.56%、亏损6.83亿元",
-        "source_urls": [
-          "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12740321&stockid=000536"
-        ]
-      },
-      {
-        "rank": 8,
-        "symbol": "sh600839",
-        "public_by": "2026-12-05",
-        "note": "异动、滚动PE991.40，经营无重大变化",
-        "source_urls": [
-          "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12743224&stockid=600839"
-        ]
-      },
-      {
-        "rank": 9,
-        "symbol": "sz002026",
-        "public_by": "2026-12-05",
-        "note": "12月2日已披露筹划股权收购，初步意向协议，正式协议及价值影响不确定；本轮不授予已验证正分，列待核事件",
-        "source_urls": [
-          "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12741969&stockid=002026"
-        ]
-      },
-      {
-        "rank": 10,
-        "symbol": "sz300047",
-        "public_by": "2026-12-02",
-        "note": "异动、换手35.02%，经营未重大变化",
-        "source_urls": [
-          "https://static.cninfo.com.cn/finalpage/2026-12-02/1225701906.PDF"
-        ]
-      },
-      {
-        "rank": 11,
-        "symbol": "sh600571",
-        "public_by": "2026-12-05",
-        "note": "前三季亏损9248.52万元，异动",
-        "source_urls": [
-          "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12743091&stockid=600571"
-        ]
-      },
-      {
-        "rank": 12,
-        "symbol": "sh688709",
-        "public_by": "2026-12-04",
-        "note": "交易所龙虎榜；未取得新可量化订单公告，互动信息不授予正分",
-        "source_urls": [
-          "https://www.sse.com.cn/assortment/stock/list/info/company/index.shtml?COMPANY_CODE=688709"
-        ]
-      },
-      {
-        "rank": 13,
-        "symbol": "sz002261",
-        "public_by": "2026-12-03",
-        "note": "AI及鸿蒙业务收入规模有限",
-        "source_urls": [
-          "https://static.cninfo.com.cn/finalpage/2026-12-03/1225704459.PDF"
-        ]
-      },
-      {
-        "rank": 14,
-        "symbol": "sz000034",
-        "public_by": "2026-12-04",
-        "note": "未开展国产芯片设计生产",
-        "source_urls": [
-          "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12740717&stockid=000034"
-        ]
-      },
-      {
-        "rank": 15,
-        "symbol": "sz000066",
-        "public_by": "2026-12-04",
-        "note": "龙虎榜；11月28日拟出售参股股权为已知事项，未确认新增收益",
-        "source_urls": [
-          "https://money.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/000066.phtml"
-        ]
-      },
-      {
-        "rank": 16,
-        "symbol": "sz002197",
-        "public_by": "2026-12-02",
-        "note": "未与华为开展昇腾、欧拉业务合作；算力收入小",
-        "source_urls": [
-          "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80102731&gather=1&id=12735106"
-        ]
-      },
-      {
-        "rank": 17,
-        "symbol": "sh603232",
-        "public_by": "2026-12-04",
-        "note": "抗量子密码收入占比极小，实际控制人减持期至12月9日",
-        "source_urls": [
-          "https://static.cninfo.com.cn/finalpage/2026-12-04/1225706844.PDF"
-        ]
-      },
-      {
-        "rank": 18,
-        "symbol": "sh688030",
-        "public_by": "2026-12-04",
-        "note": "抗量子密码未单独销售、无直接收入",
-        "source_urls": [
-          "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12740584&stockid=688030"
-        ]
-      },
-      {
-        "rank": 19,
-        "symbol": "sz002268",
-        "public_by": "2026-12-05",
-        "note": "量子信息安全新业务未产生收入",
-        "source_urls": [
-          "https://static.cninfo.com.cn/finalpage/2026-12-05/1225709738.PDF"
-        ]
-      },
-      {
-        "rank": 20,
-        "symbol": "sz000555",
-        "public_by": "2026-12-05",
-        "note": "定增审核通过但注册批复尚未取得",
-        "source_urls": [
-          "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12743634&stockid=000555"
-        ]
-      }
-    ],
-    "notes": "Risk disclosures and public price sources checked; dates where exact announcement time unavailable are prior to weekend cutoff. No positive points awarded; tentative M&A/financing or concept exposure not treated as confirmed new earnings. Full regulator/medical subfield coverage and raw-bar rerun not re-certified in this turn.",
-    "score_not_probability": true,
-    "prior_weekend_cohort_path": "data/alpha5d/cohorts/2026-12-07-weekend-212921.json",
-    "prior_weekend_cohort_blob": "df7a843f540112fce7cf9b50dc20465104d9a2ca",
-    "reviewed_again_at": "2026-12-07T08:51:08.228+08:00",
-    "independent_price_sources": [
-      "https://cn.investing.com/equities/sichuan-troy-information-tech-historical-data",
-      "https://cn.investing.com/equities/united-electronics-a-historical-data",
-      "https://quote.cfi.cn/cfi_lhb_stock.aspx?stockcode=600410",
-      "https://www.laocaifu.com/stock/300541/lishi/",
-      "https://www.laocaifu.com/stock/600198/lishi/"
-    ],
-    "incremental_review": "Dec7 07:00-08:50 public news and targeted top-20 announcement search; no verified new issuer-specific evidence requiring changed positive points in these five. Broad government/AI and cybersecurity headlines do not establish incremental revenue for these firms. Search coverage is not exhaustive; no claim that every disclosure or regulator/subfield was independently read."
+    "limitations": "Company announcements screened, not exhaustive verification of all primary release timestamps; date-only disclosures used as risk context not scoring. No incremental verified positive stock-specific event points.",
+    "top6_to20_review": "6-15 risk/announcement checks; 16-20 latest available corporate announcement lists (shareholder meeting, accountant change, board change/convertible bond, abnormal price, shareholder increase); no verified incremental earnings surprise",
+    "top6_to20_urls": [
+      "https://money.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/000596.phtml",
+      "https://money.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/000860.phtml",
+      "https://money.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/603112.phtml",
+      "https://money.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/600410.phtml",
+      "https://money.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/000568.phtml"
+    ]
   },
   "private_portfolio_data_included": false,
   "market_prediction": {
-    "score": 15,
-    "weighted_sum": 15.25,
+    "score": 34,
+    "weighted_sum": 34,
     "components": [
-      15,
-      9,
-      10,
-      24,
-      20
+      35,
+      30,
+      25,
+      48,
+      25
     ],
     "weights": [
       0.2,
@@ -281,268 +315,257 @@
       0.25,
       0.1
     ],
-    "confidence": "MEDIUM",
     "light": "RED",
-    "risk_budget_reference": "30%",
-    "regime": "Risk-Off Liquidation",
-    "cutoff": "2026-12-07T08:50:00+08:00",
-    "breadth": {
-      "scope": "sh_a+sz_a",
-      "valid_returns": 5223,
-      "advancing": 449,
-      "declining": 4749,
-      "unchanged": 25,
-      "median_change_pct": -4.233,
-      "amount_sum_raw_CNY": 2022672449203
+    "regime": "Distribution",
+    "risk_reference": "30%",
+    "confidence": "MEDIUM",
+    "calibrated": false,
+    "raw": {
+      "advancing": 1534,
+      "declining": 3554,
+      "flat": 135,
+      "median_pct": -1.474,
+      "amount_cny": 1573883654248,
+      "sh_pct": -0.5,
+      "sz_pct": -0.95,
+      "chinext_pct": -2.25,
+      "star_pct": -2.4,
+      "sp500_pct": -1.02,
+      "nasdaq_pct": -1.49,
+      "dow_pct": -0.67
     },
-    "score_type": "uncalibrated subjective research score; Python Decimal verified at 08:41:23, unchanged at freeze",
-    "basis": [
-      "Dec4 broad index fall, turnover 2.022672tn vs 1.627865tn, selloff on higher volume",
-      "449 rising 4749 falling 25 flat, raw 5223 shares, one flat quote string normalized",
-      "median -4.233%; 75 >=5%, 1931 <=-5%; high momentum reversal risk",
-      "Shenwan 3 rising of 31, defense leads; report of ETF net subscriptions near RMB800bn since Oct partly offsets; top20 15 computer",
-      "US Nasdaq -2.37%, SOX -6.40%; Dec4 Treasury yields fell but still near 5%; Dec7 07:01 Nasdaq futures +0.18%, 06:02 CME implied 25bp hike 96.6%; Asian live quotes not verified"
-    ],
+    "evidence": "指数普跌、缩量，宽度弱，食品饮料等防御方向及计算机局部活跃，隔夜美股科技走弱",
     "sources": [
-      "https://www.cls.cn/detail/2554220",
-      "https://m.cls.cn/telegraph?id=1271691",
-      "https://wap.stockstar.com/detail/IG2026120700003695",
-      "https://dahecube.com/article/295002.html",
-      "https://openai.com/index/joint-statement-recent-advances-cryptography/",
-      "https://www.reuters.com/business/wall-st-futures-retreat-openai-report-rekindles-ai-concerns-2026-12-04/",
-      "https://www.finanzen.net/index/euro_stoxx_50",
-      "https://www.finanzen.net/nachricht/aktien/xetra-handel-dax-beendet-die-sitzung-im-plus-16103236",
-      "https://e-copper.cn/?tab=dailycard",
-      "https://mins.news/zh-Hans/markets?sector=markets",
-      "https://finance.eastmoney.com/a/202612043947733667.html"
+      "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/strategy/rptid/849974596988/index.phtml",
+      "https://www.mrjjxw.com/articles/2026-12-08/4672237.html"
     ]
   },
-  "sector_capture": {
-    "taxonomy": "Shenwan level 1 (market discussion); Eastmoney first-level (ranker)",
-    "strong3": [
-      [
-        "家用电器",
-        1.36
-      ],
-      [
-        "食品饮料",
-        1.34
-      ],
-      [
-        "银行",
-        0.86
-      ]
-    ],
-    "weak3": [
-      [
-        "通信",
-        -6.14
-      ],
-      [
-        "综合",
-        -4.91
-      ],
-      [
-        "基础化工",
-        -4.68
-      ]
-    ],
-    "source": "https://www.jiemian.com/article/15410545.html",
-    "status": "strong/weak three checked; not a sector forecast"
-  },
+  "sector_capture": "SW strong3 and weak3 checked; food beverage rank exposure, technology narrow; Eastmoney industry model distinct from SW",
   "heat": {
     "version": "Heat-v0.1",
     "H_prev": "UNVERIFIED",
     "H_forecast": "UNVERIFIED",
-    "raw_proxies": {
-      "B": 8.835918054757801,
-      "P": 0,
-      "F": 4.195459032576508
-    },
-    "missing": "strict Heat universe, same-scope 20-session turnover median (Nov10/11 and Dec1/2 daily snapshot gaps in market directory), full comparable breadth; SW31 up 3/31 public source checked but other inputs incomplete",
-    "note": "No heat forecast archive with invented score."
+    "missing": "strict ST/IPO filtered universe, same-scope 20day median turnover, tails and full comparable industry breadth"
   },
   "historical_research": {
-    "basis": "technical lists only; raw close to raw close, not formal frozen predictions or total return",
-    "asof": "2026-12-04",
-    "latest_formal_publication_pointer": "2026-11-23-late-092919",
-    "latest_formal_late_D5_price_only": {
-      "mean_pct": -2.6190276225542664,
-      "median_pct": -2.943882244710194,
-      "source": "https://github.com/wandy1234-cpu/GTP-Codex-03/blob/e687c5ca3aceaaa0efc705e83aec6cca78918454/data/alpha5d/diagnostics/2026-11-30-prefreeze-technical-review-083401.json"
-    },
-    "technical": [
-      {
-        "forecast_date": "2026-11-30",
-        "stage": "D5",
-        "mean_pct": 4.552966009871519,
-        "median_pct": 5.289256198347103,
-        "returns_pct": [
-          -14.123,
-          -26.825,
-          8.096,
-          5.289,
-          50.328
-        ],
-        "baseline20_mean_pct": -9.040088636733845,
-        "baseline20_median_pct": -15.32085561497325,
-        "raw_eligible_capture_top5": 1,
-        "raw_eligible_capture_top20": 1,
-        "raw_eligible_matched": 3698,
-        "raw_original_matched": 5221,
-        "raw_original_count": 5223,
-        "formal_metrics": "INCOMPLETE",
-        "source": "https://github.com/wandy1234-cpu/GTP-Codex-03/blob/fff04ae8570dcf2fe2dfb80fec9413c30d4ce852/data/alpha5d/runs/20261127T154321/review.json"
-      },
-      {
-        "forecast_date": "2026-12-02",
-        "stage": "D3",
-        "mean_pct": -7.459583819292941,
-        "median_pct": -6.61896243291592
-      },
-      {
-        "forecast_date": "2026-12-04",
-        "stage": "D1",
-        "mean_pct": 3.7733839966232323,
-        "median_pct": 3.1019775106630565
-      }
+    "dec07_D1_raw_mean": -0.026653315538345646,
+    "median": -0.039359802170627955,
+    "dec01_technical_D5_raw_mean": -0.013775924203364398,
+    "raw_top5": 0,
+    "raw_top20": 0,
+    "formal_total_return": "INCOMPLETE",
+    "diagnostic_commits": [
+      "b8b5261281155c99bb37b53ab1f40989c5016cae",
+      "dacb2a481fb63f8f85fbdea9a195f8f7433a0173"
     ],
-    "iteration": {
-      "status": "PROPOSED",
-      "hypothesis": "Early reversal/catalyst detection vs established momentum; Nov30 eligible raw winner 山石网科 was ranked 2802 with negative r10/r20 and MA10 slope; raw universe winner 三未信安 excluded by liquidity rule. Test a shadow early-turn factor with identical universe, timestamps, simple 20-day baseline, no change to main weights.",
-      "formal_evaluation": "INCOMPLETE; corporate actions and original frozen cohorts missing; no claims of investment improvement"
-    }
-  },
-  "market_news": {
-    "coverage": "domestic/overseas targeted public scan including macro, traditional industry, clinical/regulatory and device news; exhaustive medical subfields not verified",
-    "key_items": [
-      "Dec6 CSRC governance action includes dividend and takeover supervision",
-      "Dec6 Moorthreads 20,000 GPU delivery, Seed domestic training report Dec7 07:00; not direct orders for top5",
-      "Dec5 OpenAI and Anthropic statement advances PQC migration to H1 2027; Dec7 04:30 reported restrictions on sensitive cryptography research",
-      "Dec7 06:56 ETF net subscription report; counter-evidence to market risk",
-      "Dec5 brain-computer data center preparation; Dec6 reusable launch vehicle standard",
-      "Dec7 06:02 CME pricing 96.6% chance of 25bp rate hike; Dec10 BJT Fed decision scheduled"
-    ],
-    "cross_asset": "Dec4 EURO STOXX50 6201.54 -0.31%, DAX 25917.05 +0.40%, corrected prior-day values used in weekend report; US2Y approx4.80%,10Y5.01%, WTI83.15 Brent91.63 (different sources/contract/time); precise synchronized CNH and spot gold not verified; live Asia quotes unavailable"
+    "v9": "NOT_RUN training; P0 raw coverage diagnostic recovered 103 excluded-by-later-ranker names, corporate actions still incomplete"
   },
   "source_urls": [
-    "https://github.com/wandy1234-cpu/GTP-Codex-03/blob/e687c5ca3aceaaa0efc705e83aec6cca78918454/data/alpha5d/runs/20261205T003253/receipt.json",
-    "https://github.com/wandy1234-cpu/GTP-Codex-03/blob/e687c5ca3aceaaa0efc705e83aec6cca78918454/data/alpha5d/runs/20261205T003253/ranking.json",
-    "https://github.com/wandy1234-cpu/GTP-Codex-03/blob/e687c5ca3aceaaa0efc705e83aec6cca78918454/data/alpha5d/runs/20261205T003253/review.json",
-    "https://github.com/wandy1234-cpu/GTP-Codex-03/blob/e687c5ca3aceaaa0efc705e83aec6cca78918454/data/universe_summary.json",
-    "https://github.com/wandy1234-cpu/GTP-Codex-03/blob/e687c5ca3aceaaa0efc705e83aec6cca78918454/data/alpha5d/market/2026-12-04.json",
-    "https://github.com/wandy1234-cpu/GTP-Codex-03/actions/runs/47376938080",
+    "https://github.com/wandy1234-cpu/GTP-Codex-03/blob/e561a79f67a60078f18021441ca907cf455ecca8/data/alpha5d/runs/20261208T045906/receipt.json",
+    "https://github.com/wandy1234-cpu/GTP-Codex-03/blob/e561a79f67a60078f18021441ca907cf455ecca8/data/alpha5d/runs/20261208T045906/review.json",
+    "https://github.com/wandy1234-cpu/GTP-Codex-03/blob/e561a79f67a60078f18021441ca907cf455ecca8/data/alpha5d/runs/20261208T045906/ranking.json",
     "https://www.sse.com.cn/disclosure/dealinstruc/closed/c/c_20251222_10802510.shtml",
-    "https://www.csrc.gov.cn/csrc/c100028/c7675085/content.shtml",
-    "https://www.csrc.gov.cn/csrc/c100028/c7675034/content.shtml",
-    "https://www.cls.cn/detail/2554072",
-    "https://fund.eastmoney.com/a/202612063948509391.html",
-    "https://www.cnfin.com/hg-lb/detail/20261205/4504956_1.html",
-    "https://www.jiemian.com/article/15410545.html",
-    "https://stock.cngold.org/c/2026-12-04/c10923577.html",
-    "https://www.geyemeigu.com/",
-    "https://qhweb.eastmoney.com/news/202612053948189077.html",
-    "https://static.cninfo.com.cn/finalpage/2026-12-04/1225709100.PDF",
-    "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12742953&stockid=300366",
-    "https://data.hexin.cn/market/lhdetail/date/2026-12-04/",
-    "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12743459&stockid=002642",
-    "https://4g.stockstar.com/detail/IG2026120400030899",
-    "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12738338&stockid=600410",
-    "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12743477&stockid=300541",
-    "https://www.lixinger.com/equity/company/detail/sz/300541/300541/announcement",
-    "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12743228&stockid=600198",
-    "https://static.cninfo.com.cn/finalpage/2026-12-04/1225706769.PDF",
-    "https://quote.cfi.cn/cfi_lhb_stock.aspx?stockcode=600198",
-    "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12742741&stockid=000158",
-    "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12740321&stockid=000536",
-    "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12743224&stockid=600839",
-    "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12741969&stockid=002026",
-    "https://static.cninfo.com.cn/finalpage/2026-12-02/1225701906.PDF",
-    "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12743091&stockid=600571",
-    "https://www.sse.com.cn/assortment/stock/list/info/company/index.shtml?COMPANY_CODE=688709",
-    "https://static.cninfo.com.cn/finalpage/2026-12-03/1225704459.PDF",
-    "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12740717&stockid=000034",
-    "https://money.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/000066.phtml",
+    "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/strategy/rptid/849974596988/index.phtml",
+    "https://www.mrjjxw.com/articles/2026-12-08/4672237.html",
+    "https://www.peopleapp.com/column/30053717872-500007819230",
+    "https://www.cls.cn/detail/2555540",
+    "https://www.cls.cn/detail/2555576",
+    "https://keiicapital.cn/stocks/603919",
+    "https://www.peichacha.net/topic/h6zz.html",
+    "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80400931&gather=1&id=12745318",
+    "https://quote.cfi.cn/600809.html",
+    "https://quotejs.cfi.cn/quote8780_002197.html",
     "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80102731&gather=1&id=12735106",
-    "https://static.cninfo.com.cn/finalpage/2026-12-04/1225706844.PDF",
-    "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12740584&stockid=688030",
-    "https://static.cninfo.com.cn/finalpage/2026-12-05/1225709738.PDF",
-    "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12743634&stockid=000555",
-    "https://www.cls.cn/detail/2554220",
-    "https://m.cls.cn/telegraph?id=1271691",
-    "https://wap.stockstar.com/detail/IG2026120700003695",
-    "https://dahecube.com/article/295002.html",
-    "https://openai.com/index/joint-statement-recent-advances-cryptography/",
-    "https://www.reuters.com/business/wall-st-futures-retreat-openai-report-rekindles-ai-concerns-2026-12-04/",
-    "https://www.finanzen.net/index/euro_stoxx_50",
-    "https://www.finanzen.net/nachricht/aktien/xetra-handel-dax-beendet-die-sitzung-im-plus-16103236",
-    "https://e-copper.cn/?tab=dailycard",
-    "https://mins.news/zh-Hans/markets?sector=markets",
-    "https://finance.eastmoney.com/a/202612043947733667.html",
-    "https://finance.eastmoney.com/a/202612063948592448.html",
-    "https://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
-    "https://api3.cls.cn/share/subject/1555?os=android&sv=877",
-    "https://cn.investing.com/equities/sichuan-troy-information-tech-historical-data",
-    "https://cn.investing.com/equities/united-electronics-a-historical-data",
-    "https://quote.cfi.cn/cfi_lhb_stock.aspx?stockcode=600410",
-    "https://www.laocaifu.com/stock/300541/lishi/",
-    "https://www.laocaifu.com/stock/600198/lishi/",
-    "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80127290&gather=1&id=12743459"
+    "https://quote.cfi.cn/002268.html",
+    "https://finance.sina.com.cn/jjxw/2026-12-04/doc-inkayuri5132530.shtml",
+    "https://www.cls.cn/detail/2555547",
+    "https://quote.cfi.cn/quote11641_002568.html"
   ],
-  "performance_accounting": {
-    "baseline": "Dec4 close to Dec11 close total return; all five count including NO_TRADE/WAIT",
-    "weekend_only": false,
-    "weekend_batch_preserved": true,
-    "actual_fills": "UNVERIFIED",
-    "execution_state": "WAIT_FOR_CONFIRMATION"
-  },
-  "actual_start": "2026-12-07T08:36:30.501+08:00",
+  "performance_accounting": "NO_TRADE does not exempt research; adjusted total return previous close to D5; execution unverified",
+  "actual_start": "2026-12-08T08:36:40+08:00",
   "top5": [
     {
+      "symbol": "sh603919",
+      "name": "金徽酒",
+      "sector": "食品饮料",
+      "score": 87.79030933,
+      "features": {
+        "r5": 0.2463768115942031,
+        "r10": 0.25881570192947456,
+        "r20": 0.12753277711561384,
+        "breakout": 0.061562699722100156,
+        "close_pos": 1,
+        "volume_ratio": 1.7942220477764326,
+        "trend": 0.039875471948069174,
+        "above_ma10": true,
+        "overheat": 0.055172303968405695,
+        "sector": "食品饮料"
+      },
+      "penalty": 0,
+      "reference_raw_close": 18.92,
+      "catalyst_points": 0,
+      "earnings_points": 0,
       "rank": 1,
-      "symbol": "sz300366",
-      "name": "创意信息",
-      "score": 89.90816886,
-      "reference_raw_close": 8.28,
-      "execution_state": "NO_TRADE"
+      "research_card": {
+        "logic": "食品饮料相对强势，5日24.64%、60日突破6.16%、收盘最强，轮动延续假设",
+        "risk": "连续两涨停，12月8日日期公告前三季归母净利润同比-44.9%，股东质押比例62.01%；公告精确首次时刻未独立确认，未授予事件分",
+        "confirm": "不追高，观察板块扩散及18.92附近回踩承接；跌回前一平台且不能收复即证伪",
+        "sources": [
+          "https://keiicapital.cn/stocks/603919",
+          "https://www.peichacha.net/topic/h6zz.html",
+          "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80400931&gather=1&id=12745318"
+        ]
+      },
+      "execution_state": "WAIT",
+      "execution_fill": "UNVERIFIED"
     },
     {
+      "symbol": "sh600809",
+      "name": "山西汾酒",
+      "sector": "食品饮料",
+      "score": 87.31899373,
+      "features": {
+        "r5": 0.20263355906696767,
+        "r10": 0.2372658306239357,
+        "r20": 0.22381316998468614,
+        "breakout": 0.08535922857530909,
+        "close_pos": 0.9880450070323497,
+        "volume_ratio": 1.4316980394085648,
+        "trend": 0.044398839859753236,
+        "above_ma10": true,
+        "overheat": 0.008893819426317645,
+        "sector": "食品饮料"
+      },
+      "penalty": 0,
+      "reference_raw_close": 159.83,
+      "catalyst_points": 0,
+      "earnings_points": 0,
       "rank": 2,
-      "symbol": "sz002642",
-      "name": "荣联科技",
-      "score": 89.08896531,
-      "reference_raw_close": 13.77,
-      "execution_state": "WAIT"
+      "research_card": {
+        "logic": "白酒核心品种，5日+20.26%，60日突破+8.54%，收盘接近日高",
+        "risk": "政策预期与价格修复不等于实际需求复苏，行业集中",
+        "confirm": "观察159.83附近承接和同业广度，若板块回落不追",
+        "sources": [
+          "https://quote.cfi.cn/600809.html"
+        ]
+      },
+      "execution_state": "WAIT",
+      "execution_fill": "UNVERIFIED"
     },
     {
+      "symbol": "sz002197",
+      "name": "证通电子",
+      "sector": "计算机",
+      "score": 84.8119354,
+      "features": {
+        "r5": 0.27517564402810324,
+        "r10": 0.8271812080536913,
+        "r20": 1.0129390018484288,
+        "breakout": 0.054211035818005904,
+        "close_pos": 1,
+        "volume_ratio": 2.468295092510541,
+        "trend": 0.17618917441224724,
+        "above_ma10": true,
+        "overheat": 0.11554328878558975,
+        "sector": "计算机"
+      },
+      "penalty": 0,
+      "reference_raw_close": 10.89,
+      "catalyst_points": 0,
+      "earnings_points": 0,
       "rank": 3,
-      "symbol": "sh600410",
-      "name": "华胜天成",
-      "score": 88.28947368,
-      "reference_raw_close": 27.5,
-      "execution_state": "WAIT"
+      "research_card": {
+        "logic": "计算机局部强势，20日+101.29%，昨日收在日高",
+        "risk": "换手44.64%，亏损与异常波动提示，算力概念不等同新增订单",
+        "confirm": "不做追高，缩量回踩并重新走强后复核",
+        "sources": [
+          "https://quotejs.cfi.cn/quote8780_002197.html",
+          "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80102731&gather=1&id=12735106"
+        ]
+      },
+      "execution_state": "NO_TRADE_CHASE",
+      "execution_fill": "UNVERIFIED"
     },
     {
+      "symbol": "sz002268",
+      "name": "电科网安",
+      "sector": "计算机",
+      "score": 84.75882836,
+      "features": {
+        "r5": 0.377777777777778,
+        "r10": 0.5643397813288478,
+        "r20": 0.3546977421704298,
+        "breakout": 0.09994086339444119,
+        "close_pos": 1,
+        "volume_ratio": 2.544223063458467,
+        "trend": 0.1197798640336678,
+        "above_ma10": true,
+        "overheat": 0.19431916738941904,
+        "sector": "计算机"
+      },
+      "penalty": 0,
+      "reference_raw_close": 18.6,
+      "catalyst_points": 0,
+      "earnings_points": 0,
       "rank": 4,
-      "symbol": "sz300541",
-      "name": "先进数通",
-      "score": 88.26217596,
-      "reference_raw_close": 12.04,
-      "execution_state": "WAIT"
+      "research_card": {
+        "logic": "网络安全局部强势，5日+37.78%，成交量比2.54，PQC主题延续",
+        "risk": "抗量子业务尚未产生收入，标准未发布，连续涨停兑现风险",
+        "confirm": "等待分歧后真实承接，不追板",
+        "sources": [
+          "https://quote.cfi.cn/002268.html",
+          "https://finance.sina.com.cn/jjxw/2026-12-04/doc-inkayuri5132530.shtml",
+          "https://www.cls.cn/detail/2555547"
+        ]
+      },
+      "execution_state": "NO_TRADE_CHASE",
+      "execution_fill": "UNVERIFIED"
     },
     {
+      "symbol": "sz002568",
+      "name": "百润股份",
+      "sector": "食品饮料",
+      "score": 84.69997263,
+      "features": {
+        "r5": 0.1650246305418721,
+        "r10": 0.1643076923076925,
+        "r20": 0.09300982091276744,
+        "breakout": -0.033707865168539186,
+        "close_pos": 1,
+        "volume_ratio": 1.4802985873823689,
+        "trend": 0.026259014978734063,
+        "above_ma10": true,
+        "overheat": 0,
+        "sector": "食品饮料"
+      },
+      "penalty": 0,
+      "reference_raw_close": 18.92,
+      "catalyst_points": 0,
+      "earnings_points": 0,
       "rank": 5,
-      "symbol": "sh600198",
-      "name": "大唐电信",
-      "score": 88.05180921,
-      "reference_raw_close": 8.01,
-      "execution_state": "WAIT"
+      "research_card": {
+        "logic": "饮料轮动扩散，5日+16.50%，收盘涨停，尚未突破60日高点",
+        "risk": "白酒与饮料共同拥挤，未确认新增业绩催化",
+        "confirm": "观察约19.58历史突破位能否有效站稳，弱则不做",
+        "sources": [
+          "https://quote.cfi.cn/quote11641_002568.html"
+        ]
+      },
+      "execution_state": "WAIT",
+      "execution_fill": "UNVERIFIED"
     }
   ],
-  "schema": "alpha5d-publication-1",
-  "created_at": "2026-12-07T08:51:08.228+08:00",
-  "cohort_path": "data/alpha5d/cohorts/2026-12-07.json",
-  "publication_path": "data/alpha5d/publications/2026-12-07-0850-evidence.json",
-  "actual_fills": "UNVERIFIED",
-  "publication_context_quotes": "PREOPEN; reference previous close only"
+  "baselines": {
+    "momentum20_top5": [
+      "sh600410",
+      "sz301391",
+      "sz000158",
+      "sz002197",
+      "sz002642"
+    ]
+  },
+  "cohort_path": "data/alpha5d/cohorts/2026-12-08.json",
+  "cohort_commit": "3e975087d55e9382d5e8aae6beb1f92a2bc48a6c",
+  "publication_path": "data/alpha5d/publications/2026-12-08-0850-evidence.json",
+  "publication_commit": "142baf7e99b44f6b64eac054b19278630e8a47ba"
 }
