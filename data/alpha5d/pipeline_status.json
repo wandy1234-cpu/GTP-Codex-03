@@ -1,28 +1,20 @@
 {
   "adapter_version": "alpha5d-pipeline-1.1.2",
-  "run_id": "20261209T084417",
+  "run_id": "20261209T153407",
   "stage": "industry",
-  "started_at": "2026-12-09T08:44:17.761352+08:00",
-  "forecast_date": "2026-12-09",
-  "previous_session": "2026-12-08",
+  "started_at": "2026-12-09T15:34:07.473104+08:00",
+  "forecast_date": "2026-12-10",
+  "previous_session": "2026-12-09",
   "sessions": [
-    "2026-12-09",
     "2026-12-10",
     "2026-12-11",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
   ],
   "calendar_source": "https://www.sse.com.cn/disclosure/dealinstruc/closed/c/c_20251222_10802510.shtml",
   "status": "INCOMPLETE",
-  "run_kind": "prefetch",
-  "market_snapshot_audit": {
-    "security_date": "2026-12-08",
-    "captured_at": "2026-12-08T22:01:53.029486+08:00",
-    "sha256": "cba09eacf3b846a42a0065a39ee991c5811966dd18e9ae9372d50ef743eb98d9",
-    "frozen_samples_verified": 20,
-    "source": "data/universe_latest.json",
-    "recovered_attempts_backed_by_identical_raw_shards": []
-  },
+  "run_kind": "late_research",
   "raw_count": 5224,
   "coverage": {
     "sh_a": {
@@ -83,30 +75,30 @@
         18
       ],
       "source_urls": [
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=1&num=100&sort=symbol&asc=1&node=sh_a",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=2&num=100&sort=symbol&asc=1&node=sh_a",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=3&num=100&sort=symbol&asc=1&node=sh_a",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=4&num=100&sort=symbol&asc=1&node=sh_a",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=5&num=100&sort=symbol&asc=1&node=sh_a",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=6&num=100&sort=symbol&asc=1&node=sh_a",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=7&num=100&sort=symbol&asc=1&node=sh_a",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=8&num=100&sort=symbol&asc=1&node=sh_a",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=9&num=100&sort=symbol&asc=1&node=sh_a",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=10&num=100&sort=symbol&asc=1&node=sh_a",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=11&num=100&sort=symbol&asc=1&node=sh_a",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=12&num=100&sort=symbol&asc=1&node=sh_a",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=13&num=100&sort=symbol&asc=1&node=sh_a",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=14&num=100&sort=symbol&asc=1&node=sh_a",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=15&num=100&sort=symbol&asc=1&node=sh_a",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=16&num=100&sort=symbol&asc=1&node=sh_a",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=17&num=100&sort=symbol&asc=1&node=sh_a",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=18&num=100&sort=symbol&asc=1&node=sh_a",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=19&num=100&sort=symbol&asc=1&node=sh_a",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=20&num=100&sort=symbol&asc=1&node=sh_a",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=21&num=100&sort=symbol&asc=1&node=sh_a",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=22&num=100&sort=symbol&asc=1&node=sh_a",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=23&num=100&sort=symbol&asc=1&node=sh_a",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=24&num=100&sort=symbol&asc=1&node=sh_a"
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sh_a&page=1&num=100&sort=symbol&asc=1",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sh_a&page=2&num=100&sort=symbol&asc=1",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sh_a&page=3&num=100&sort=symbol&asc=1",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sh_a&page=4&num=100&sort=symbol&asc=1",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sh_a&page=5&num=100&sort=symbol&asc=1",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sh_a&page=6&num=100&sort=symbol&asc=1",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sh_a&page=7&num=100&sort=symbol&asc=1",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sh_a&page=8&num=100&sort=symbol&asc=1",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sh_a&page=9&num=100&sort=symbol&asc=1",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sh_a&page=10&num=100&sort=symbol&asc=1",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sh_a&page=11&num=100&sort=symbol&asc=1",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sh_a&page=12&num=100&sort=symbol&asc=1",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sh_a&page=13&num=100&sort=symbol&asc=1",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sh_a&page=14&num=100&sort=symbol&asc=1",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sh_a&page=15&num=100&sort=symbol&asc=1",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sh_a&page=16&num=100&sort=symbol&asc=1",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sh_a&page=17&num=100&sort=symbol&asc=1",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sh_a&page=18&num=100&sort=symbol&asc=1",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sh_a&page=19&num=100&sort=symbol&asc=1",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sh_a&page=20&num=100&sort=symbol&asc=1",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sh_a&page=21&num=100&sort=symbol&asc=1",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sh_a&page=22&num=100&sort=symbol&asc=1",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sh_a&page=23&num=100&sort=symbol&asc=1",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sh_a&page=24&num=100&sort=symbol&asc=1"
       ]
     },
     "sz_a": {
@@ -179,45 +171,45 @@
         6
       ],
       "source_urls": [
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=1&num=100&sort=symbol&asc=1&node=sz_a",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=2&num=100&sort=symbol&asc=1&node=sz_a",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=3&num=100&sort=symbol&asc=1&node=sz_a",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=4&num=100&sort=symbol&asc=1&node=sz_a",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=5&num=100&sort=symbol&asc=1&node=sz_a",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=6&num=100&sort=symbol&asc=1&node=sz_a",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=7&num=100&sort=symbol&asc=1&node=sz_a",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=8&num=100&sort=symbol&asc=1&node=sz_a",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=9&num=100&sort=symbol&asc=1&node=sz_a",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=10&num=100&sort=symbol&asc=1&node=sz_a",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=11&num=100&sort=symbol&asc=1&node=sz_a",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=12&num=100&sort=symbol&asc=1&node=sz_a",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=13&num=100&sort=symbol&asc=1&node=sz_a",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=14&num=100&sort=symbol&asc=1&node=sz_a",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=15&num=100&sort=symbol&asc=1&node=sz_a",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=16&num=100&sort=symbol&asc=1&node=sz_a",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=17&num=100&sort=symbol&asc=1&node=sz_a",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=18&num=100&sort=symbol&asc=1&node=sz_a",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=19&num=100&sort=symbol&asc=1&node=sz_a",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=20&num=100&sort=symbol&asc=1&node=sz_a",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=21&num=100&sort=symbol&asc=1&node=sz_a",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=22&num=100&sort=symbol&asc=1&node=sz_a",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=23&num=100&sort=symbol&asc=1&node=sz_a",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=24&num=100&sort=symbol&asc=1&node=sz_a",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=25&num=100&sort=symbol&asc=1&node=sz_a",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=26&num=100&sort=symbol&asc=1&node=sz_a",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=27&num=100&sort=symbol&asc=1&node=sz_a",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=28&num=100&sort=symbol&asc=1&node=sz_a",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=29&num=100&sort=symbol&asc=1&node=sz_a",
-        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=30&num=100&sort=symbol&asc=1&node=sz_a"
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=1&num=100&sort=symbol&asc=1",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=2&num=100&sort=symbol&asc=1",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=3&num=100&sort=symbol&asc=1",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=4&num=100&sort=symbol&asc=1",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=5&num=100&sort=symbol&asc=1",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=6&num=100&sort=symbol&asc=1",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=7&num=100&sort=symbol&asc=1",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=8&num=100&sort=symbol&asc=1",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=9&num=100&sort=symbol&asc=1",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=10&num=100&sort=symbol&asc=1",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=11&num=100&sort=symbol&asc=1",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=12&num=100&sort=symbol&asc=1",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=13&num=100&sort=symbol&asc=1",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=14&num=100&sort=symbol&asc=1",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=15&num=100&sort=symbol&asc=1",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=16&num=100&sort=symbol&asc=1",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=17&num=100&sort=symbol&asc=1",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=18&num=100&sort=symbol&asc=1",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=19&num=100&sort=symbol&asc=1",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=20&num=100&sort=symbol&asc=1",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=21&num=100&sort=symbol&asc=1",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=22&num=100&sort=symbol&asc=1",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=23&num=100&sort=symbol&asc=1",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=24&num=100&sort=symbol&asc=1",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=25&num=100&sort=symbol&asc=1",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=26&num=100&sort=symbol&asc=1",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=27&num=100&sort=symbol&asc=1",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=28&num=100&sort=symbol&asc=1",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=29&num=100&sort=symbol&asc=1",
+        "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?node=sz_a&page=30&num=100&sort=symbol&asc=1"
       ]
     }
   },
   "session_halt_audit": {
-    "security_date": "2026-12-08",
+    "security_date": "2026-12-09",
     "source_urls": [
-      "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_CUSTOM_SUSPEND_DATA_INTERFACE&columns=ALL&pageNumber=1&pageSize=500&source=WEB&client=WEB&filter=%28MARKET%3D%22%E5%85%A8%E9%83%A8%22%29%28DATETIME%3D%272026-12-08%27%29"
+      "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_CUSTOM_SUSPEND_DATA_INTERFACE&columns=ALL&pageNumber=1&pageSize=500&source=WEB&client=WEB&filter=%28MARKET%3D%22%E5%85%A8%E9%83%A8%22%29%28DATETIME%3D%272026-12-09%27%29"
     ],
-    "rows": 6,
+    "rows": 5,
     "provider_rows": [
       {
         "SECURITY_CODE": "603778",
@@ -288,30 +280,15 @@
         "TRADE_MARKET_CODE": "069001002005",
         "SECURITY_TYPE_CODE": "058001001",
         "SECUCODE": "000972.SZ"
-      },
-      {
-        "SECURITY_CODE": "920023",
-        "SECURITY_NAME_ABBR": "*ST田野",
-        "SUSPEND_START_TIME": "2026-12-07 09:30:00",
-        "SUSPEND_END_TIME": "2026-12-07 15:00:00",
-        "SUSPEND_EXPIRE": "停牌一天",
-        "SUSPEND_REASON": "刊登重要公告",
-        "TRADE_MARKET": "北京证券交易所",
-        "SUSPEND_START_DATE": "2026-12-07 00:00:00",
-        "PREDICT_RESUME_DATE": "2026-12-08 00:00:00",
-        "TRADE_MARKET_CODE": "069001017",
-        "SECURITY_TYPE_CODE": "058001001",
-        "SECUCODE": "920023.BJ"
       }
     ],
     "whole_session_nontrading_codes": [
       "sh603213",
-      "sh603778",
       "sh688496",
       "sz002717"
     ],
     "complete": true,
-    "forecast_session": "2026-12-09",
+    "forecast_session": "2026-12-10",
     "known_forecast_whole_session_codes": [
       "sh603213",
       "sh688496",
@@ -325,7 +302,7 @@
     "attempts": [
       {
         "source": "Eastmoney first-level industry",
-        "error": "Current level1 industry membership incomplete: [\"Industry/profile access failed: [{'url': 'https://82.push2.eastmoney.com/api/qt/clist/get?pn=4&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1211+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://79.push2.eastmoney.com/api/qt/clist/get?pn=4&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1211+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://push2.eastmoney.com/api/qt/clist/get?pn=4&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1211+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'HTTPError: HTTP Error 502: Bad Gateway'}]\", \"Industry/profile access failed: [{'url': 'https://82.push2.eastmoney.com/api/qt/clist/get?pn=5&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1205+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://79.push2.eastmoney.com/api/qt/clist/get?pn=5&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1205+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://push2.eastmoney.com/api/qt/clist/get?pn=5&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1205+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'HTTPError: HTTP Error 502: Bad Gateway'}]\", \"Industry/profile access failed: [{'url': 'https://82.push2.eastmoney.com/api/qt/clist/get?pn=5&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1216+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://79.push2.eastmoney.com/api/qt/clist/get?pn=5&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1216+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://push2.eastmoney.com/api/qt/clist/get?pn=5&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1216+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'HTTPError: HTTP Error 502: Bad Gateway'}]\"]"
+        "error": "Current level1 industry membership incomplete: [\"Industry/profile access failed: [{'url': 'https://82.push2.eastmoney.com/api/qt/clist/get?pn=2&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1216+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://79.push2.eastmoney.com/api/qt/clist/get?pn=2&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1216+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://push2.eastmoney.com/api/qt/clist/get?pn=2&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1216+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'HTTPError: HTTP Error 502: Bad Gateway'}]\", \"Industry/profile access failed: [{'url': 'https://82.push2.eastmoney.com/api/qt/clist/get?pn=2&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1205+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://79.push2.eastmoney.com/api/qt/clist/get?pn=2&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1205+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://push2.eastmoney.com/api/qt/clist/get?pn=2&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1205+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'HTTPError: HTTP Error 502: Bad Gateway'}]\", \"Industry/profile access failed: [{'url': 'https://82.push2.eastmoney.com/api/qt/clist/get?pn=2&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1211+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'HTTPError: HTTP Error 502: Bad Gateway'}, {'url': 'https://79.push2.eastmoney.com/api/qt/clist/get?pn=2&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1211+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://push2.eastmoney.com/api/qt/clist/get?pn=2&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1211+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'HTTPError: HTTP Error 502: Bad Gateway'}]\"]"
       },
       {
         "source": "Sina industry",
@@ -334,23 +311,23 @@
     ]
   },
   "failed_stage": "industry",
-  "error": "ValueError: All coherent industry sources incomplete: [{\"source\": \"Eastmoney first-level industry\", \"error\": \"Current level1 industry membership incomplete: [\\\"Industry/profile access failed: [{'url': 'https://82.push2.eastmoney.com/api/qt/clist/get?pn=4&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1211+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://79.push2.eastmoney.com/api/qt/clist/get?pn=4&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1211+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://push2.eastmoney.com/api/qt/clist/get?pn=4&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1211+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'HTTPError: HTTP Error 502: Bad Gateway'}]\\\", \\\"Industry/profile access failed: [{'url': 'https://82.push2.eastmoney.com/api/qt/clist/get?pn=5&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1205+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://79.push2.eastmoney.com/api/qt/clist/get?pn=5&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1205+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://push2.eastmoney.com/api/qt/clist/get?pn=5&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1205+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'HTTPError: HTTP Error 502: Bad Gateway'}]\\\", \\\"Industry/profile access failed: [{'url': 'https://82.push2.eastmoney.com/api/qt/clist/get?pn=5&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1216+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://79.push2.eastmoney.com/api/qt/clist/get?pn=5&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1216+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://push2.eastmoney.com/api/qt/clist/get?pn=5&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1216+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'HTTPError: HTTP Error 502: Bad Gateway'}]\\\"]\"}, {\"source\": \"Sina industry\", \"error\": \"Industry map incomplete: 2625 missing; first=['sh600025', 'sh600032', 'sh600071', 'sh600158', 'sh600392', 'sh600661', 'sh600679', 'sh600901', 'sh600903', 'sh600905', 'sh600906', 'sh600908', 'sh600909', 'sh600916', 'sh600918', 'sh600919', 'sh600925', 'sh600926', 'sh600927', 'sh600928']\"}]",
+  "error": "ValueError: All coherent industry sources incomplete: [{\"source\": \"Eastmoney first-level industry\", \"error\": \"Current level1 industry membership incomplete: [\\\"Industry/profile access failed: [{'url': 'https://82.push2.eastmoney.com/api/qt/clist/get?pn=2&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1216+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://79.push2.eastmoney.com/api/qt/clist/get?pn=2&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1216+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://push2.eastmoney.com/api/qt/clist/get?pn=2&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1216+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'HTTPError: HTTP Error 502: Bad Gateway'}]\\\", \\\"Industry/profile access failed: [{'url': 'https://82.push2.eastmoney.com/api/qt/clist/get?pn=2&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1205+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://79.push2.eastmoney.com/api/qt/clist/get?pn=2&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1205+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://push2.eastmoney.com/api/qt/clist/get?pn=2&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1205+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'HTTPError: HTTP Error 502: Bad Gateway'}]\\\", \\\"Industry/profile access failed: [{'url': 'https://82.push2.eastmoney.com/api/qt/clist/get?pn=2&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1211+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'HTTPError: HTTP Error 502: Bad Gateway'}, {'url': 'https://79.push2.eastmoney.com/api/qt/clist/get?pn=2&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1211+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://push2.eastmoney.com/api/qt/clist/get?pn=2&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1211+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'HTTPError: HTTP Error 502: Bad Gateway'}]\\\"]\"}, {\"source\": \"Sina industry\", \"error\": \"Industry map incomplete: 2625 missing; first=['sh600025', 'sh600032', 'sh600071', 'sh600158', 'sh600392', 'sh600661', 'sh600679', 'sh600901', 'sh600903', 'sh600905', 'sh600906', 'sh600908', 'sh600909', 'sh600916', 'sh600918', 'sh600919', 'sh600925', 'sh600926', 'sh600927', 'sh600928']\"}]",
   "formal_top5_allowed": false,
-  "ended_at": "2026-12-09T08:44:43.266891+08:00",
+  "ended_at": "2026-12-09T15:40:52.200828+08:00",
   "retrieval_progress": {
-    "attempted": 15,
-    "succeeded": 15,
+    "attempted": 5030,
+    "succeeded": 5030,
     "failed": 0,
     "consecutive_failures": 0,
     "circuit_open": false,
     "circuit_scope": "per_provider_only",
     "last_error": null,
-    "recorded_at": "2026-12-09T08:44:43.267669+08:00"
+    "recorded_at": "2026-12-09T15:40:52.201658+08:00"
   },
   "cached_history_files": 5030,
-  "workflow_run_id": "48145500261",
-  "workflow_run_attempt": "2",
-  "evidence_artifact_name": "alpha5d-public-evidence-48145500261-2",
-  "source_commit": "5e35e8a3765e2a96afcb0d4a7559bf787cb7d8e5",
-  "persisted_at": "2026-12-09T00:45:08.355776+00:00"
+  "workflow_run_id": "48252985492",
+  "workflow_run_attempt": "1",
+  "evidence_artifact_name": "alpha5d-public-evidence-48252985492-1",
+  "source_commit": "b89f916c3470206eb43e111b68da2d766ee09e9f",
+  "persisted_at": "2026-12-09T07:41:21.690645+00:00"
 }
