@@ -1,0 +1,47 @@
+{
+  "forecast_date": "2026-12-09",
+  "previous_session": "2026-12-08",
+  "sessions": [
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-14",
+    "2026-12-15"
+  ],
+  "cutoff": "2026-12-09T08:50:00+08:00",
+  "clock_checked_at": "2026-12-09T08:50:12+08:00",
+  "run_kind": "scheduled_research",
+  "is_0850_live_prediction": false,
+  "ranking_status": "NO_RANK",
+  "delivery_count": 0,
+  "source_run_id": "20261209T084417",
+  "source_receipt_commit": "933a162afdec20aef426d44e613b9c72c38d4ae7",
+  "pipeline_blob_sha": "f2b4de75383a4978682d0cba2bb36c0e8b2a692d",
+  "failure_stage": "industry",
+  "retry_attempt": 2,
+  "diagnostic_commit": "3c5de9c20712010f17da8a944f4b4052757edda1",
+  "market_score": 82,
+  "weighted_sum": 81.55,
+  "market_components": [
+    70,
+    95,
+    90,
+    80,
+    58
+  ],
+  "weights": [
+    0.2,
+    0.25,
+    0.2,
+    0.25,
+    0.1
+  ],
+  "risk_reference": "60%",
+  "v9_training": "NOT_RUN",
+  "v9_inference": "NOT_RUN",
+  "v8": "NO_RANK",
+  "cohort": "NOT_CREATED",
+  "publication": "NOT_CREATED",
+  "heat": "UNVERIFIED",
+  "private_data_included": false
+}
