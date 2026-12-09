@@ -1,0 +1,114 @@
+{
+  "forecast_date": "2026-12-09",
+  "previous_session": "2026-12-08",
+  "status": "PRE_CUTOFF_DIAGNOSTIC_NOT_PUBLISHED",
+  "observed_at": "2026-12-09T08:49:35+08:00",
+  "run_id": "20261209T084417",
+  "source_commit": "933a162afdec20aef426d44e613b9c72c38d4ae7",
+  "workflow_run_id": 48145500261,
+  "workflow_run_attempt": 2,
+  "artifact_id": 16233809024,
+  "artifact_sha256": "7f5c39cf4119258a5ec7b65cc6e0c9df56a4037528e50a99915d2fca78eda4df",
+  "failure": "industry; BK1211 p4, BK1205 p5, BK1216 p5; disconnected/502; Sina missing 2625 of 5015 required; no input/ranking/review in verified attempt 2 ZIP",
+  "previous_snapshot": {
+    "observed_at": "2026-12-01T23:23:33.101381+08:00",
+    "boards_sha256": "f183f4e5bdcde474f3f0be13deb0aa68f68114a572d72ea8097ba95150d91819",
+    "validity_days": 7,
+    "expired": true
+  },
+  "market": {
+    "raw": 5224,
+    "up": 4882,
+    "down": 306,
+    "flat": 36,
+    "median_pct": 3.409,
+    "amount_cny": 1557138509932,
+    "up5": 1195,
+    "down5": 40,
+    "market_snapshot_frozen_samples": 20,
+    "history_success": 5030,
+    "market_score_components": [
+      70,
+      95,
+      90,
+      80,
+      58
+    ],
+    "weights": [
+      0.2,
+      0.25,
+      0.2,
+      0.25,
+      0.1
+    ],
+    "weighted_sum": 81.55,
+    "rounded_score": 82,
+    "light": "GREEN",
+    "risk_reference": "60%",
+    "confidence": "MEDIUM",
+    "score_basis": [
+      "strong index rebound but turnover slightly down",
+      "93.45% raw advances",
+      "median +3.409%, strong tail expansion",
+      "28 of 31 SW sectors up; military/nonferrous/beauty lead",
+      "US tech rebound but SOX -0.7% and Fed risk"
+    ],
+    "source_urls": [
+      "https://finance.eastmoney.com/a/202612083950165732.html",
+      "https://finance.ifeng.com/c/8ygxw99aA4I",
+      "https://www.reuters.com/business/wall-st-futures-edge-up-ai-firms-recover-fed-focus-2026-12-08/"
+    ],
+    "heat": "UNVERIFIED strict universe and same-scope turnover median"
+  },
+  "v9": "NOT_RUN target features absent; prior model unchanged",
+  "v8": "NO CURRENT RANKING",
+  "diagnostics": {
+    "dec02_technical_D5": {
+      "artifact_id": 15505036414,
+      "artifact_sha256": "dff8458134b09e26ecdca9d3f743df394ada01a09044e4d96764f38419aad201",
+      "eligible": 3696,
+      "raw_price_pairs": 3696,
+      "original_raw_universe": 5223,
+      "original_raw_pairs": 5219,
+      "missing_original_raw": [
+        "sz300663",
+        "sz300366",
+        "sz002717",
+        "sh688121"
+      ],
+      "top5": [
+        "sz002579",
+        "sz300925",
+        "sz300984",
+        "sh688820",
+        "sz000823"
+      ],
+      "returns_pct": [
+        -22.367149758454097,
+        -3.875968992248058,
+        13.539445628997871,
+        4.454061251664454,
+        -17.904290429042902
+      ],
+      "ranks": [
+        3693,
+        2938,
+        89,
+        504,
+        3681
+      ],
+      "mean_pct": -5.230780459816547,
+      "median_pct": -3.875968992248058,
+      "top5_hits_raw": 0,
+      "top20_hits_raw": 0,
+      "momentum20_mean_pct": 4.025934328892986,
+      "formal_total_return": "INCOMPLETE",
+      "formal_cohort": "NOT_FOUND"
+    },
+    "dec08_v9_late_D1_raw_reference_mean_pct": 2.4318867009029077,
+    "dec08_v8_D1_raw_mean_pct": 2.983013855557201,
+    "dec07_v8_D2_raw_mean_pct": -6.618413985669201,
+    "published_after_return": "UNVERIFIED"
+  },
+  "private_data_included": false
+}
