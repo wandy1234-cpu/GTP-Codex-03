@@ -1,8 +1,8 @@
 {
   "adapter_version": "alpha5d-pipeline-1.1.2",
-  "run_id": "20261211T195820",
+  "run_id": "20261211T223018",
   "stage": "evidence_review",
-  "started_at": "2026-12-11T19:58:20.305591+08:00",
+  "started_at": "2026-12-11T22:30:18.143580+08:00",
   "forecast_date": "2026-12-14",
   "previous_session": "2026-12-11",
   "sessions": [
@@ -209,7 +209,7 @@
     "source_urls": [
       "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_CUSTOM_SUSPEND_DATA_INTERFACE&columns=ALL&pageNumber=1&pageSize=500&source=WEB&client=WEB&filter=%28MARKET%3D%22%E5%85%A8%E9%83%A8%22%29%28DATETIME%3D%272026-12-11%27%29"
     ],
-    "rows": 5,
+    "rows": 7,
     "provider_rows": [
       {
         "SECURITY_CODE": "603213",
@@ -238,6 +238,20 @@
         "TRADE_MARKET_CODE": "069001001006",
         "SECURITY_TYPE_CODE": "058001001",
         "SECUCODE": "688496.SH"
+      },
+      {
+        "SECURITY_CODE": "002305",
+        "SECURITY_NAME_ABBR": "*ST南置",
+        "SUSPEND_START_TIME": "2026-12-14 09:30:00",
+        "SUSPEND_END_TIME": "2026-12-14 15:00:00",
+        "SUSPEND_EXPIRE": "停牌一天",
+        "SUSPEND_REASON": "刊登重要公告",
+        "TRADE_MARKET": "深交所风险警示板",
+        "SUSPEND_START_DATE": "2026-12-14 00:00:00",
+        "PREDICT_RESUME_DATE": "2026-12-15 00:00:00",
+        "TRADE_MARKET_CODE": "069001002005",
+        "SECURITY_TYPE_CODE": "058001001",
+        "SECUCODE": "002305.SZ"
       },
       {
         "SECURITY_CODE": "002717",
@@ -280,6 +294,20 @@
         "TRADE_MARKET_CODE": "069001002002",
         "SECURITY_TYPE_CODE": "058001001",
         "SECUCODE": "301611.SZ"
+      },
+      {
+        "SECURITY_CODE": "688130",
+        "SECURITY_NAME_ABBR": "晶华微",
+        "SUSPEND_START_TIME": "2026-12-14 09:30:00",
+        "SUSPEND_END_TIME": "2026-12-14 15:00:00",
+        "SUSPEND_EXPIRE": "停牌一天",
+        "SUSPEND_REASON": "刊登重要公告",
+        "TRADE_MARKET": "上交所科创板",
+        "SUSPEND_START_DATE": "2026-12-14 00:00:00",
+        "PREDICT_RESUME_DATE": "2026-12-15 00:00:00",
+        "TRADE_MARKET_CODE": "069001001006",
+        "SECURITY_TYPE_CODE": "058001001",
+        "SECUCODE": "688130.SH"
       }
     ],
     "whole_session_nontrading_codes": [
@@ -292,40 +320,42 @@
     "forecast_session": "2026-12-14",
     "known_forecast_whole_session_codes": [
       "sh603213",
+      "sh688130",
+      "sz002305",
       "sz002717",
       "sz301611"
     ]
   },
-  "history_success": 5029,
+  "history_success": 5028,
   "history_missing": {},
   "industry_source_audit": {
-    "required_codes": 5016,
+    "required_codes": 5015,
     "attempts": [],
     "classification": "Eastmoney first-level industry",
     "fallback": false,
     "source_url": "https://82.push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90+t%3A2+f%3A%2150&fields=f12%2Cf13%2Cf14",
-    "covered_required_codes": 5016,
+    "covered_required_codes": 5015,
     "membership_count": 5225,
     "snapshot": {
       "route": "verified_recent_snapshot",
       "snapshot_path": "data/alpha5d/industry/2026-12-10-191747-bd02018ca1ac.json",
       "observed_at": "2026-12-10T19:17:47.894817+08:00",
       "boards_sha256": "bd02018ca1acd4ff9cd323bb1db5c516025cc93f720c92c2a09af80b5fa02dd6",
-      "live_error": "Industry/profile access failed: [{'url': 'https://82.push2.eastmoney.com/api/qt/clist/get?pn=3&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90+t%3A2+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://79.push2.eastmoney.com/api/qt/clist/get?pn=3&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90+t%3A2+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://push2.eastmoney.com/api/qt/clist/get?pn=3&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90+t%3A2+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'HTTPError: HTTP Error 502: Bad Gateway'}]"
+      "live_error": "Industry/profile access failed: [{'url': 'https://82.push2.eastmoney.com/api/qt/clist/get?pn=5&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90+t%3A2+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://79.push2.eastmoney.com/api/qt/clist/get?pn=5&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90+t%3A2+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://push2.eastmoney.com/api/qt/clist/get?pn=5&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90+t%3A2+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'HTTPError: HTTP Error 502: Bad Gateway'}]"
     }
   },
   "technical_warmup_codes": [
     "sh688801"
   ],
-  "input_sha256": "9b59da2c7014c0976057d2e8f5cd1f69dbbda4c1cd17143cb9e9b905a417879c",
-  "ranking_path": "data/alpha5d/runs/20261211T195820/ranking.json",
+  "input_sha256": "b6e63f0c27f09589c0d34584d349b644688124f867e87698e61c758d41beee7a",
+  "ranking_path": "data/alpha5d/runs/20261211T223018/ranking.json",
   "ranker_version": "V8.0-bootstrap-1",
   "top5": [
     {
       "symbol": "sh603112",
       "name": "华翔股份",
       "sector": "家用电器",
-      "score": 87.19048928,
+      "score": 87.19040418,
       "features": {
         "r5": 0.37476340694006316,
         "r10": 0.435441370223979,
@@ -348,7 +378,7 @@
       "symbol": "sz000521",
       "name": "长虹美菱",
       "sector": "家用电器",
-      "score": 86.98570643,
+      "score": 86.98556503,
       "features": {
         "r5": 0.3944223107569722,
         "r10": 0.4553014553014554,
@@ -371,7 +401,7 @@
       "symbol": "sz003010",
       "name": "若羽臣",
       "sector": "商贸零售",
-      "score": 86.46659267,
+      "score": 86.4662308,
       "features": {
         "r5": 0.2900562851782367,
         "r10": 0.2506365951255003,
@@ -394,7 +424,7 @@
       "symbol": "sz002568",
       "name": "百润股份",
       "sector": "食品饮料",
-      "score": 86.3417646,
+      "score": 86.34124123,
       "features": {
         "r5": 0.1680232558139536,
         "r10": 0.2385943279901357,
@@ -417,7 +447,7 @@
       "symbol": "sh600315",
       "name": "上海家化",
       "sector": "美容护理",
-      "score": 86.03695425,
+      "score": 86.03592503,
       "features": {
         "r5": 0.1620795107033639,
         "r10": 0.17647058823529416,
@@ -439,36 +469,28 @@
   ],
   "errors": [],
   "publication_state": "AWAITING_EVIDENCE_REVIEW",
-  "review_path": "data/alpha5d/runs/20261211T195820/review.json",
-  "generated_at": "2026-12-11T20:05:28.041911+08:00",
+  "review_path": "data/alpha5d/runs/20261211T223018/review.json",
+  "generated_at": "2026-12-11T22:32:28.463640+08:00",
   "provider_route_health": {
     "eastmoney_daily": {
-      "attempted": 179,
-      "succeeded": 161,
-      "failed": 18,
-      "data_errors": 0,
-      "consecutive_failures": 17,
-      "circuit_open": true
-    },
-    "sina_klc2": {
-      "attempted": 4868,
-      "succeeded": 4868,
+      "attempted": 13,
+      "succeeded": 13,
       "failed": 0,
       "data_errors": 0,
       "consecutive_failures": 0,
       "circuit_open": false
     },
     "sample_eastmoney_daily": {
-      "attempted": 15,
-      "succeeded": 0,
-      "failed": 15,
+      "attempted": 20,
+      "succeeded": 17,
+      "failed": 3,
       "data_errors": 0,
-      "consecutive_failures": 15,
-      "circuit_open": true
+      "consecutive_failures": 0,
+      "circuit_open": false
     },
     "sample_sina_klc2": {
-      "attempted": 20,
-      "succeeded": 20,
+      "attempted": 3,
+      "succeeded": 3,
       "failed": 0,
       "data_errors": 0,
       "consecutive_failures": 0,
@@ -479,21 +501,21 @@
   "verified_sample_count": 20,
   "is_0850_live_prediction": null,
   "formal_top5_allowed": false,
-  "ended_at": "2026-12-11T20:06:36.451246+08:00",
+  "ended_at": "2026-12-11T22:32:58.686387+08:00",
   "retrieval_progress": {
-    "attempted": 5029,
-    "succeeded": 5029,
+    "attempted": 13,
+    "succeeded": 13,
     "failed": 0,
     "consecutive_failures": 0,
     "circuit_open": false,
     "circuit_scope": "per_provider_only",
     "last_error": null,
-    "recorded_at": "2026-12-11T20:06:36.690635+08:00"
+    "recorded_at": "2026-12-11T22:32:58.843972+08:00"
   },
   "cached_history_files": 5029,
-  "workflow_run_id": "48777867459",
+  "workflow_run_id": "48802797246",
   "workflow_run_attempt": "1",
-  "evidence_artifact_name": "alpha5d-public-evidence-48777867459-1",
-  "source_commit": "575efeb3f38ec050047264e813a120b0f84235d2",
-  "persisted_at": "2026-12-11T12:07:12.278393+00:00"
+  "evidence_artifact_name": "alpha5d-public-evidence-48802797246-1",
+  "source_commit": "403dcb9066ecc8fe07a8b483a25ff381d097e2a2",
+  "persisted_at": "2026-12-11T14:33:27.849582+00:00"
 }
