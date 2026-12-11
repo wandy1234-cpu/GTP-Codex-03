@@ -1,0 +1,131 @@
+{
+  "forecast_date": "2026-12-11",
+  "previous_session": "2026-12-10",
+  "sessions": [
+    "2026-12-11",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17"
+  ],
+  "run_kind": "prefreeze",
+  "is_0850_live_prediction": false,
+  "generated_at": "2026-12-11T08:43:07.740106+08:00",
+  "input_sha256": "facbf28e816d35f30944d8327ae7ca9651fa7793382d1972fa0403f0fcf03d50",
+  "model_sha256": "259f2c30da014f0406ac139fe7419d498f02dcb421567c25cac22961a0ec818b",
+  "source_archive_commit": "9d4c136eace51dc7fbd966b49f7d65d9749ad4dc",
+  "artifact_id": 16472058365,
+  "artifact_sha256": "12a45a36fbaaabadca52950b88857351a03838400bcadf34fd651bb4a253e87e",
+  "status": "INFERRED_WITH_ARCHIVED_MODEL_NO_RETRAINING",
+  "retrained": false,
+  "eligible_count": 3642,
+  "eligible_codes_sha256": "8a79537e13fb315b8e2930c8ab111ce5c0c55a40634e866d58f6cc153f8bb211",
+  "full_ranking_sha256": "5368d27d9c0a705b6e92cedc09d6b57b0cc098a31d94b8b7260453ba8579848d",
+  "inference_features_sha256": "316d7fa07300d855e0d23e9f107ce527248d45441cd36abf7fc3d7fa4346ec55",
+  "evidence_zip_sha256": "cacb8b620110e400ccd0ac7c33b08c20e628b803cc8b9832c08f42356ce2c6b8",
+  "replay_max_error": 0,
+  "full_archive_status": "LOCAL_VERIFIED_REMOTE_FILE_TRANSFER_BLOCKED",
+  "validation_status": "EXPERIMENTAL_NOT_VALIDATED",
+  "top5": [
+    {
+      "rank": 1,
+      "symbol": "sh603370",
+      "name": "华新精科",
+      "reference_raw_close": 27.48,
+      "score": 1.0001983177558391,
+      "v8_rank": 186
+    },
+    {
+      "rank": 2,
+      "symbol": "sz000721",
+      "name": "西安饮食",
+      "reference_raw_close": 8.31,
+      "score": 0.965785278609932,
+      "v8_rank": 1
+    },
+    {
+      "rank": 3,
+      "symbol": "sz300859",
+      "name": "西域旅游",
+      "reference_raw_close": 24.53,
+      "score": 0.9223718890506573,
+      "v8_rank": 17
+    },
+    {
+      "rank": 4,
+      "symbol": "sh600983",
+      "name": "惠而浦",
+      "reference_raw_close": 10.11,
+      "score": 0.8577689283099199,
+      "v8_rank": 6
+    },
+    {
+      "rank": 5,
+      "symbol": "sz000978",
+      "name": "桂林旅游",
+      "reference_raw_close": 6.79,
+      "score": 0.8270112713861345,
+      "v8_rank": 136
+    }
+  ],
+  "risk_review": {
+    "prices_verified": 5,
+    "price_sources": [
+      "https://data.cfi.cn/quote177954_603370.html",
+      "https://quote.cfi.cn/quote285_000721.html",
+      "https://quote.cfi.cn/300859.html",
+      "https://quoteimg.cfi.cn/603370.html",
+      "https://quote.cfi.cn/same_hy/471/000978.html"
+    ],
+    "targeted_not_exhaustive": true,
+    "announcement_sources": [
+      "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12750157&stockid=603370",
+      "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12753236&stockid=603370",
+      "https://www.thepaper.cn/newsDetail_forward_34667505"
+    ],
+    "note": "December 11 abnormal volatility filing first-release exact timestamp unverified; not injected into model."
+  },
+  "market": {
+    "score": 65,
+    "components": [
+      65,
+      84,
+      70,
+      65,
+      10
+    ],
+    "weights": [
+      0.2,
+      0.25,
+      0.2,
+      0.25,
+      0.1
+    ],
+    "weighted_sum": 65.25,
+    "raw_count": 5224,
+    "up": 4361,
+    "down": 747,
+    "flat": 116,
+    "median_pct": 1.3065,
+    "amount_cny": 1666065741701,
+    "heat": "UNVERIFIED"
+  },
+  "refit": "NOT_COMPLETED historical preparation exceeded tool execution budget; seven verified prepared files including target; archived checkpoint used",
+  "d5_dec4_price_only": {
+    "eligible": 3646,
+    "covered": 3646,
+    "mean": -0.008438856747706659,
+    "median": -0.023264831329972813,
+    "top5": 0,
+    "top20": 0,
+    "momentum20_mean": 0.09110892342383292,
+    "total_return": "INCOMPLETE"
+  },
+  "prior_v9_dec8_d3": {
+    "mean": 0.06483526648309516,
+    "median": 0.05009451795841202,
+    "comparison_v8_mean": 0.06257589624968087,
+    "late_research": true
+  },
+  "private_holdings_in_public": false
+}
