@@ -1,0 +1,84 @@
+{
+  "verified_at": "2026-12-15T09:16:28.833506+08:00",
+  "training_rows": 59699,
+  "pending": [
+    {
+      "date": "2026-12-09",
+      "d5": "2026-12-15",
+      "rows": 3660,
+      "feature_sha256": "ae9e92cb85d114abf3d076f7dbcd8ea0ddfeae7cb058be0a521b7e9c2566fc84",
+      "verified": true
+    },
+    {
+      "date": "2026-12-11",
+      "d5": "2026-12-17",
+      "rows": 3642,
+      "feature_sha256": "b12d708b4d8f15ebf7246740bef6512b53826666a1153e5f3608d838b758c0c7",
+      "verified": true
+    },
+    {
+      "date": "2026-12-14",
+      "d5": "2026-12-18",
+      "rows": 3638,
+      "feature_sha256": "53cada581ee87c9a6186e5c05902db94f0801fa51272ed95ee53e97b9969d065",
+      "verified": true
+    },
+    {
+      "date": "2026-12-15",
+      "d5": "2026-12-21",
+      "rows": 3641,
+      "feature_sha256": "f97b83fbad2b0f7382c8b7ff5b33fbb969954bee0476f3538441870c0642a087",
+      "verified": true
+    }
+  ],
+  "readback_replay": [
+    {
+      "status": "PASS",
+      "forecast_date": "2026-12-11",
+      "replayed_at": "2026-12-15T09:10:20.588512+08:00",
+      "rows": 3642,
+      "immutable_feature_csv_sha256_matches": true,
+      "original_input_sha256_matches": true,
+      "original_model_sha256_matches": true,
+      "original_top5_matches": true,
+      "reloaded_max_abs_score_diff": 0.0,
+      "reloaded_order_equal": true,
+      "score_table_sha256": "af734c7934828802d514ce51650056215d1b5745d3620c79ff529f54aeee7e44",
+      "is_0850_live_prediction": false,
+      "formal_top5_allowed": false,
+      "retrained": false
+    },
+    {
+      "status": "PASS",
+      "forecast_date": "2026-12-14",
+      "replayed_at": "2026-12-15T09:10:10.087783+08:00",
+      "rows": 3638,
+      "immutable_feature_csv_sha256_matches": true,
+      "original_input_sha256_matches": true,
+      "original_model_sha256_matches": true,
+      "original_top5_matches": true,
+      "reloaded_max_abs_score_diff": 0.0,
+      "reloaded_order_equal": true,
+      "score_table_sha256": "5fdaa6b9535cbddbf6d252f68de775b8d0b30954d782a968875df51a2d1d7ed7",
+      "is_0850_live_prediction": false,
+      "formal_top5_allowed": false,
+      "retrained": false
+    },
+    {
+      "status": "PASS",
+      "forecast_date": "2026-12-15",
+      "replayed_at": "2026-12-15T09:09:59.264045+08:00",
+      "rows": 3641,
+      "immutable_feature_csv_sha256_matches": true,
+      "original_input_sha256_matches": true,
+      "original_model_sha256_matches": true,
+      "original_top5_matches": true,
+      "reloaded_max_abs_score_diff": 0.0,
+      "reloaded_order_equal": true,
+      "score_table_sha256": "677fd61e9f83d59eabca257758ba9eb2d6a9810de1458950d9822e66397c4d78",
+      "is_0850_live_prediction": false,
+      "formal_top5_allowed": false,
+      "retrained": false
+    }
+  ]
+}

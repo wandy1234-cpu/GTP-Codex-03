@@ -1,0 +1,76 @@
+name: V9 verified precomputation
+on:
+  workflow_run:
+    workflows: ['Alpha5d public data and ranking']
+    branches: [main]
+    types: [completed]
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/alpha5d-v9.yml'
+      - 'research/alpha5d_v9/runner_v3/**'
+permissions:
+  actions: read
+  contents: read
+concurrency:
+  group: v9-research-${{ github.event.workflow_run.id || github.run_id }}
+  cancel-in-progress: false
+jobs:
+  verify-seed:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test controls and reproduce the archived model from all rows
+        env:
+          ROOT: research/alpha5d_v9/runner_v3
+        run: |
+          set -euo pipefail
+          python -m pip install -r "$ROOT/requirements.txt"
+          python -m unittest discover -s "$ROOT" -p 'test_*.py' -v
+          python "$ROOT/verify_remote.py" data/alpha5d/research/v9/runs/20261215-repair
+  prepare:
+    if: >-
+      github.event_name == 'workflow_run' &&
+      github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.head_repository.full_name == github.repository &&
+      github.event.workflow_run.head_branch == 'main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    concurrency:
+      group: alpha5d-v9-public-archive
+      cancel-in-progress: false
+    permissions:
+      actions: read
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test runner and verify gates
+        run: |
+          set -euo pipefail
+          dir=research/alpha5d_v9/runner_v3
+          python -m pip install -r "$dir/requirements.txt"
+          python -m unittest discover -s "$dir" -p 'test_*.py' -v
+      - name: Store the candidate and verify every remote blob without formal publication
+        env:
+          UPSTREAM_ID: ${{ github.event.workflow_run.id }}
+          UPSTREAM_ATTEMPT: ${{ github.event.workflow_run.run_attempt }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          python research/alpha5d_v9/runner_v3/prepare_candidate.py \
+            --work "$RUNNER_TEMP/v9-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT" \
+            --run "$UPSTREAM_ID" --attempt "$UPSTREAM_ATTEMPT" --publish

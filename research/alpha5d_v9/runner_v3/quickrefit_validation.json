@@ -1,0 +1,114 @@
+{
+  "status": "PASS",
+  "verified_at": "2026-12-15T09:15:52.491997+08:00",
+  "source_sha256": "e2f52d78cd97826d1d39fad4895d4985e24efc54b5e6b5785f45ba617e52c504",
+  "unit_tests": 11,
+  "protocol": "Replay four sequential increments. Initial 45062 rows extracted from the verified full matrix and reconstructed byte-identically against December 8. All tests retrospective. No published predictions.",
+  "seed_sha256": "2aea0db590d5a59556a3f93f06ba492dccd197d0e5644e1b7d7e3ae01f7fab13",
+  "steps": [
+    {
+      "forecast_date": "2026-12-09",
+      "started_at": "2026-12-15T09:14:24.921846+08:00",
+      "completed_at": "2026-12-15T09:14:43.370201+08:00",
+      "created_at": "2026-12-15T09:14:43.338078+08:00",
+      "input_sha256": "20ca67a3ff93c7595bbd5a23bc2d40e999c21759296a77ae807764b41069171e",
+      "new_train_rows": 3695,
+      "new_train_dates": [
+        "2026-12-02"
+      ],
+      "train_rows": 48757,
+      "inference_rows": 3660,
+      "training_rows_sha256": "13c5844f04024d687b585ab083e3637627ab29170dffbbc8a26db3f15c4be098",
+      "inference_features_sha256": "4061c55a3a43aead0b5f92313aef3e6f7374198770702cc89ec7235b73fd10f7",
+      "model_sha256": "d221d8d4941af6028a9d853142c4f6b4b92214e8478559dd20e0f99a9ec77c85",
+      "run_kind": "late_research",
+      "is_0850_live_prediction": false,
+      "source_sha256": "e2f52d78cd97826d1d39fad4895d4985e24efc54b5e6b5785f45ba617e52c504"
+    },
+    {
+      "forecast_date": "2026-12-11",
+      "started_at": "2026-12-15T09:14:45.232759+08:00",
+      "completed_at": "2026-12-15T09:15:02.535688+08:00",
+      "created_at": "2026-12-15T09:15:02.506669+08:00",
+      "input_sha256": "facbf28e816d35f30944d8327ae7ca9651fa7793382d1972fa0403f0fcf03d50",
+      "new_train_rows": 3644,
+      "new_train_dates": [
+        "2026-12-04"
+      ],
+      "train_rows": 52401,
+      "inference_rows": 3642,
+      "training_rows_sha256": "7faa2cad79f712a83cac27de2b633c11e0ae5d4747600e513045a505b84cc59b",
+      "inference_features_sha256": "316d7fa07300d855e0d23e9f107ce527248d45441cd36abf7fc3d7fa4346ec55",
+      "model_sha256": "544b27272419225ea1779b098e8a7a716c4539d64031547ee214411ee21146c1",
+      "run_kind": "late_research",
+      "is_0850_live_prediction": false,
+      "source_sha256": "e2f52d78cd97826d1d39fad4895d4985e24efc54b5e6b5785f45ba617e52c504"
+    },
+    {
+      "forecast_date": "2026-12-14",
+      "started_at": "2026-12-15T09:15:04.218238+08:00",
+      "completed_at": "2026-12-15T09:15:21.621048+08:00",
+      "created_at": "2026-12-15T09:15:21.591466+08:00",
+      "input_sha256": "b6e63f0c27f09589c0d34584d349b644688124f867e87698e61c758d41beee7a",
+      "new_train_rows": 3646,
+      "new_train_dates": [
+        "2026-12-07"
+      ],
+      "train_rows": 56047,
+      "inference_rows": 3638,
+      "training_rows_sha256": "97709e7ff251981010e29df733bbb263c49a6098483e2da392dbab5616c0dbdb",
+      "inference_features_sha256": "16f11796d0903cb11f8f6673b17ada1975dfd89e5f5d6cbac23a5cbf67f00167",
+      "model_sha256": "8eb3fc36e1cc3f3d295cbe6f9c2f6d59c03610762483e25d98109d1b2a8fd596",
+      "run_kind": "late_research",
+      "is_0850_live_prediction": false,
+      "source_sha256": "e2f52d78cd97826d1d39fad4895d4985e24efc54b5e6b5785f45ba617e52c504"
+    },
+    {
+      "forecast_date": "2026-12-15",
+      "started_at": "2026-12-15T09:15:23.359471+08:00",
+      "completed_at": "2026-12-15T09:15:40.891884+08:00",
+      "created_at": "2026-12-15T09:15:40.859275+08:00",
+      "input_sha256": "c20290ea0a3aeaeb8f42e4474c1054849dc973dcf9abd5d8dbd73059681827e7",
+      "new_train_rows": 3652,
+      "new_train_dates": [
+        "2026-12-08"
+      ],
+      "train_rows": 59699,
+      "inference_rows": 3641,
+      "training_rows_sha256": "0ddede90c1a725f99c6d8b29f8e036bf2cbaa9fb2ad73424b780bb2f60891d1f",
+      "inference_features_sha256": "6f12664f6f7cd91ee1cdcbccaad87c98d9fb1d3de362eececc472ad544d59cea",
+      "model_sha256": "5bae0738fa045d1616f0f86a6c27588f3d3c672f8c5eef4d6fb86632bc689e8f",
+      "run_kind": "late_research",
+      "is_0850_live_prediction": false,
+      "source_sha256": "e2f52d78cd97826d1d39fad4895d4985e24efc54b5e6b5785f45ba617e52c504"
+    }
+  ],
+  "compared_reference_fields": [
+    "train_dates",
+    "train_rows",
+    "train_group_sizes",
+    "train_latest_d5",
+    "train_latest_label_observed_at",
+    "missing_training_labels_by_date",
+    "missing_training_labels_total",
+    "model_sha256",
+    "inference_features_sha256",
+    "training_rows_sha256",
+    "parameters_sha256",
+    "features_sha256",
+    "input_sha256"
+  ],
+  "matches_full_refit_model_bytes": true,
+  "matches_full_training_gzip": true,
+  "matches_full_inference_csv": true,
+  "full_ranking_all_row_data_equal": true,
+  "full_ranking_max_abs_score_diff": 0,
+  "original_timestamps_preserved_in_reference": true,
+  "no_new_labels_fixture": {
+    "type": "Synthetic branch test using the Dec 9 artifact with Dec 2 features omitted from the seed; excluded from all research.",
+    "result": "INFERRED_WITH_ARCHIVED_MODEL_NO_RETRAINING",
+    "rows": 3660,
+    "new_train_rows": 0,
+    "weights_unchanged": true
+  }
+}
