@@ -35,6 +35,10 @@ jobs:
           python -m pip install -r "$ROOT/requirements.txt"
           python -m unittest discover -s "$ROOT" -p 'test_*.py' -v
           python "$ROOT/verify_remote.py" data/alpha5d/research/v9/runs/20261215-repair
+      - name: Read back actual GitHub blobs and recheck the upstream evidence ZIP
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python research/alpha5d_v9/runner_v3/check_transport.py
   prepare:
     if: >-
       github.event_name == 'workflow_run' &&
