@@ -1,0 +1,105 @@
+{
+  "status": "PASS",
+  "forecast_date": "2026-12-11",
+  "replayed_at": "2026-12-15T09:10:20.588512+08:00",
+  "rows": 3642,
+  "immutable_feature_csv_sha256_matches": true,
+  "original_input_sha256_matches": true,
+  "original_model_sha256_matches": true,
+  "original_top5_matches": true,
+  "reloaded_max_abs_score_diff": 0.0,
+  "reloaded_order_equal": true,
+  "score_table_sha256": "af734c7934828802d514ce51650056215d1b5745d3620c79ff529f54aeee7e44",
+  "is_0850_live_prediction": false,
+  "formal_top5_allowed": false,
+  "retrained": false,
+  "recovery_kind": "DETERMINISTIC_RECONSTRUCTION_FROM_VERIFIED_FEATURES",
+  "repository": "wandy1234-cpu/GTP-Codex-03",
+  "source_record_commit": "575efeb3f38ec050047264e813a120b0f84235d2",
+  "source_record_path": "data/alpha5d/research/v9/publications/2026-12-11-v9-0850-partial.json",
+  "source_runner_commit": "4bc460472415dbec60b9d7b1df8b65a9faef7415",
+  "original_prediction_timestamp": "2026-12-11T08:43:07.740106+08:00",
+  "original_ranking_sha256": "5368d27d9c0a705b6e92cedc09d6b57b0cc098a31d94b8b7260453ba8579848d",
+  "original_zip_sha256": "cacb8b620110e400ccd0ac7c33b08c20e628b803cc8b9832c08f42356ce2c6b8",
+  "original_ranking_file_recovered": false,
+  "original_zip_recovered": false,
+  "inference_features_sha256": "316d7fa07300d855e0d23e9f107ce527248d45441cd36abf7fc3d7fa4346ec55",
+  "reconstructed_ranking_sha256": "f7a5e34552489d77822d17bba0ce3d269c35381cc351044a43d6be7559a226c5",
+  "explanation": "Original feature CSV digest verified. All scores independently recomputed. The reissued ranking file uses real replay timestamps and a distinct digest. Original timestamped ZIP and original ranking bytes were unavailable. This adds no forecast or formal 08:50 record.",
+  "verification": "Extract to a new directory. Install requirements.txt on Python 3.12 and run python verify_recovery.py.",
+  "file": "replay.zip",
+  "bytes": 942640,
+  "sha256": "56b760066b19a2080dd115ee7a952b12d37dd47dc6c2ccb5e2be906041f4183c",
+  "members": [
+    {
+      "path": "alpha5d_v9_research.py",
+      "bytes": 26097,
+      "sha256": "705511499bc15cd7222c325a851d265f392e3005ffcfab639bc1514dac3cfcc5"
+    },
+    {
+      "path": "artifact_manifest.json",
+      "bytes": 193,
+      "sha256": "55a0c07d5ce7c4474b3293720d8355892296f4b7baf77fb5702a31c2ccf43b99"
+    },
+    {
+      "path": "features.json",
+      "bytes": 427,
+      "sha256": "90fc2929a15c62f17fa67b06a8de83836994ca7d00cdb343aab9919c4dc503b6"
+    },
+    {
+      "path": "full_ranking.json",
+      "bytes": 951287,
+      "sha256": "f7a5e34552489d77822d17bba0ce3d269c35381cc351044a43d6be7559a226c5"
+    },
+    {
+      "path": "infer_v9.py",
+      "bytes": 7621,
+      "sha256": "b0edbd848c9edcc1da4cde9ccca55b488b3499387a1fcf523859d1b97d912bd7"
+    },
+    {
+      "path": "inference_features.csv",
+      "bytes": 1959550,
+      "sha256": "316d7fa07300d855e0d23e9f107ce527248d45441cd36abf7fc3d7fa4346ec55"
+    },
+    {
+      "path": "inference_receipt.json",
+      "bytes": 3569,
+      "sha256": "64ca681002fcc871f11a4ce0dc83826e5cedf02d276410778a7f563d7cd65f0e"
+    },
+    {
+      "path": "model.txt",
+      "bytes": 111362,
+      "sha256": "259f2c30da014f0406ac139fe7419d498f02dcb421567c25cac22961a0ec818b"
+    },
+    {
+      "path": "original_record.json",
+      "bytes": 66401,
+      "sha256": "f2562ac6fe82f3c6c3841b6f554cac3f300212f8552cee32f35d32e51a9979ed"
+    },
+    {
+      "path": "recovery_verification.json",
+      "bytes": 1850,
+      "sha256": "0c81bea5c75fa76cc4c7e2f51183f78f570df37ddd0d6e1167e32b9501b64cae"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 63,
+      "sha256": "fc59efb1f6fa971f0f5a4b62df396d37216bb839bf0c7c707778cc51df93d555"
+    },
+    {
+      "path": "source_metadata.json",
+      "bytes": 59333,
+      "sha256": "63303e06d84d21acec2b21b8be7702cb05acdd58da367cf174671e6b5a513f76"
+    },
+    {
+      "path": "training_receipt.json",
+      "bytes": 6331,
+      "sha256": "337b1a3c1c1124dc585977166871987cddb42d437c484ac56411c73a1e885a41"
+    },
+    {
+      "path": "verify_recovery.py",
+      "bytes": 4353,
+      "sha256": "6ed090ceb9e6a66dad2e5153a1cac7148c3042f30ffca141a62d4190e1815b3e"
+    }
+  ]
+}

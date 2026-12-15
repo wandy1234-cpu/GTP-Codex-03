@@ -1,0 +1,337 @@
+{
+  "status": "PASS",
+  "verified_at": "2026-12-15T09:12:25.635406+08:00",
+  "method": "Independent LightGBM fits from round-trip serialized matrix. Same-vintage D0 and D5 checked against hash-pinned prepared price panels. No original runner imported. Not independent validation of alpha or certified total returns.",
+  "script_sha256": "1aa6a001493da143888ead9235bf31e6923a66e30bfde1f30ecd9391dc85f987",
+  "lightgbm_version": "4.6.0",
+  "receipt_sha256": "747702c967595edef8875654e8b6ab581566515d8619a14c1f8dc2eae8b6b7ee",
+  "baseline_receipt_sha256": "337b1a3c1c1124dc585977166871987cddb42d437c484ac56411c73a1e885a41",
+  "source_sha256_unchanged": "705511499bc15cd7222c325a851d265f392e3005ffcfab639bc1514dac3cfcc5",
+  "parameters_sha256_unchanged": "d9480deaaf29055e32147bf72a6d304dfd72a60c6dd41cc98c67ac953c00f643",
+  "features_sha256_unchanged": "c2425b073127b8ac5496473b330509a0958de1788ba9feb99ddc79f0bff8eb7a",
+  "manifest_sha256": "6950424fca2c83f6e0cd65b4bb7a3067a1660dc4778b8c8cce39d55ac21e45d6",
+  "input_selection_audit_sha256": "a761d63b8fe85fe724b5e3aad9ac5daa8a99fa8dc192628678739ac75c9a059e",
+  "input_panels_checked": 24,
+  "eligible_snapshots": 89609,
+  "feature_count": 28,
+  "baseline_recreated_model_sha256": "259f2c30da014f0406ac139fe7419d498f02dcb421567c25cac22961a0ec818b",
+  "new_recreated_model_sha256": "5bae0738fa045d1616f0f86a6c27588f3d3c672f8c5eef4d6fb86632bc689e8f",
+  "each_fit_byte_identical_to_own_saved_model": true,
+  "weights_changed": true,
+  "previous_training_rows": 45062,
+  "previous_training_dates": 12,
+  "training_dates": 16,
+  "training_rows": 59699,
+  "training_rows_sha256": "0ddede90c1a725f99c6d8b29f8e036bf2cbaa9fb2ad73424b780bb2f60891d1f",
+  "new_rows": 14637,
+  "new_dates": [
+    "2026-12-02",
+    "2026-12-04",
+    "2026-12-07",
+    "2026-12-08"
+  ],
+  "new_missing": 8,
+  "missing_total": 37,
+  "checked_d0_d5_pairs": 59699,
+  "label_or_grade_mismatches": 0,
+  "feature_value_mismatches": 0,
+  "time_violations": 0,
+  "forecast_date": "2026-12-15",
+  "input_cutoff": "2026-12-15T08:50:00+08:00",
+  "input_sha256": "c20290ea0a3aeaeb8f42e4474c1054849dc973dcf9abd5d8dbd73059681827e7",
+  "ranking_rows": 3641,
+  "reloaded_score_max_abs_diff": 0.0,
+  "saved_score_max_abs_diff": 0.0,
+  "order_mismatches": 0,
+  "full_ranking_sha256": "9c8035e1e6b58453d1fda219a9332766f868435f8f916204b66ef34596a4bd00",
+  "top5_symbols": [
+    "sh603915",
+    "sh603191",
+    "sh600223",
+    "sz001201",
+    "sh600797"
+  ],
+  "is_0850_live_prediction": false,
+  "formal_total_return_status": "INCOMPLETE",
+  "cohorts": [
+    {
+      "day": "2026-11-10",
+      "d0": "2026-11-09",
+      "d5": "2026-11-16",
+      "source_key": "20261110",
+      "label_vintage_key": "20261117",
+      "last_available_including_artifact": "2026-11-16T17:28:06+00:00",
+      "eligible": 3859,
+      "verified_pairs": 3857,
+      "missing": [
+        "sh600185",
+        "sz000635"
+      ],
+      "newly_matured": false
+    },
+    {
+      "day": "2026-11-13",
+      "d0": "2026-11-12",
+      "d5": "2026-11-19",
+      "source_key": "20261113",
+      "label_vintage_key": "20261120",
+      "last_available_including_artifact": "2026-11-19T16:47:03+00:00",
+      "eligible": 3807,
+      "verified_pairs": 3806,
+      "missing": [
+        "sh600567"
+      ],
+      "newly_matured": false
+    },
+    {
+      "day": "2026-11-16",
+      "d0": "2026-11-13",
+      "d5": "2026-11-20",
+      "source_key": "20261116",
+      "label_vintage_key": "20261123",
+      "last_available_including_artifact": "2026-11-23T01:25:09+00:00",
+      "eligible": 3798,
+      "verified_pairs": 3795,
+      "missing": [
+        "sh600567",
+        "sh603580",
+        "sz000892"
+      ],
+      "newly_matured": false
+    },
+    {
+      "day": "2026-11-17",
+      "d0": "2026-11-16",
+      "d5": "2026-11-23",
+      "source_key": "20261117",
+      "label_vintage_key": "20261124",
+      "last_available_including_artifact": "2026-11-23T19:29:05+00:00",
+      "eligible": 3780,
+      "verified_pairs": 3777,
+      "missing": [
+        "sh600567",
+        "sh603580",
+        "sz000892"
+      ],
+      "newly_matured": false
+    },
+    {
+      "day": "2026-11-18",
+      "d0": "2026-11-17",
+      "d5": "2026-11-24",
+      "source_key": "20261118",
+      "label_vintage_key": "20261125",
+      "last_available_including_artifact": "2026-11-24T19:05:57+00:00",
+      "eligible": 3774,
+      "verified_pairs": 3771,
+      "missing": [
+        "sh600567",
+        "sz000892",
+        "sz300670"
+      ],
+      "newly_matured": false
+    },
+    {
+      "day": "2026-11-19",
+      "d0": "2026-11-18",
+      "d5": "2026-11-25",
+      "source_key": "20261119",
+      "label_vintage_key": "20261127",
+      "last_available_including_artifact": "2026-11-26T17:55:22+00:00",
+      "eligible": 3758,
+      "verified_pairs": 3756,
+      "missing": [
+        "sz000892",
+        "sz300670"
+      ],
+      "newly_matured": false
+    },
+    {
+      "day": "2026-11-20",
+      "d0": "2026-11-19",
+      "d5": "2026-11-26",
+      "source_key": "20261120",
+      "label_vintage_key": "20261127",
+      "last_available_including_artifact": "2026-11-26T17:55:22+00:00",
+      "eligible": 3749,
+      "verified_pairs": 3747,
+      "missing": [
+        "sz000892",
+        "sz300670"
+      ],
+      "newly_matured": false
+    },
+    {
+      "day": "2026-11-24",
+      "d0": "2026-11-23",
+      "d5": "2026-11-30",
+      "source_key": "20261124",
+      "label_vintage_key": "20261201",
+      "last_available_including_artifact": "2026-11-30T20:31:31+00:00",
+      "eligible": 3738,
+      "verified_pairs": 3734,
+      "missing": [
+        "sh603030",
+        "sh688059",
+        "sz300663",
+        "sz300670"
+      ],
+      "newly_matured": false
+    },
+    {
+      "day": "2026-11-25",
+      "d0": "2026-11-24",
+      "d5": "2026-12-01",
+      "source_key": "20261125",
+      "label_vintage_key": "20261202",
+      "last_available_including_artifact": "2026-12-01T15:24:37+00:00",
+      "eligible": 3732,
+      "verified_pairs": 3729,
+      "missing": [
+        "sh603030",
+        "sh688059",
+        "sz300663"
+      ],
+      "newly_matured": false
+    },
+    {
+      "day": "2026-11-27",
+      "d0": "2026-11-26",
+      "d5": "2026-12-03",
+      "source_key": "20261127",
+      "label_vintage_key": "20261204",
+      "last_available_including_artifact": "2026-12-03T22:04:50+00:00",
+      "eligible": 3698,
+      "verified_pairs": 3695,
+      "missing": [
+        "sh603030",
+        "sh688059",
+        "sz300663"
+      ],
+      "newly_matured": false
+    },
+    {
+      "day": "2026-11-30",
+      "d0": "2026-11-27",
+      "d5": "2026-12-04",
+      "source_key": "20261130",
+      "label_vintage_key": "20261205",
+      "last_available_including_artifact": "2026-12-04T16:34:30+00:00",
+      "eligible": 3698,
+      "verified_pairs": 3696,
+      "missing": [
+        "sh688059",
+        "sz300663"
+      ],
+      "newly_matured": false
+    },
+    {
+      "day": "2026-12-01",
+      "d0": "2026-11-30",
+      "d5": "2026-12-07",
+      "source_key": "20261201",
+      "label_vintage_key": "20261208",
+      "last_available_including_artifact": "2026-12-07T21:02:07+00:00",
+      "eligible": 3700,
+      "verified_pairs": 3699,
+      "missing": [
+        "sh603778"
+      ],
+      "newly_matured": false
+    },
+    {
+      "day": "2026-12-02",
+      "d0": "2026-12-01",
+      "d5": "2026-12-08",
+      "source_key": "20261202",
+      "label_vintage_key": "20261209",
+      "last_available_including_artifact": "2026-12-08T10:40:12+00:00",
+      "eligible": 3696,
+      "verified_pairs": 3695,
+      "missing": [
+        "sh603778"
+      ],
+      "newly_matured": true
+    },
+    {
+      "day": "2026-12-04",
+      "d0": "2026-12-03",
+      "d5": "2026-12-10",
+      "source_key": "20261204",
+      "label_vintage_key": "20261211",
+      "last_available_including_artifact": "2026-12-11T00:37:45+00:00",
+      "eligible": 3646,
+      "verified_pairs": 3644,
+      "missing": [
+        "sh603778",
+        "sz301611"
+      ],
+      "newly_matured": true
+    },
+    {
+      "day": "2026-12-07",
+      "d0": "2026-12-04",
+      "d5": "2026-12-11",
+      "source_key": "20261205",
+      "label_vintage_key": "20261214",
+      "last_available_including_artifact": "2026-12-11T14:33:27+00:00",
+      "eligible": 3649,
+      "verified_pairs": 3646,
+      "missing": [
+        "sh603778",
+        "sh688130",
+        "sz301611"
+      ],
+      "newly_matured": true
+    },
+    {
+      "day": "2026-12-08",
+      "d0": "2026-12-07",
+      "d5": "2026-12-14",
+      "source_key": "20261208",
+      "label_vintage_key": "20261215",
+      "last_available_including_artifact": "2026-12-14T13:29:12+00:00",
+      "eligible": 3654,
+      "verified_pairs": 3652,
+      "missing": [
+        "sh688130",
+        "sz301611"
+      ],
+      "newly_matured": true
+    }
+  ],
+  "excluded": [
+    {
+      "date": "2026-11-03",
+      "reason": "non_scheduled_or_late"
+    },
+    {
+      "date": "2026-11-05",
+      "reason": "non_scheduled_or_late"
+    },
+    {
+      "date": "2026-11-12",
+      "reason": "non_scheduled_or_late"
+    },
+    {
+      "date": "2026-11-23",
+      "reason": "non_scheduled_or_late"
+    },
+    {
+      "date": "2026-12-09",
+      "reason": "D5_not_strictly_before_target"
+    },
+    {
+      "date": "2026-12-11",
+      "reason": "D5_not_strictly_before_target"
+    },
+    {
+      "date": "2026-12-14",
+      "reason": "D5_not_strictly_before_target"
+    },
+    {
+      "date": "2026-12-15",
+      "reason": "D5_not_strictly_before_target"
+    }
+  ]
+}
