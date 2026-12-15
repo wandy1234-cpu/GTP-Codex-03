@@ -1,0 +1,111 @@
+{
+  "forecast_date": "2026-12-15",
+  "previous_session": "2026-12-14",
+  "sessions": [
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-21"
+  ],
+  "run_kind": "late_research",
+  "is_0850_live_prediction": false,
+  "formal_top5_allowed": false,
+  "created_at": "2026-12-15T08:57:06.207948+08:00",
+  "source_repo_commit": "3d58fa22d61187a09669c3a65cdbd6fe22b49f2b",
+  "source_run": "20261214T212529",
+  "artifact_id": 16755117753,
+  "artifact_sha256": "d08f8b79498ec6f349c6b5416121dd66b273c82027aaddc678d1966fd820c682",
+  "input_sha256": "c20290ea0a3aeaeb8f42e4474c1054849dc973dcf9abd5d8dbd73059681827e7",
+  "model_sha256": "259f2c30da014f0406ac139fe7419d498f02dcb421567c25cac22961a0ec818b",
+  "ranking_sha256": "35b30d84ab6f4ad24b6c1c82864ab60433d2044065d0f33ac76c333831516001",
+  "features_sha256": "6f12664f6f7cd91ee1cdcbccaad87c98d9fb1d3de362eececc472ad544d59cea",
+  "local_zip_sha256": "8d894bddcc67267ef93d50832fdd1cb1749811493dc8f3003b0dd6ed8fd27535",
+  "coverage": {
+    "raw": 5222,
+    "eligible": 3641,
+    "history": 5028,
+    "industry": "5016/5016",
+    "samples_reported": "20/20",
+    "pages": 54
+  },
+  "status": "INFERRED_WITH_ARCHIVED_MODEL_NO_RETRAINING",
+  "retrained": false,
+  "max_replay_error": 0,
+  "top5": [
+    [
+      "600576",
+      5.63,
+      1.1422841824138872
+    ],
+    [
+      "603191",
+      13.53,
+      1.1255172763203902
+    ],
+    [
+      "603169",
+      6.29,
+      1.0487203011399164
+    ],
+    [
+      "002432",
+      60.51,
+      1.0415321808371896
+    ],
+    [
+      "605011",
+      17.56,
+      0.9943767083648397
+    ]
+  ],
+  "v8_technical_top5": [
+    "000721",
+    "603370",
+    "300258",
+    "603608",
+    "001201"
+  ],
+  "formal_0850": "NOT_VERIFIED; publication and cohort returned 404; no backdated record",
+  "market": {
+    "score": 58,
+    "weighted_sum": 58.15,
+    "components": [
+      55,
+      68,
+      62,
+      61,
+      25
+    ],
+    "weights": [
+      0.2,
+      0.25,
+      0.2,
+      0.25,
+      0.1
+    ],
+    "status": "late_review_not_frozen",
+    "raw": {
+      "up": 3450,
+      "down": 1613,
+      "flat": 159,
+      "median_pct": 0.6435,
+      "amount_cny": 1488360522164
+    },
+    "source_urls": [
+      "https://finance.cnr.cn/ycbd/20261215/t20261215_527904035.shtml",
+      "https://finance.eastmoney.com/a/202612143954731773.html"
+    ]
+  },
+  "evaluation": {
+    "basis": "adjusted close proxy, not verified total return",
+    "dec8_v9_mean_pct": 4.7623491945113345,
+    "dec8_v9_median_pct": -2.627874237447203,
+    "dec8_v8_mean_pct": 5.050154607687388,
+    "dec8_v8_median_pct": -1.6913319238900604,
+    "formal": "INCOMPLETE",
+    "universe_rank": "NOT_VERIFIED"
+  },
+  "full_remote_archive": "NOT_VERIFIED",
+  "private_holdings_in_public": false
+}
