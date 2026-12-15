@@ -1,0 +1,68 @@
+{
+  "recorded_at": "2026-12-15T09:23:11+08:00",
+  "forecast_date": "2026-12-15",
+  "prior_cutoff": "2026-12-15T08:50:00+08:00",
+  "official_count": 0,
+  "original_0850_status": "NO_VERIFIABLE_ORIGINAL_FREEZE_DO_NOT_BACKDATE",
+  "is_0850_live_prediction": false,
+  "model_use": "LATE_EXPERIMENTAL_ONLY",
+  "archive_commit": "c5f3cfa21e15e208cb6a38eef3f618bc8d8136c8",
+  "publication_commit": "103b1c19644ff031fec0fdf2324164eb3c82e485",
+  "publication_committed_at": "2026-12-15T01:15:57Z",
+  "readback": [
+    {
+      "path": "data/alpha5d/research/v9/runs/20261215-repair/persistence_readback.json",
+      "git_blob": "cb04f66fedbb1474d9e70db9c636ab80b2f8d4e7",
+      "byte_match": true
+    },
+    {
+      "path": "data/alpha5d/research/v9/runs/20261215-repair/verify_remote.py",
+      "git_blob": "04b71f29b53606362ab140c626ed32e9b713fb94",
+      "byte_match": true
+    },
+    {
+      "path": "data/alpha5d/research/v9/runs/20261215-repair/freeze_incident.json",
+      "git_blob": "2933cf713a39ebff8316e5a444166525a94d02e2",
+      "byte_match": true
+    },
+    {
+      "path": "data/alpha5d/research/v9/cohorts/2026-12-15-late-091135-v9-refit.json",
+      "git_blob": "50b0da9ee4dd1246c2406835654e6d9b7a0a517a",
+      "byte_match": true
+    },
+    {
+      "path": "data/alpha5d/research/v9/publications/2026-12-15-late-091135-v9-refit.json",
+      "git_blob": "a1ef943bb2b451cc321baa05055674114da83250",
+      "byte_match": true
+    },
+    {
+      "path": "data/alpha5d/research/v9/latest.json",
+      "git_blob": "81b70408dbd04198ae654e4e50a9fc95965c5c22",
+      "byte_match": true
+    }
+  ],
+  "original_zip_recovered": false,
+  "replay_only_original_085706": "Verified identical features and Top5. Rebuilt ranking and ZIP have distinct timestamps and hashes.",
+  "training_and_archive": "VERIFIED",
+  "technical_run": {
+    "url": "https://github.com/wandy1234-cpu/GTP-Codex-03/actions/runs/49437493374",
+    "commit": "750c627b4f9c3174702b4c1ecb89de573eef364d",
+    "conclusion": "success",
+    "job_id": 152178137597,
+    "observed_log_lines": [
+      "2026-12-15T01:22:03.1422514Z Ran 55 tests in 0.653s",
+      "2026-12-15T01:22:05.6755775Z {\"status\": \"PASS\", \"zip_members\": 49, \"training_parts\": 13, \"training_rows\": 59699, \"training_sha256\": \"0ddede90c1a725f99c6d8b29f8e036bf2cbaa9fb2ad73424b780bb2f60891d1f\", \"model_sha256\": \"5bae0738fa045d1616f0f86a6c27588f3d3c672f8c5eef4d6fb86632bc689e8f\", \"identical_refit\": true, \"ranking_sha256\": \"9c8035e1e6b58453d1fda219a9332766f868435f8f916204b66ef34596a4bd00\", \"all_rows_matched\": 3641, \"max_abs_diff\": 0, \"order_mismatches\": 0}",
+      "2026-12-15T01:22:24.7117678Z VERIFIED_REMOTE_FILES 37 750c627b4f9c3174702b4c1ecb89de573eef364d",
+      "2026-12-15T01:22:37.4129163Z VERIFIED_SOURCE_AND_REPLAY 16755117753 3641 0.0"
+    ]
+  },
+  "precompute": {
+    "enabled": true,
+    "trigger": "Successful main-branch upstream Alpha5d public data and ranking workflow",
+    "next_live_upstream": "NOT_YET_OBSERVED",
+    "next_live_freeze": "NOT_YET_OBSERVED",
+    "scheduling_guarantee": false
+  },
+  "research_status": "NOT_VALIDATED",
+  "formal_total_return": "INCOMPLETE"
+}
