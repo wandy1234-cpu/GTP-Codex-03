@@ -1,0 +1,21 @@
+{
+  "forecast_date": "2026-12-15",
+  "asof": "2026-12-15T09:15:54+08:00",
+  "cutoff": "2026-12-15T08:50:00+08:00",
+  "scheduled_for": "2026-12-15T00:35:00Z",
+  "started_at": "2026-12-15T00:55:53.918222Z",
+  "completed_at": "2026-12-15T00:59:07.654974Z",
+  "scheduler_delay_seconds": 1253.918222,
+  "started_after_cutoff_seconds": 353.918222,
+  "first_observed_inference": "2026-12-15T08:57:06.207948+08:00",
+  "main_inspected_at": "1bf88ada538187bd8bce72426aa7902ee7679022",
+  "original": "1bf88ada538187bd8bce72426aa7902ee7679022:data/alpha5d/diagnostics/2026-12-15-late-085706-v9-replay.json",
+  "original_replay_dir": "data/alpha5d/research/v9/recoveries/20261215/20261215",
+  "original_zip_recovered": false,
+  "original_formal_0850": "NO_VERIFIABLE_ORIGINAL_COHORT_OR_PUBLICATION",
+  "official_count": 0,
+  "late_experimental": "data/alpha5d/research/v9/publications/2026-12-15-late-091135-v9-refit.json",
+  "archive_commit": "c5f3cfa21e15e208cb6a38eef3f618bc8d8136c8",
+  "external_scheduler_delay_cause": "UNKNOWN",
+  "is_0850_live_prediction": false
+}
