@@ -1,0 +1,27 @@
+{
+  "version": "V9.0-poc-1-fixed-parameter-refit",
+  "registered_at": "2026-12-15T09:10:17+08:00",
+  "forecast_date": "2026-12-15",
+  "sessions": [
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-21"
+  ],
+  "run_kind": "late_research",
+  "is_0850_live_prediction": false,
+  "purpose": "Repair deterministic execution and produce a real dated V9 full-universe ranking; no hyperparameter search or change to the hypothesis.",
+  "parameter_policy": "FEATURES, PARAMS, SEED and same-vintage adjusted-close proxy labels remain those of c13173732e96cedc21c345fe286e8112f8d0bd52.",
+  "prediction_input_sha256": "c20290ea0a3aeaeb8f42e4474c1054849dc973dcf9abd5d8dbd73059681827e7",
+  "feature_snapshot_generated_at": "2026-12-14T21:27:12.601615+08:00",
+  "input_configured_cutoff": "2026-12-15T08:50:00+08:00",
+  "expected_prediction_rows": 3641,
+  "labels": "Only original scheduled feature dates with D5 before prediction date, and label observation at or before prediction input cutoff. Missing outcomes remain disclosed; no certified total returns.",
+  "evaluation_policy": "All historical overlapping folds are retrospective diagnostics only. Do not use them for parameter search. No alpha or formal TR claim. Preserve historical original and late results separately.",
+  "publication_policy": "New immutable experimental late cohort/publication; preserve original V8 08:50 record. Store complete rankings, weights, source, manifest, hashes and reload verification. Public market data only.",
+  "previous_model_sha256": "259f2c30da014f0406ac139fe7419d498f02dcb421567c25cac22961a0ec818b",
+  "baseline_runner_commit": "10825b61d925bc58ce8f825052a348230471c597",
+  "eligible_schedule": "Frozen 20 snapshots plus scheduled observations in the attached manifest. One snapshot per forecast date. No substitution on missing dates.",
+  "maturity": "Original 98% proxy coverage gate. Earliest later included adjusted series containing D0 and D5, D5 strictly earlier than target day and label availability <= information cutoff. Missing codes logged; no imputation or deletion in the evaluation universe."
+}
