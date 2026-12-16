@@ -8,6 +8,9 @@ jobs:
   transfer:
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    strategy:
+      matrix:
+        copy: [original, independent]
     steps:
       - uses: actions/checkout@v4
         with:
@@ -23,12 +26,12 @@ jobs:
           for f in receipt.json review.json ranking.json; do
             git show f2215ca59d60bf619484474385b51be3e92240c0:data/alpha5d/runs/20261216T030745/$f > /tmp/v9-readback/producer/$f
           done
-          cp -a research/alpha5d_v9/runner_v2 research/alpha5d_v9/runner_v3 /tmp/v9-readback/source/
+          cp -a research/alpha5d_v9/runner_v3 /tmp/v9-readback/source/
           git rev-parse HEAD > /tmp/v9-readback/archive_commit.txt
           (cd /tmp/v9-readback && find candidate producer source -type f -print0 | sort -z | xargs -0 sha256sum > transfer.sha256)
       - uses: actions/upload-artifact@v4
         with:
-          name: v9-readback-16920400637
+          name: v9-readback-16920400637-${{ matrix.copy }}
           path: /tmp/v9-readback/
           if-no-files-found: error
           retention-days: 1
