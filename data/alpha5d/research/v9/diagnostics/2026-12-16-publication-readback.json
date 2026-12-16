@@ -1,0 +1,69 @@
+{
+  "status": "FORMAL_RESEARCH_READBACK_VERIFIED",
+  "forecast_date": "2026-12-16",
+  "publication_commit": "4f128b3111f9254af25be04545124d03835568c3",
+  "publication_committed_at": "2026-12-16T00:51:04Z",
+  "checked_at": "2026-12-16T08:52:12.063878+08:00",
+  "freeze_verified_at": "2026-12-16T08:50:37.210075+08:00",
+  "files_sha256": {
+    "data/alpha5d/cohorts/2026-12-16.json": "8a9720f8880760455531a9746c941c8d4a686b3cc06530e96f7cf93b7ea55995",
+    "data/alpha5d/publications/2026-12-16-0850-evidence.json": "5cd21287209f5fbb66d6a90a520584c629ff42053ff127045756e590b487ae8a"
+  },
+  "input_sha256": "fcd4fceb58a61608a4948fbb5e5b596ee7159559f5e670f47a5b463c796394d4",
+  "model_sha256": "ae4f81ce6922a22a7eb76c556376a4899b109461d93f7e703a4a17aac4e7ca46",
+  "top5": [
+    {
+      "rank": 1,
+      "symbol": "sh600376",
+      "name": "首开股份",
+      "sector": "房地产",
+      "reference_raw_close": 2.88,
+      "v8_score": 68.27198787,
+      "v8_rank": 289,
+      "score": 1.2498181970583053
+    },
+    {
+      "rank": 2,
+      "symbol": "sh600171",
+      "name": "上海贝岭",
+      "sector": "电子",
+      "reference_raw_close": 25.54,
+      "v8_score": 75.22484147,
+      "v8_rank": 95,
+      "score": 1.085083929561896
+    },
+    {
+      "rank": 3,
+      "symbol": "sz002031",
+      "name": "巨轮智能",
+      "sector": "机械设备",
+      "reference_raw_close": 5.1,
+      "v8_score": 70.08533223,
+      "v8_rank": 229,
+      "score": 0.8254235221935322
+    },
+    {
+      "rank": 4,
+      "symbol": "sz000572",
+      "name": "海马汽车",
+      "sector": "汽车",
+      "reference_raw_close": 3.41,
+      "v8_score": 79.32947339,
+      "v8_rank": 43,
+      "score": 0.8140177876034009
+    },
+    {
+      "rank": 5,
+      "symbol": "sz000890",
+      "name": "法尔胜",
+      "sector": "环保",
+      "reference_raw_close": 6.47,
+      "v8_score": 75.24207334,
+      "v8_rank": 94,
+      "score": 0.8113627404334098
+    }
+  ],
+  "delivery_at": null,
+  "experimental": true,
+  "is_0850_live_prediction": true
+}

@@ -1,239 +1,172 @@
 {
-  "schema_version": "alpha5d-publication-v1",
-  "cohort_id": "2026-12-14",
-  "forecast_date": "2026-12-14",
-  "previous_session": "2026-12-11",
+  "forecast_date": "2026-12-16",
+  "previous_session": "2026-12-15",
   "sessions": [
-    "2026-12-14",
-    "2026-12-15",
     "2026-12-16",
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-21",
+    "2026-12-22"
   ],
-  "cutoff": "2026-12-14T08:50:00+08:00",
-  "generated_at": "2026-12-14T08:50:29.973+08:00",
-  "freeze_verified_at": "2026-12-14T08:50:29.973+08:00",
-  "rank_generated_at": "2026-12-11T22:32:28.463640+08:00",
-  "delivered_at": null,
+  "cutoff": "2026-12-16T08:50:00+08:00",
+  "calendar_source": "https://www.sse.com.cn/disclosure/dealinstruc/closed/c/c_20251222_10802510.shtml",
+  "source_repo_commit": "f2215ca59d60bf619484474385b51be3e92240c0",
+  "data_commit": "41545de1565786acc9ca21c85b9461976a7062ae",
+  "producer_run_id": "20261216T030745",
+  "workflow_run_id": 49623174440,
+  "artifact_id": 16920400637,
+  "artifact_sha256": "556d423f3d9a5cc2465fa4c471feebe88fd6c31f4110702b6eee1785db28c54e",
+  "input_sha256": "fcd4fceb58a61608a4948fbb5e5b596ee7159559f5e670f47a5b463c796394d4",
+  "input_generated_at": "2026-12-16T03:09:25.086636+08:00",
+  "source_files_sha256": {
+    "receipt.json": "5e1e934c391a42194f5b3ecbd5044973f0ca19b85a2fe20fc0a3703258e11de3",
+    "review.json": "dff02ceb81db7be6a1f57ef56544023eb98027a086ba596608995ec82fd27782",
+    "ranking.json": "436e6819e87092cc4b7d19c3ddaac32764611f0be3ee66d27930f50a36216ef7"
+  },
+  "coverage": {
+    "raw": 5222,
+    "eligible": 3628,
+    "history": 5026,
+    "industry": 5014,
+    "samples": 20,
+    "pages": 54
+  },
+  "industry_snapshot_at": "2026-12-10T19:17:47.894817+08:00",
+  "baseline20": [
+    "sz000158",
+    "sz002642",
+    "sh688489",
+    "sz002268",
+    "sz301316"
+  ],
+  "v8_comparison": [
+    "sh600933",
+    "sh603370",
+    "sz300258",
+    "sh603080",
+    "sz300695"
+  ],
+  "eligible_codes_sha256": "61de84a6efee403f7c25178f80481b2cdd3a3af5843cebdce04131712848c15f",
+  "runner_readback_sha256": "ae3ba15e4bee579d6b54374a793626fdd7842c52e19e6e46d088e6adc691455c",
+  "runner_files_verified": 32,
+  "verified_at": "2026-12-16T03:11:34.208186+08:00",
+  "archive_commit": "269046acc25e88d77dfa00b0e3e35a0dd67df1c2",
+  "archive_files_sha256": {
+    "model.txt": "ae4f81ce6922a22a7eb76c556376a4899b109461d93f7e703a4a17aac4e7ca46",
+    "full_ranking.json": "64bc4a6757c92f078b474c78357b8ec8e27f6e6dfa8f3be62ee6f76afed258b8",
+    "training_receipt.json": "9a0537af7d8f2f2dd965791cd7418d7af1c1d1a1db8bea051e91f1e4ad0e6f28",
+    "training_rows.csv.gz": "6afc04deaef4a0477c4a5fcd372e6ff0c4a80adf6e4213310c6594952bd0bd09",
+    "inference_features.csv": "515f27d0a7992e1bb9ab06091761ec400b4a1047c7abe07790278fcb7e76dfa3",
+    "features.json": "90fc2929a15c62f17fa67b06a8de83836994ca7d00cdb343aab9919c4dc503b6",
+    "inference_receipt.json": "435192802956c0cd979ff696977c783064ed147e661ba0f9ea7189cd898040ea"
+  },
+  "archive_committed_at": "2026-12-15T19:11:35Z",
+  "model_version": "V9.0-poc-1",
+  "model_sha256": "ae4f81ce6922a22a7eb76c556376a4899b109461d93f7e703a4a17aac4e7ca46",
+  "candidate_created_at": "2026-12-16T03:11:33.459510+08:00",
+  "candidate_completed_at": "2026-12-16T03:11:33.491544+08:00",
+  "candidate_kind": "scheduled_research",
+  "training_rows": 63355,
+  "training_groups": 17,
+  "retrained": true,
+  "training_latest_d5": "2026-12-15",
+  "training_missing": 41,
+  "replay_rows": 3628,
+  "max_abs_replay_error": 0.0,
+  "top5": [
+    {
+      "rank": 1,
+      "symbol": "sh600376",
+      "name": "首开股份",
+      "sector": "房地产",
+      "reference_raw_close": 2.88,
+      "v8_score": 68.27198787,
+      "v8_rank": 289,
+      "score": 1.2498181970583053
+    },
+    {
+      "rank": 2,
+      "symbol": "sh600171",
+      "name": "上海贝岭",
+      "sector": "电子",
+      "reference_raw_close": 25.54,
+      "v8_score": 75.22484147,
+      "v8_rank": 95,
+      "score": 1.085083929561896
+    },
+    {
+      "rank": 3,
+      "symbol": "sz002031",
+      "name": "巨轮智能",
+      "sector": "机械设备",
+      "reference_raw_close": 5.1,
+      "v8_score": 70.08533223,
+      "v8_rank": 229,
+      "score": 0.8254235221935322
+    },
+    {
+      "rank": 4,
+      "symbol": "sz000572",
+      "name": "海马汽车",
+      "sector": "汽车",
+      "reference_raw_close": 3.41,
+      "v8_score": 79.32947339,
+      "v8_rank": 43,
+      "score": 0.8140177876034009
+    },
+    {
+      "rank": 5,
+      "symbol": "sz000890",
+      "name": "法尔胜",
+      "sector": "环保",
+      "reference_raw_close": 6.47,
+      "v8_score": 75.24207334,
+      "v8_rank": 94,
+      "score": 0.8113627404334098
+    }
+  ],
+  "cohort_id": "2026-12-16",
+  "cohort_path": "data/alpha5d/cohorts/2026-12-16.json",
+  "publication_path": "data/alpha5d/publications/2026-12-16-0850-evidence.json",
+  "freeze_verified_at": "2026-12-16T08:50:37.210075+08:00",
+  "generated_at": "2026-12-16T08:50:37.210075+08:00",
+  "started_at": "2026-12-16T08:31:52+08:00",
+  "rank_generated_at": "2026-12-16T03:11:33.459510+08:00",
   "run_kind": "scheduled_research",
   "is_0850_live_prediction": true,
-  "publication_state": "PUBLISHED_RESEARCH_V8_BACKUP",
-  "formal_research_selection": true,
+  "model_state": "V9_EXPERIMENTAL_NOT_VALIDATED",
   "selection_delivery_count": 5,
-  "model_version": "V8.0-bootstrap-1",
-  "model_state": "HEURISTIC_NOT_TRAINED_OR_VALIDATED",
-  "model_blob_sha": "711cb65bdfd10e3ea6a428c09a8d07375cd3cbce",
-  "source_repo_commit": "05994120e969c557e90e97d05246e93345c312f3",
-  "data_commit": "403dcb9066ecc8fe07a8b483a25ff381d097e2a2",
-  "input_sha256": "b6e63f0c27f09589c0d34584d349b644688124f867e87698e61c758d41beee7a",
-  "input_hash": "b6e63f0c27f09589c0d34584d349b644688124f867e87698e61c758d41beee7a",
-  "ranking_path": "data/alpha5d/runs/20261211T223018/ranking.json",
-  "review_path": "data/alpha5d/runs/20261211T223018/review.json",
-  "receipt_path": "data/alpha5d/runs/20261211T223018/receipt.json",
-  "workflow_run_id": 48802797246,
-  "artifact_id": 16532705882,
-  "artifact_sha256": "sha256:d5e3432dc8c056e6a6d12e438b44b272c1a68c384f8b3a3d1350df9762f86652",
-  "coverage": {
-    "raw_count": 5223,
-    "sh_pages": 24,
-    "sz_pages": 30,
-    "missing_pages": 0,
-    "history_success": 5028,
-    "history_missing_count": 0,
-    "required_industry_codes": 5015,
-    "covered_industry_codes": 5015,
-    "eligible_count": 3638,
-    "verified_histories_eligible": 3638,
-    "independent_samples": 20
-  },
-  "evidence_review": {
-    "status": "PASSED_V8_BACKUP_TARGETED_REVIEW",
-    "top20_checked": 20,
-    "top20": [
-      {
-        "rank": 1,
-        "symbol": "sh603112",
-        "name": "华翔股份",
-        "score": 87.19040418,
-        "sector": "家用电器"
-      },
-      {
-        "rank": 2,
-        "symbol": "sz000521",
-        "name": "长虹美菱",
-        "score": 86.98556503,
-        "sector": "家用电器"
-      },
-      {
-        "rank": 3,
-        "symbol": "sz003010",
-        "name": "若羽臣",
-        "score": 86.4662308,
-        "sector": "商贸零售"
-      },
-      {
-        "rank": 4,
-        "symbol": "sz002568",
-        "name": "百润股份",
-        "score": 86.34124123,
-        "sector": "食品饮料"
-      },
-      {
-        "rank": 5,
-        "symbol": "sh600315",
-        "name": "上海家化",
-        "score": 86.03592503,
-        "sector": "美容护理"
-      },
-      {
-        "rank": 6,
-        "symbol": "sh600356",
-        "name": "恒丰纸业",
-        "score": 85.81839428,
-        "sector": "轻工制造"
-      },
-      {
-        "rank": 7,
-        "symbol": "sz001221",
-        "name": "悍高集团",
-        "score": 85.04550454,
-        "sector": "轻工制造"
-      },
-      {
-        "rank": 8,
-        "symbol": "sz300146",
-        "name": "汤臣倍健",
-        "score": 84.90476535,
-        "sector": "食品饮料"
-      },
-      {
-        "rank": 9,
-        "symbol": "sh605499",
-        "name": "东鹏饮料",
-        "score": 84.25775032,
-        "sector": "食品饮料"
-      },
-      {
-        "rank": 10,
-        "symbol": "sz002956",
-        "name": "西麦食品",
-        "score": 83.89780955,
-        "sector": "食品饮料"
-      },
-      {
-        "rank": 11,
-        "symbol": "sz000721",
-        "name": "西安饮食",
-        "score": 83.83791586,
-        "sector": "社会服务"
-      },
-      {
-        "rank": 12,
-        "symbol": "sz002627",
-        "name": "三峡旅游",
-        "score": 83.76517145,
-        "sector": "社会服务"
-      },
-      {
-        "rank": 13,
-        "symbol": "sz000526",
-        "name": "学大教育",
-        "score": 83.76269482,
-        "sector": "社会服务"
-      },
-      {
-        "rank": 14,
-        "symbol": "sz000812",
-        "name": "陕西金叶",
-        "score": 83.49092659,
-        "sector": "轻工制造"
-      },
-      {
-        "rank": 15,
-        "symbol": "sz000888",
-        "name": "峨眉山Ａ",
-        "score": 83.46480616,
-        "sector": "社会服务"
-      },
-      {
-        "rank": 16,
-        "symbol": "sh600882",
-        "name": "妙可蓝多",
-        "score": 83.33062423,
-        "sector": "食品饮料"
-      },
-      {
-        "rank": 17,
-        "symbol": "sz301062",
-        "name": "上海艾录",
-        "score": 83.13699478,
-        "sector": "轻工制造"
-      },
-      {
-        "rank": 18,
-        "symbol": "sz002612",
-        "name": "朗姿股份",
-        "score": 83.0269931,
-        "sector": "美容护理"
-      },
-      {
-        "rank": 19,
-        "symbol": "sh600258",
-        "name": "首旅酒店",
-        "score": 82.99911623,
-        "sector": "社会服务"
-      },
-      {
-        "rank": 20,
-        "symbol": "sh600933",
-        "name": "爱柯迪",
-        "score": 82.98074697,
-        "sector": "汽车"
-      }
-    ],
-    "top20_directory_urls": [
-      "https://money.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/603112.phtml",
-      "https://money.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/000521.phtml",
-      "https://money.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/003010.phtml",
-      "https://money.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/002568.phtml",
-      "https://money.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/600315.phtml",
-      "https://money.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/600356.phtml",
-      "https://money.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/001221.phtml",
-      "https://money.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/300146.phtml",
-      "https://money.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/605499.phtml",
-      "https://money.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/002956.phtml",
-      "https://money.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/000721.phtml",
-      "https://money.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/002627.phtml",
-      "https://money.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/000526.phtml",
-      "https://money.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/000812.phtml",
-      "https://money.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/000888.phtml",
-      "https://money.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/600882.phtml",
-      "https://money.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/301062.phtml",
-      "https://money.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/002612.phtml",
-      "https://money.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/600258.phtml",
-      "https://money.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/600933.phtml"
-    ],
-    "rank_order_verified": {
-      "success": true,
-      "rows": 3638,
-      "exact_replay": true
-    },
-    "independent_previous_close_checks": "20/20 and 5/5",
-    "positive_event_or_earnings_points_top20": 0,
-    "limitations": "Targeted public directory and risk review, not exhaustive original announcements or exact first public timestamps; no new event points. Pre-open final news snapshot latest visible 08:30; unavailable announcements not interpreted as absent.",
-    "cutoff_news": "https://m.cls.cn/telegraph",
-    "v9_status": "prefreeze actual inference 3638; full remote archive blocked; not formal"
-  },
-  "private_portfolio_data_included": false,
+  "formal_research_selection": true,
+  "delivered_at": null,
+  "private_holdings_in_public": false,
+  "execution": "RESEARCH_ONLY_FILLS_UNVERIFIED",
+  "formal_total_return_status": "INCOMPLETE",
+  "prefreeze_sha256": "4084ccbd171dea2a97d3f87b3a9906f567078b7aa86eb221ba52fe15f258408a",
+  "evidence_review_sha256": "89e0aa480a5b2fa487b90d5db9ba2c60e8cc163142f73c02449a38a77e195c3a",
+  "momentum20_top5": [
+    "sz000158",
+    "sz002642",
+    "sh688489",
+    "sz002268",
+    "sz301316"
+  ],
+  "schema_version": "alpha5d-publication-v1",
+  "publication_state": "FROZEN_RESEARCH_V9_EXPERIMENTAL",
+  "cohort_json_sha256": "cb619f8ff1f6b9425055beaa48d4eac2c4c113d21f65b2df14b145d954084b77",
+  "publication_commit": "4f128b3111f9254af25be04545124d03835568c3",
+  "cohort_commit": "4f128b3111f9254af25be04545124d03835568c3",
+  "cohort_readback": "SUCCESS",
+  "publication_readback": "SUCCESS",
+  "readback_path": "data/alpha5d/research/v9/diagnostics/2026-12-16-publication-readback.json",
   "market_prediction": {
-    "score": 56,
-    "weighted_sum": 56.2,
+    "score": 40,
+    "weighted_sum": 40.3,
     "components": [
-      52,
-      57,
-      55,
-      55,
-      68
+      42,
+      37,
+      36,
+      53,
+      22
     ],
     "weights": [
       0.2,
@@ -242,217 +175,91 @@
       0.25,
       0.1
     ],
-    "light": "YELLOW",
-    "regime": "Narrow Leadership",
-    "risk_reference": "60%",
-    "confidence": "LOW_TO_MEDIUM",
+    "light": "RED_YELLOW",
+    "regime": "Narrow Leadership / localized Distribution",
+    "risk_reference": "30% conservative",
+    "confidence": "MEDIUM",
     "calibrated": false,
     "raw": {
-      "advancing": 2836,
-      "declining": 2220,
-      "flat": 167,
-      "median_pct": 0.259,
-      "amount_cny": 1712221759599
-    }
-  },
-  "sector_capture": "SW strong3 and weak3 reviewed; V8 consumer/household; Eastmoney taxonomy separate",
-  "heat": {
-    "version": "Heat-v0.1",
-    "H_prev": "UNVERIFIED",
-    "H_forecast": "UNVERIFIED",
-    "missing": "strict universe and same-scope 20d median, tails"
-  },
-  "historical_research": {
-    "dec07_D5_proxy_coverage": "3646/3649",
-    "dec07_D5_proxy_mean_pct": -8.58961,
-    "formal_total_return": "INCOMPLETE"
-  },
-  "source_urls": [
-    "https://github.com/wandy1234-cpu/GTP-Codex-03/tree/05994120e969c557e90e97d05246e93345c312f3/data/alpha5d/runs/20261211T223018/",
-    "https://github.com/wandy1234-cpu/GTP-Codex-03/actions/runs/48802797246/artifacts/16532705882",
-    "https://m.cls.cn/telegraph",
-    "https://finance.eastmoney.com/a/202612143954421170.html",
-    "https://data.cfi.cn/003010.html",
-    "https://data.cfi.cn/quote1130_600315.html"
-  ],
-  "performance_accounting": "NO_TRADE does not exempt research; total return previous close to D5; execution unverified",
-  "top5": [
-    {
-      "symbol": "sh603112",
-      "name": "华翔股份",
-      "sector": "家用电器",
-      "score": 87.19040418,
-      "features": {
-        "r5": 0.37476340694006316,
-        "r10": 0.435441370223979,
-        "r20": 0.3525760397268778,
-        "breakout": 0.09387550200803196,
-        "close_pos": 1,
-        "volume_ratio": 2.426319181745329,
-        "trend": 0.1180008958853267,
-        "above_ma10": true,
-        "overheat": 0.09720966172514448,
-        "sector": "家用电器"
-      },
-      "penalty": 0,
-      "reference_raw_close": 21.79,
-      "catalyst_points": 0,
-      "earnings_points": 0,
-      "rank": 1,
-      "research_card": {
-        "logic": "家电链相对强势，5日+37.48%",
-        "risk": "涨幅过大，12月9日异动公告及12月10日募集资金监管协议，不视为新增订单",
-        "confirm": "21.79附近承接与家电宽度确认",
-        "sources": [
-          "https://money.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/603112.phtml"
-        ]
-      },
-      "execution_state": "WAIT",
-      "execution_fill": "UNVERIFIED"
+      "scope": "Shanghai and Shenzhen A raw, includes excluded securities",
+      "advancing": 2034,
+      "declining": 3031,
+      "flat": 157,
+      "median_pct": -0.366,
+      "amount_cny": 1350780600000,
+      "ge_5pct": 153,
+      "le_minus_5pct": 178
     },
-    {
-      "symbol": "sz000521",
-      "name": "长虹美菱",
-      "sector": "家用电器",
-      "score": 86.98556503,
-      "features": {
-        "r5": 0.3944223107569722,
-        "r10": 0.4553014553014554,
-        "r20": 0.7857142857142858,
-        "breakout": 0.04790419161676662,
-        "close_pos": 1,
-        "volume_ratio": 1.7918150565103654,
-        "trend": 0.11485267588695147,
-        "above_ma10": true,
-        "overheat": 0.10854009349154983,
-        "sector": "家用电器"
-      },
-      "penalty": 0,
-      "reference_raw_close": 7,
-      "catalyst_points": 0,
-      "earnings_points": 0,
-      "rank": 2,
-      "research_card": {
-        "logic": "家电轮动、5日+39.44%",
-        "risk": "12月8日异常波动，12月12日股东会决议；拥挤",
-        "confirm": "7元附近承接，不追板",
-        "sources": [
-          "https://money.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/000521.phtml"
-        ]
-      },
-      "execution_state": "WAIT",
-      "execution_fill": "UNVERIFIED"
-    },
-    {
-      "symbol": "sz003010",
-      "name": "若羽臣",
-      "sector": "商贸零售",
-      "score": 86.4662308,
-      "features": {
-        "r5": 0.2900562851782367,
-        "r10": 0.2506365951255003,
-        "r20": 0.2593406593406593,
-        "breakout": 0.046575342465753566,
-        "close_pos": 0.928270042194095,
-        "volume_ratio": 2.0414330352499928,
-        "trend": 0.05827708832281009,
-        "above_ma10": true,
-        "overheat": 0.02885063777259647,
-        "sector": "商贸零售"
-      },
-      "penalty": 0,
-      "reference_raw_close": 34.38,
-      "catalyst_points": 0,
-      "earnings_points": 0,
-      "rank": 3,
-      "research_card": {
-        "logic": "消费电商趋势延续",
-        "risk": "12月8日股票期权调整、行权及注销，非新增经营催化",
-        "confirm": "34.38附近承接与成交确认",
-        "sources": [
-          "https://money.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/003010.phtml"
-        ]
-      },
-      "execution_state": "WAIT",
-      "execution_fill": "UNVERIFIED"
-    },
-    {
-      "symbol": "sz002568",
-      "name": "百润股份",
-      "sector": "食品饮料",
-      "score": 86.34124123,
-      "features": {
-        "r5": 0.1680232558139536,
-        "r10": 0.2385943279901357,
-        "r20": 0.23175965665236054,
-        "breakout": 0.0004980079681276006,
-        "close_pos": 0.9245283018867937,
-        "volume_ratio": 2.0408280161905727,
-        "trend": 0.06884762746831719,
-        "above_ma10": true,
-        "overheat": 0,
-        "sector": "食品饮料"
-      },
-      "penalty": 0,
-      "reference_raw_close": 20.09,
-      "catalyst_points": 0,
-      "earnings_points": 0,
-      "rank": 4,
-      "research_card": {
-        "logic": "饮料方向相对强势",
-        "risk": "12月10日定增审核终止，不视为业绩改善",
-        "confirm": "20.09附近承接",
-        "sources": [
-          "https://money.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/002568.phtml"
-        ]
-      },
-      "execution_state": "WAIT",
-      "execution_fill": "UNVERIFIED"
-    },
-    {
-      "symbol": "sh600315",
-      "name": "上海家化",
-      "sector": "美容护理",
-      "score": 86.03592503,
-      "features": {
-        "r5": 0.1620795107033639,
-        "r10": 0.17647058823529416,
-        "r20": 0.16492949110974875,
-        "breakout": -0.02011457366576863,
-        "close_pos": 0.9780219780219785,
-        "volume_ratio": 1.9804620150680088,
-        "trend": 0.04302126619408453,
-        "above_ma10": true,
-        "overheat": 0,
-        "sector": "美容护理"
-      },
-      "penalty": 0,
-      "reference_raw_close": 19,
-      "catalyst_points": 0,
-      "earnings_points": 0,
-      "rank": 5,
-      "research_card": {
-        "logic": "美容护理轮动",
-        "risk": "最新可读公告为11月业绩说明会，未证实新增催化",
-        "confirm": "19元附近回踩承接",
-        "sources": [
-          "https://money.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/600315.phtml"
-        ]
-      },
-      "execution_state": "WAIT",
-      "execution_fill": "UNVERIFIED"
-    }
-  ],
-  "baselines": {
-    "momentum20_top5": [
-      "sz301391",
-      "sz000158",
-      "sh688489",
-      "sz002642",
-      "sz002268"
+    "factor_evidence": [
+      "Mixed domestic indices and 1.35T CNY turnover, shrink from previous session",
+      "Decliners outnumber advancers; median negative",
+      "178 down >=5% vs 153 up >=5%; concentration and high prior returns",
+      "Auto electronics coal positive, consumer computer weak; narrow rotation",
+      "US major indices fell, 10Y 4.837%, oil fell, USD remained strong"
     ]
   },
-  "cohort_path": "data/alpha5d/cohorts/2026-12-14.json",
-  "cohort_commit": "f7fea3210b6d9ae507698420de4ba0874295cf18",
-  "cohort_readback": "SUCCESS"
+  "heat": {
+    "version": "Heat-v0.1",
+    "H_prev": null,
+    "H_forecast": null,
+    "status": "UNVERIFIED",
+    "missing": "strict ST/IPO universe, same-scope 20-session turnover median and Shenwan31 comparable breadth"
+  },
+  "historical_research": {
+    "basis": "same-vintage adjusted-close proxy; formal total return and exact Top5/20 capture INCOMPLETE",
+    "dec08_D5": {
+      "V9_mean_pct": 4.762349,
+      "V9_median_pct": -2.627874,
+      "V8_mean_pct": 5.050155,
+      "V8_median_pct": -1.691332
+    },
+    "dec14_V8_D1": {
+      "mean_pct": 0.08166,
+      "median_pct": 0.55265
+    },
+    "dec14_V8_D2": {
+      "mean_pct": -1.96446,
+      "median_pct": -1.27981
+    },
+    "dec15_V9_late_D1_previous_close_proxy": {
+      "mean_pct": -0.47944,
+      "median_pct": 0,
+      "publication_to_close": "UNVERIFIED"
+    },
+    "dec09_formal_cohort": "NOT_FOUND"
+  },
+  "sector_capture": {
+    "scope": "Eastmoney first-level equal-weight arithmetic return; not Shenwan",
+    "strong": [
+      [
+        "汽车",
+        1.078,
+        64.7
+      ],
+      [
+        "电子",
+        0.878,
+        66.1
+      ],
+      [
+        "煤炭",
+        0.859,
+        69.7
+      ]
+    ],
+    "weak": [
+      [
+        "食品饮料",
+        -2.259
+      ],
+      [
+        "农林牧渔",
+        -2.083
+      ],
+      [
+        "计算机",
+        -1.856
+      ]
+    ]
+  }
 }

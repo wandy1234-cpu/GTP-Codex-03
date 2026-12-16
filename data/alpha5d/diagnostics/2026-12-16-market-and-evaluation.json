@@ -1,0 +1,129 @@
+{
+  "forecast_date": "2026-12-16",
+  "previous_session": "2026-12-15",
+  "information_cutoff": "2026-12-16T08:50:00+08:00",
+  "publication_commit": "4f128b3111f9254af25be04545124d03835568c3",
+  "market_prediction": {
+    "score": 40,
+    "weighted_sum": 40.3,
+    "components": [
+      42,
+      37,
+      36,
+      53,
+      22
+    ],
+    "weights": [
+      0.2,
+      0.25,
+      0.2,
+      0.25,
+      0.1
+    ],
+    "light": "RED_YELLOW",
+    "regime": "Narrow Leadership / localized Distribution",
+    "risk_reference": "30% conservative",
+    "confidence": "MEDIUM",
+    "calibrated": false,
+    "raw": {
+      "scope": "Shanghai and Shenzhen A raw, includes excluded securities",
+      "advancing": 2034,
+      "declining": 3031,
+      "flat": 157,
+      "median_pct": -0.366,
+      "amount_cny": 1350780600000,
+      "ge_5pct": 153,
+      "le_minus_5pct": 178
+    },
+    "factor_evidence": [
+      "Mixed domestic indices and 1.35T CNY turnover, shrink from previous session",
+      "Decliners outnumber advancers; median negative",
+      "178 down >=5% vs 153 up >=5%; concentration and high prior returns",
+      "Auto electronics coal positive, consumer computer weak; narrow rotation",
+      "US major indices fell, 10Y 4.837%, oil fell, USD remained strong"
+    ]
+  },
+  "industry": {
+    "scope": "Eastmoney first-level equal-weight arithmetic return; not Shenwan",
+    "strong": [
+      [
+        "汽车",
+        1.078,
+        64.7
+      ],
+      [
+        "电子",
+        0.878,
+        66.1
+      ],
+      [
+        "煤炭",
+        0.859,
+        69.7
+      ]
+    ],
+    "weak": [
+      [
+        "食品饮料",
+        -2.259
+      ],
+      [
+        "农林牧渔",
+        -2.083
+      ],
+      [
+        "计算机",
+        -1.856
+      ]
+    ]
+  },
+  "heat": {
+    "version": "Heat-v0.1",
+    "H_prev": null,
+    "H_forecast": null,
+    "status": "UNVERIFIED",
+    "missing": "strict ST/IPO universe, same-scope 20-session turnover median and Shenwan31 comparable breadth"
+  },
+  "evaluation": {
+    "basis": "same-vintage adjusted-close proxy; formal total return and exact Top5/20 capture INCOMPLETE",
+    "dec08_D5": {
+      "V9_mean_pct": 4.762349,
+      "V9_median_pct": -2.627874,
+      "V8_mean_pct": 5.050155,
+      "V8_median_pct": -1.691332
+    },
+    "dec14_V8_D1": {
+      "mean_pct": 0.08166,
+      "median_pct": 0.55265
+    },
+    "dec14_V8_D2": {
+      "mean_pct": -1.96446,
+      "median_pct": -1.27981
+    },
+    "dec15_V9_late_D1_previous_close_proxy": {
+      "mean_pct": -0.47944,
+      "median_pct": 0,
+      "publication_to_close": "UNVERIFIED"
+    },
+    "dec09_formal_cohort": "NOT_FOUND"
+  },
+  "technical": {
+    "regression_tests": 48,
+    "subtests": 2,
+    "full_candidate_readback": true,
+    "v8_full_replay_exact": true,
+    "v9_full_replay_exact": true,
+    "independent_publication_artifact": 16949096589,
+    "independent_publication_artifact_sha256": "d6fad27e70bb9120bd7061b4095f4bdc6ddfe906d7734b1e673824b800310d14",
+    "isolated_branch": "research/v9-readback-20261216-16920400637",
+    "python": "3.13.5; 3.12 unavailable in local environment",
+    "model_promoted": false
+  },
+  "source_urls": [
+    "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-15/",
+    "https://finance.eastmoney.com/a/202612163956187891.html",
+    "https://m.cls.cn/telegraph",
+    "https://www.cls.cn/detail/2562350"
+  ],
+  "private_holdings_in_public": false
+}
