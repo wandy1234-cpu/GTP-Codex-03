@@ -1,37 +1,30 @@
-name: V9 isolated readback transfer 20261216
+name: V9 formal independent publication readback 20261216
 on:
   push:
-    branches: [research/v9-readback-20261216-16920400637]
+    branches:
+      - research/v9-readback-20261216-16920400637
+    paths:
+      - .github/workflows/v9-isolated-readback-20261216.yml
 permissions:
   contents: read
 jobs:
-  transfer:
+  readback:
     runs-on: ubuntu-latest
     timeout-minutes: 5
-    strategy:
-      matrix:
-        copy: [original, independent]
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 269046acc25e88d77dfa00b0e3e35a0dd67df1c2
-          fetch-depth: 0
+          ref: 4f128b3111f9254af25be04545124d03835568c3
           persist-credentials: false
-      - name: Stage only existing public research files
-        shell: bash
+      - name: Copy immutable official pair
         run: |
-          set -euo pipefail
-          mkdir -p /tmp/v9-readback/candidate /tmp/v9-readback/producer /tmp/v9-readback/source
-          cp -a data/alpha5d/research/v9/candidates/2026-12-16/16920400637/. /tmp/v9-readback/candidate/
-          for f in receipt.json review.json ranking.json; do
-            git show f2215ca59d60bf619484474385b51be3e92240c0:data/alpha5d/runs/20261216T030745/$f > /tmp/v9-readback/producer/$f
-          done
-          cp -a research/alpha5d_v9/runner_v3 /tmp/v9-readback/source/
-          git rev-parse HEAD > /tmp/v9-readback/archive_commit.txt
-          (cd /tmp/v9-readback && find candidate producer source -type f -print0 | sort -z | xargs -0 sha256sum > transfer.sha256)
+          mkdir -p /tmp/v9-publication/data/alpha5d/{cohorts,publications}
+          cp data/alpha5d/cohorts/2026-12-16.json /tmp/v9-publication/data/alpha5d/cohorts/
+          cp data/alpha5d/publications/2026-12-16-0850-evidence.json /tmp/v9-publication/data/alpha5d/publications/
+          sha256sum /tmp/v9-publication/data/alpha5d/{cohorts,publications}/*.json
       - uses: actions/upload-artifact@v4
         with:
-          name: v9-readback-16920400637-${{ matrix.copy }}
-          path: /tmp/v9-readback/
-          if-no-files-found: error
+          name: v9-formal-readback-20261216
+          path: /tmp/v9-publication/
           retention-days: 1
+          if-no-files-found: error
