@@ -1,0 +1,37 @@
+name: V9 isolated readback transfer 20261217
+on:
+  push:
+    branches: [research/v9-readback-20261217-17033297561]
+permissions:
+  contents: read
+jobs:
+  transfer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    strategy:
+      matrix:
+        copy: [original, independent]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 73feabc7b2ea33d0d72c39125b8d7cd240fa2127
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Stage only existing public research files
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/v9-readback/candidate /tmp/v9-readback/producer /tmp/v9-readback/source
+          cp -a data/alpha5d/research/v9/candidates/2026-12-17/17033297561/. /tmp/v9-readback/candidate/
+          for f in receipt.json review.json ranking.json; do
+            git show 74eb5bbc0eececd8e389119933ae0f37e1c9c830:data/alpha5d/runs/20261217T022006/$f > /tmp/v9-readback/producer/$f
+          done
+          cp -a research/alpha5d_v9/runner_v3 /tmp/v9-readback/source/
+          git rev-parse HEAD > /tmp/v9-readback/archive_commit.txt
+          (cd /tmp/v9-readback && find candidate producer source -type f -print0 | sort -z | xargs -0 sha256sum > transfer.sha256)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v9-readback-17033297561-${{ matrix.copy }}
+          path: /tmp/v9-readback/
+          if-no-files-found: error
+          retention-days: 1
