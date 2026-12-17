@@ -1,10 +1,32 @@
 {
-  "captured_at_beijing": "2026-12-17T15:54:39.032978+08:00",
+  "captured_at_beijing": "2026-12-17T17:24:42.676451+08:00",
   "node": "sz_a",
   "page": 14,
   "record_count": 100,
   "stock_pick_gate": "VERIFIED_CLOSED_DATASET",
   "records": {
+    "sz002833": {
+      "symbol": "sz002833",
+      "code": "002833",
+      "name": "弘亚数控",
+      "trade": "18.000",
+      "pricechange": 0.07,
+      "changepercent": 0.39,
+      "buy": "18.000",
+      "sell": "18.010",
+      "settlement": "17.930",
+      "open": "17.900",
+      "high": "18.220",
+      "low": "17.840",
+      "volume": 2642220,
+      "amount": 47754612,
+      "ticktime": "15:35:45",
+      "per": 17.822,
+      "pb": 2.587,
+      "mktcap": 772325.3862,
+      "nmc": 527519.8944,
+      "turnoverratio": 0.90158
+    },
     "sz002835": {
       "symbol": "sz002835",
       "code": "002835",
@@ -2182,28 +2204,6 @@
       "mktcap": 212697.62496,
       "nmc": 189793.697544,
       "turnoverratio": 0.76504
-    },
-    "sz002943": {
-      "symbol": "sz002943",
-      "code": "002943",
-      "name": "宇晶股份",
-      "trade": "25.210",
-      "pricechange": -0.09,
-      "changepercent": -0.356,
-      "buy": "25.200",
-      "sell": "25.210",
-      "settlement": "25.300",
-      "open": "25.310",
-      "high": "25.660",
-      "low": "25.000",
-      "volume": 7222270,
-      "amount": 182588620,
-      "ticktime": "15:35:45",
-      "per": 390.248,
-      "pb": 8.41,
-      "mktcap": 672693.525748,
-      "nmc": 475855.754145,
-      "turnoverratio": 3.82623
     }
   }
 }

@@ -1,10 +1,32 @@
 {
-  "captured_at_beijing": "2026-12-17T15:54:39.032978+08:00",
+  "captured_at_beijing": "2026-12-17T17:24:42.676451+08:00",
   "node": "sz_a",
   "page": 25,
   "record_count": 100,
   "stock_pick_gate": "VERIFIED_CLOSED_DATASET",
   "records": {
+    "sz300969": {
+      "symbol": "sz300969",
+      "code": "300969",
+      "name": "恒帅股份",
+      "trade": "101.880",
+      "pricechange": 1.69,
+      "changepercent": 1.687,
+      "buy": "101.870",
+      "sell": "101.880",
+      "settlement": "100.190",
+      "open": "99.680",
+      "high": "106.000",
+      "low": "99.680",
+      "volume": 4439413,
+      "amount": 459074754,
+      "ticktime": "15:35:45",
+      "per": 68.376,
+      "pb": 9.229,
+      "mktcap": 1672053.092928,
+      "nmc": 797468.766588,
+      "turnoverratio": 5.67154
+    },
     "sz300970": {
       "symbol": "sz300970",
       "code": "300970",
@@ -2182,28 +2204,6 @@
       "mktcap": 311840,
       "nmc": 220626.8,
       "turnoverratio": 1.20198
-    },
-    "sz301076": {
-      "symbol": "sz301076",
-      "code": "301076",
-      "name": "新瀚新材",
-      "trade": "20.750",
-      "pricechange": 1.69,
-      "changepercent": 8.867,
-      "buy": "20.740",
-      "sell": "20.750",
-      "settlement": "19.060",
-      "open": "19.070",
-      "high": "21.500",
-      "low": "19.070",
-      "volume": 14214304,
-      "amount": 291537296,
-      "ticktime": "15:35:45",
-      "per": 54.605,
-      "pb": 3.864,
-      "mktcap": 473451.577625,
-      "nmc": 316142.67985,
-      "turnoverratio": 9.32955
     }
   }
 }

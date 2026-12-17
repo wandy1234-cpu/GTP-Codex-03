@@ -1,10 +1,32 @@
 {
-  "captured_at_beijing": "2026-12-17T15:54:39.032978+08:00",
+  "captured_at_beijing": "2026-12-17T17:24:42.676451+08:00",
   "node": "sh_a",
   "page": 23,
   "record_count": 100,
   "stock_pick_gate": "VERIFIED_CLOSED_DATASET",
   "records": {
+    "sh688638": {
+      "symbol": "sh688638",
+      "code": "688638",
+      "name": "誉辰智能",
+      "trade": "29.970",
+      "pricechange": 0.36,
+      "changepercent": 1.216,
+      "buy": "29.970",
+      "sell": "30.000",
+      "settlement": "29.610",
+      "open": "29.650",
+      "high": "30.160",
+      "low": "29.280",
+      "volume": 465173,
+      "amount": 13823490,
+      "ticktime": "15:00:02",
+      "per": -11.031,
+      "pb": 2.337,
+      "mktcap": 167832,
+      "nmc": 79303.682934,
+      "turnoverratio": 1.75796
+    },
     "sh688639": {
       "symbol": "sh688639",
       "code": "688639",
@@ -2182,28 +2204,6 @@
       "mktcap": 883327.59242,
       "nmc": 97867.21588,
       "turnoverratio": 7.63624
-    },
-    "sh688807": {
-      "symbol": "sh688807",
-      "code": "688807",
-      "name": "优迅股份",
-      "trade": "158.800",
-      "pricechange": 4.11,
-      "changepercent": 2.657,
-      "buy": "158.800",
-      "sell": "158.970",
-      "settlement": "154.690",
-      "open": "155.500",
-      "high": "163.000",
-      "low": "155.000",
-      "volume": 1466094,
-      "amount": 232530065,
-      "ticktime": "15:34:58",
-      "per": 108.027,
-      "pb": 6.876,
-      "mktcap": 1270400,
-      "nmc": 254080,
-      "turnoverratio": 9.16309
     }
   }
 }

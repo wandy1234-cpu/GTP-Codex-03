@@ -1,10 +1,32 @@
 {
-  "captured_at_beijing": "2026-12-17T15:54:39.032978+08:00",
+  "captured_at_beijing": "2026-12-17T17:24:42.676451+08:00",
   "node": "sz_a",
   "page": 19,
   "record_count": 100,
   "stock_pick_gate": "VERIFIED_CLOSED_DATASET",
   "records": {
+    "sz300335": {
+      "symbol": "sz300335",
+      "code": "300335",
+      "name": "迪森股份",
+      "trade": "4.270",
+      "pricechange": 0,
+      "changepercent": 0,
+      "buy": "4.270",
+      "sell": "4.280",
+      "settlement": "4.270",
+      "open": "4.270",
+      "high": "4.370",
+      "low": "4.250",
+      "volume": 7974800,
+      "amount": 34183897,
+      "ticktime": "15:35:45",
+      "per": 47.444,
+      "pb": 1.062,
+      "mktcap": 203684.289676,
+      "nmc": 164036.304628,
+      "turnoverratio": 2.07591
+    },
     "sz300337": {
       "symbol": "sz300337",
       "code": "300337",
@@ -2182,28 +2204,6 @@
       "mktcap": 348385.22132,
       "nmc": 228869.33244,
       "turnoverratio": 2.10993
-    },
-    "sz300446": {
-      "symbol": "sz300446",
-      "code": "300446",
-      "name": "航天智造",
-      "trade": "10.800",
-      "pricechange": 0,
-      "changepercent": 0,
-      "buy": "10.800",
-      "sell": "10.810",
-      "settlement": "10.800",
-      "open": "10.810",
-      "high": "10.920",
-      "low": "10.780",
-      "volume": 3361400,
-      "amount": 36414294,
-      "ticktime": "15:35:45",
-      "per": 10.363,
-      "pb": 1.547,
-      "mktcap": 913042.91988,
-      "nmc": 912448.76328,
-      "turnoverratio": 0.39786
     }
   }
 }

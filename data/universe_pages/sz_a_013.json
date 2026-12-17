@@ -1,10 +1,32 @@
 {
-  "captured_at_beijing": "2026-12-17T15:54:39.032978+08:00",
+  "captured_at_beijing": "2026-12-17T17:24:42.676451+08:00",
   "node": "sz_a",
   "page": 13,
   "record_count": 100,
   "stock_pick_gate": "VERIFIED_CLOSED_DATASET",
   "records": {
+    "sz002717": {
+      "symbol": "sz002717",
+      "code": "002717",
+      "name": "*ST岭南",
+      "trade": "0.000",
+      "pricechange": "0.000",
+      "changepercent": "0.000",
+      "buy": "0.000",
+      "sell": "0.000",
+      "settlement": "0.450",
+      "open": "0.000",
+      "high": "0.000",
+      "low": "0.000",
+      "volume": 0,
+      "amount": 0,
+      "ticktime": "16:34:00",
+      "per": -0.351,
+      "pb": -0.465,
+      "mktcap": 81910.51011,
+      "nmc": 80502.38397,
+      "turnoverratio": 0
+    },
     "sz002718": {
       "symbol": "sz002718",
       "code": "002718",
@@ -2182,28 +2204,6 @@
       "mktcap": 1809712.163364,
       "nmc": 1226978.552478,
       "turnoverratio": 1.69054
-    },
-    "sz002833": {
-      "symbol": "sz002833",
-      "code": "002833",
-      "name": "弘亚数控",
-      "trade": "18.000",
-      "pricechange": 0.07,
-      "changepercent": 0.39,
-      "buy": "18.000",
-      "sell": "18.010",
-      "settlement": "17.930",
-      "open": "17.900",
-      "high": "18.220",
-      "low": "17.840",
-      "volume": 2642220,
-      "amount": 47754612,
-      "ticktime": "15:35:45",
-      "per": 17.822,
-      "pb": 2.587,
-      "mktcap": 772325.3862,
-      "nmc": 527519.8944,
-      "turnoverratio": 0.90158
     }
   }
 }

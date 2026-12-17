@@ -1,10 +1,32 @@
 {
-  "captured_at_beijing": "2026-12-17T15:54:39.032978+08:00",
+  "captured_at_beijing": "2026-12-17T17:24:42.676451+08:00",
   "node": "sz_a",
   "page": 23,
   "record_count": 100,
   "stock_pick_gate": "VERIFIED_CLOSED_DATASET",
   "records": {
+    "sz300760": {
+      "symbol": "sz300760",
+      "code": "300760",
+      "name": "迈瑞医疗",
+      "trade": "181.650",
+      "pricechange": -2.66,
+      "changepercent": -1.443,
+      "buy": "181.640",
+      "sell": "181.650",
+      "settlement": "184.310",
+      "open": "184.390",
+      "high": "186.280",
+      "low": "180.790",
+      "volume": 6464291,
+      "amount": 1183207564,
+      "ticktime": "15:35:45",
+      "per": 27.053,
+      "pb": 5.342,
+      "mktcap": 22012336.664115,
+      "nmc": 21991677.863925,
+      "turnoverratio": 0.53395
+    },
     "sz300761": {
       "symbol": "sz300761",
       "code": "300761",
@@ -2182,28 +2204,6 @@
       "mktcap": 479268.073592,
       "nmc": 394390.828172,
       "turnoverratio": 7.8905
-    },
-    "sz300863": {
-      "symbol": "sz300863",
-      "code": "300863",
-      "name": "卡倍亿",
-      "trade": "35.120",
-      "pricechange": 0.18,
-      "changepercent": 0.515,
-      "buy": "35.100",
-      "sell": "35.120",
-      "settlement": "34.940",
-      "open": "34.960",
-      "high": "35.580",
-      "low": "34.800",
-      "volume": 2084115,
-      "amount": 73522712,
-      "ticktime": "15:35:45",
-      "per": 54.031,
-      "pb": 6.204,
-      "mktcap": 918058.546304,
-      "nmc": 881697.816408,
-      "turnoverratio": 0.83015
     }
   }
 }

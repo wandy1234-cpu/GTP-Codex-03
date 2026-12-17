@@ -1,10 +1,32 @@
 {
-  "captured_at_beijing": "2026-12-17T15:54:39.032978+08:00",
+  "captured_at_beijing": "2026-12-17T17:24:42.676451+08:00",
   "node": "sz_a",
   "page": 16,
   "record_count": 100,
   "stock_pick_gate": "VERIFIED_CLOSED_DATASET",
   "records": {
+    "sz300007": {
+      "symbol": "sz300007",
+      "code": "300007",
+      "name": "汉威科技",
+      "trade": "41.070",
+      "pricechange": -0.98,
+      "changepercent": -2.331,
+      "buy": "41.070",
+      "sell": "41.080",
+      "settlement": "42.050",
+      "open": "41.000",
+      "high": "43.280",
+      "low": "40.800",
+      "volume": 37398458,
+      "amount": 1569704294,
+      "ticktime": "15:35:45",
+      "per": 83.816,
+      "pb": 4.465,
+      "mktcap": 1344819.157233,
+      "nmc": 1175886.681921,
+      "turnoverratio": 13.0621
+    },
     "sz300008": {
       "symbol": "sz300008",
       "code": "300008",
@@ -2182,28 +2204,6 @@
       "mktcap": 776140.35902,
       "nmc": 565330.69625,
       "turnoverratio": 0.67506
-    },
-    "sz300120": {
-      "symbol": "sz300120",
-      "code": "300120",
-      "name": "经纬辉开",
-      "trade": "6.510",
-      "pricechange": 0.24,
-      "changepercent": 3.828,
-      "buy": "6.500",
-      "sell": "6.510",
-      "settlement": "6.270",
-      "open": "6.310",
-      "high": "6.680",
-      "low": "6.200",
-      "volume": 28019119,
-      "amount": 179284909,
-      "ticktime": "15:35:45",
-      "per": -7.722,
-      "pb": 1.511,
-      "mktcap": 373930.447779,
-      "nmc": 343157.562552,
-      "turnoverratio": 5.31547
     }
   }
 }

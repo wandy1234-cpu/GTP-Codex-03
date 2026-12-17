@@ -1,10 +1,32 @@
 {
-  "captured_at_beijing": "2026-12-17T15:54:39.032978+08:00",
+  "captured_at_beijing": "2026-12-17T17:24:42.676451+08:00",
   "node": "sz_a",
   "page": 28,
   "record_count": 100,
   "stock_pick_gate": "VERIFIED_CLOSED_DATASET",
   "records": {
+    "sz301315": {
+      "symbol": "sz301315",
+      "code": "301315",
+      "name": "威士顿",
+      "trade": "30.390",
+      "pricechange": 0.21,
+      "changepercent": 0.696,
+      "buy": "30.370",
+      "sell": "30.390",
+      "settlement": "30.180",
+      "open": "30.450",
+      "high": "30.720",
+      "low": "30.250",
+      "volume": 1253293,
+      "amount": 38187963,
+      "ticktime": "15:35:45",
+      "per": 92.54,
+      "pb": 2.649,
+      "mktcap": 267432,
+      "nmc": 245551.2,
+      "turnoverratio": 1.55111
+    },
     "sz301316": {
       "symbol": "sz301316",
       "code": "301316",
@@ -2182,28 +2204,6 @@
       "mktcap": 3668474.04,
       "nmc": 2320127.90874,
       "turnoverratio": 9.46648
-    },
-    "sz301512": {
-      "symbol": "sz301512",
-      "code": "301512",
-      "name": "智信精密",
-      "trade": "32.800",
-      "pricechange": 0.02,
-      "changepercent": 0.061,
-      "buy": "32.800",
-      "sell": "32.820",
-      "settlement": "32.780",
-      "open": "32.930",
-      "high": "33.500",
-      "low": "32.540",
-      "volume": 1710060,
-      "amount": 56281941,
-      "ticktime": "15:35:45",
-      "per": 50.462,
-      "pb": 2.404,
-      "mktcap": 244906.9728,
-      "nmc": 159805.7328,
-      "turnoverratio": 3.50988
     }
   }
 }

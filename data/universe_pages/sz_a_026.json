@@ -1,10 +1,32 @@
 {
-  "captured_at_beijing": "2026-12-17T15:54:39.032978+08:00",
+  "captured_at_beijing": "2026-12-17T17:24:42.676451+08:00",
   "node": "sz_a",
   "page": 26,
   "record_count": 100,
   "stock_pick_gate": "VERIFIED_CLOSED_DATASET",
   "records": {
+    "sz301076": {
+      "symbol": "sz301076",
+      "code": "301076",
+      "name": "新瀚新材",
+      "trade": "20.750",
+      "pricechange": 1.69,
+      "changepercent": 8.867,
+      "buy": "20.740",
+      "sell": "20.750",
+      "settlement": "19.060",
+      "open": "19.070",
+      "high": "21.500",
+      "low": "19.070",
+      "volume": 14214304,
+      "amount": 291537296,
+      "ticktime": "15:35:45",
+      "per": 54.605,
+      "pb": 3.864,
+      "mktcap": 473451.577625,
+      "nmc": 316142.67985,
+      "turnoverratio": 9.32955
+    },
     "sz301077": {
       "symbol": "sz301077",
       "code": "301077",
@@ -2182,28 +2204,6 @@
       "mktcap": 428528.243649,
       "nmc": 327658.726611,
       "turnoverratio": 2.2707
-    },
-    "sz301195": {
-      "symbol": "sz301195",
-      "code": "301195",
-      "name": "北路智控",
-      "trade": "26.700",
-      "pricechange": 0.63,
-      "changepercent": 2.417,
-      "buy": "26.700",
-      "sell": "26.740",
-      "settlement": "26.070",
-      "open": "26.110",
-      "high": "26.840",
-      "low": "26.100",
-      "volume": 1048171,
-      "amount": 27932619,
-      "ticktime": "15:35:45",
-      "per": 23.217,
-      "pb": 1.441,
-      "mktcap": 352626.4728,
-      "nmc": 234131.84076,
-      "turnoverratio": 1.19532
     }
   }
 }

@@ -1,10 +1,32 @@
 {
-  "captured_at_beijing": "2026-12-17T15:54:39.032978+08:00",
+  "captured_at_beijing": "2026-12-17T17:24:42.676451+08:00",
   "node": "sz_a",
   "page": 20,
   "record_count": 100,
   "stock_pick_gate": "VERIFIED_CLOSED_DATASET",
   "records": {
+    "sz300446": {
+      "symbol": "sz300446",
+      "code": "300446",
+      "name": "航天智造",
+      "trade": "10.800",
+      "pricechange": 0,
+      "changepercent": 0,
+      "buy": "10.800",
+      "sell": "10.810",
+      "settlement": "10.800",
+      "open": "10.810",
+      "high": "10.920",
+      "low": "10.780",
+      "volume": 3361400,
+      "amount": 36414294,
+      "ticktime": "15:35:45",
+      "per": 10.363,
+      "pb": 1.547,
+      "mktcap": 913042.91988,
+      "nmc": 912448.76328,
+      "turnoverratio": 0.39786
+    },
     "sz300447": {
       "symbol": "sz300447",
       "code": "300447",
@@ -2182,28 +2204,6 @@
       "mktcap": 178542.26,
       "nmc": 136651.276775,
       "turnoverratio": 2.3909
-    },
-    "sz300550": {
-      "symbol": "sz300550",
-      "code": "300550",
-      "name": "和仁科技",
-      "trade": "10.540",
-      "pricechange": 0.04,
-      "changepercent": 0.381,
-      "buy": "10.540",
-      "sell": "10.550",
-      "settlement": "10.500",
-      "open": "10.510",
-      "high": "10.670",
-      "low": "10.490",
-      "volume": 3181572,
-      "amount": 33631909,
-      "ticktime": "15:35:45",
-      "per": 58.556,
-      "pb": 2.56,
-      "mktcap": 276738.388614,
-      "nmc": 276481.444494,
-      "turnoverratio": 1.21288
     }
   }
 }

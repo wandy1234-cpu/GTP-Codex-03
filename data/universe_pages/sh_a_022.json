@@ -1,10 +1,32 @@
 {
-  "captured_at_beijing": "2026-12-17T15:54:39.032978+08:00",
+  "captured_at_beijing": "2026-12-17T17:24:42.676451+08:00",
   "node": "sh_a",
   "page": 22,
   "record_count": 100,
   "stock_pick_gate": "VERIFIED_CLOSED_DATASET",
   "records": {
+    "sh688513": {
+      "symbol": "sh688513",
+      "code": "688513",
+      "name": "苑东生物",
+      "trade": "38.500",
+      "pricechange": 0.1,
+      "changepercent": 0.26,
+      "buy": "38.380",
+      "sell": "38.500",
+      "settlement": "38.400",
+      "open": "38.500",
+      "high": "38.840",
+      "low": "38.350",
+      "volume": 680562,
+      "amount": 26223256,
+      "ticktime": "15:00:01",
+      "per": 23.62,
+      "pb": 2.27,
+      "mktcap": 678657.9877,
+      "nmc": 678657.9877,
+      "turnoverratio": 0.38608
+    },
     "sh688515": {
       "symbol": "sh688515",
       "code": "688515",
@@ -2182,28 +2204,6 @@
       "mktcap": 412332.083884,
       "nmc": 412332.083884,
       "turnoverratio": 7.02349
-    },
-    "sh688638": {
-      "symbol": "sh688638",
-      "code": "688638",
-      "name": "誉辰智能",
-      "trade": "29.970",
-      "pricechange": 0.36,
-      "changepercent": 1.216,
-      "buy": "29.970",
-      "sell": "30.000",
-      "settlement": "29.610",
-      "open": "29.650",
-      "high": "30.160",
-      "low": "29.280",
-      "volume": 465173,
-      "amount": 13823490,
-      "ticktime": "15:00:02",
-      "per": -11.031,
-      "pb": 2.337,
-      "mktcap": 167832,
-      "nmc": 79303.682934,
-      "turnoverratio": 1.75796
     }
   }
 }

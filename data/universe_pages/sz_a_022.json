@@ -1,10 +1,32 @@
 {
-  "captured_at_beijing": "2026-12-17T15:54:39.032978+08:00",
+  "captured_at_beijing": "2026-12-17T17:24:42.676451+08:00",
   "node": "sz_a",
   "page": 22,
   "record_count": 100,
   "stock_pick_gate": "VERIFIED_CLOSED_DATASET",
   "records": {
+    "sz300653": {
+      "symbol": "sz300653",
+      "code": "300653",
+      "name": "正海生物",
+      "trade": "12.460",
+      "pricechange": 0.07,
+      "changepercent": 0.565,
+      "buy": "12.450",
+      "sell": "12.470",
+      "settlement": "12.390",
+      "open": "12.500",
+      "high": "12.500",
+      "low": "12.390",
+      "volume": 550075,
+      "amount": 6847937,
+      "ticktime": "15:35:45",
+      "per": 27.087,
+      "pb": 2.525,
+      "mktcap": 224280,
+      "nmc": 224280,
+      "turnoverratio": 0.3056
+    },
     "sz300654": {
       "symbol": "sz300654",
       "code": "300654",
@@ -2182,28 +2204,6 @@
       "mktcap": 8414759.01624,
       "nmc": 6503746.34932,
       "turnoverratio": 1.47445
-    },
-    "sz300760": {
-      "symbol": "sz300760",
-      "code": "300760",
-      "name": "迈瑞医疗",
-      "trade": "181.650",
-      "pricechange": -2.66,
-      "changepercent": -1.443,
-      "buy": "181.640",
-      "sell": "181.650",
-      "settlement": "184.310",
-      "open": "184.390",
-      "high": "186.280",
-      "low": "180.790",
-      "volume": 6464291,
-      "amount": 1183207564,
-      "ticktime": "15:35:45",
-      "per": 27.053,
-      "pb": 5.342,
-      "mktcap": 22012336.664115,
-      "nmc": 21991677.863925,
-      "turnoverratio": 0.53395
     }
   }
 }

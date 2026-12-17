@@ -1,10 +1,32 @@
 {
-  "captured_at_beijing": "2026-12-17T15:54:39.032978+08:00",
+  "captured_at_beijing": "2026-12-17T17:24:42.676451+08:00",
   "node": "sz_a",
   "page": 17,
   "record_count": 100,
   "stock_pick_gate": "VERIFIED_CLOSED_DATASET",
   "records": {
+    "sz300120": {
+      "symbol": "sz300120",
+      "code": "300120",
+      "name": "经纬辉开",
+      "trade": "6.510",
+      "pricechange": 0.24,
+      "changepercent": 3.828,
+      "buy": "6.500",
+      "sell": "6.510",
+      "settlement": "6.270",
+      "open": "6.310",
+      "high": "6.680",
+      "low": "6.200",
+      "volume": 28019119,
+      "amount": 179284909,
+      "ticktime": "15:35:45",
+      "per": -7.722,
+      "pb": 1.511,
+      "mktcap": 373930.447779,
+      "nmc": 343157.562552,
+      "turnoverratio": 5.31547
+    },
     "sz300121": {
       "symbol": "sz300121",
       "code": "300121",
@@ -2182,28 +2204,6 @@
       "mktcap": 302848.64883,
       "nmc": 300750.56193,
       "turnoverratio": 1.29478
-    },
-    "sz300226": {
-      "symbol": "sz300226",
-      "code": "300226",
-      "name": "上海钢联",
-      "trade": "14.810",
-      "pricechange": 0.02,
-      "changepercent": 0.135,
-      "buy": "14.810",
-      "sell": "14.840",
-      "settlement": "14.790",
-      "open": "14.860",
-      "high": "15.030",
-      "low": "14.810",
-      "volume": 3211307,
-      "amount": 47902634,
-      "ticktime": "15:35:45",
-      "per": 22.104,
-      "pb": 2.431,
-      "mktcap": 566431.710586,
-      "nmc": 545214.938649,
-      "turnoverratio": 0.87231
     }
   }
 }
