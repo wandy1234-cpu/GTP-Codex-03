@@ -1,0 +1,26 @@
+name: V9 final readback 20261217
+on:
+  push:
+    branches: [research/v9-final-readback-20261217]
+permissions:
+  contents: read
+jobs:
+  readback:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 7a5181f2e6048fe5d008a6d9c919f17371864a86
+      - name: Copy immutable public records
+        run: |
+          mkdir -p /tmp/published/data/alpha5d/{cohorts,publications}
+          cp data/alpha5d/cohorts/2026-12-17.json /tmp/published/data/alpha5d/cohorts/
+          cp data/alpha5d/publications/2026-12-17-0850-evidence.json /tmp/published/data/alpha5d/publications/
+          cd /tmp/published
+          sha256sum data/alpha5d/cohorts/2026-12-17.json data/alpha5d/publications/2026-12-17-0850-evidence.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v9-final-readback-20261217
+          path: /tmp/published/
+          if-no-files-found: error
+          retention-days: 1
