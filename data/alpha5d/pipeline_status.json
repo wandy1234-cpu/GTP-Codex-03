@@ -1,38 +1,29 @@
 {
   "adapter_version": "alpha5d-pipeline-1.1.2",
-  "run_id": "20261217T132205",
-  "stage": "evidence_review",
-  "started_at": "2026-12-17T13:22:05.612218+08:00",
-  "forecast_date": "2026-12-17",
-  "previous_session": "2026-12-16",
+  "run_id": "20261217T223529",
+  "stage": "industry",
+  "started_at": "2026-12-17T22:35:29.829503+08:00",
+  "forecast_date": "2026-12-18",
+  "previous_session": "2026-12-17",
   "sessions": [
-    "2026-12-17",
     "2026-12-18",
     "2026-12-21",
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
   ],
   "calendar_source": "https://www.sse.com.cn/disclosure/dealinstruc/closed/c/c_20251222_10802510.shtml",
-  "status": "COMPLETE",
+  "status": "INCOMPLETE",
   "run_kind": "late_research",
   "market_snapshot_audit": {
-    "security_date": "2026-12-16",
-    "captured_at": "2026-12-16T23:44:08.887797+08:00",
-    "sha256": "b6ae2ada7669caf3f0562a171e4c87653327c100c67c284c7d6e23705e450c4d",
+    "security_date": "2026-12-17",
+    "captured_at": "2026-12-17T22:00:42.166694+08:00",
+    "sha256": "883184961fc60109b5a639720b8c4722c70477edd28eeab94c865275ac19969a",
     "frozen_samples_verified": 20,
-    "source": "data/alpha5d/market/2026-12-16.json",
-    "recovered_attempts_backed_by_identical_raw_shards": [
-      {
-        "node": "sz_a",
-        "page": 8,
-        "original_errors": [
-          "TimeoutError: The read operation timed out"
-        ],
-        "verified_recovery_from": "data/universe_pages/sz_a_008.json"
-      }
-    ]
+    "source": "data/universe_latest.json",
+    "recovered_attempts_backed_by_identical_raw_shards": []
   },
-  "raw_count": 5222,
+  "raw_count": 5223,
   "coverage": {
     "sh_a": {
       "successful_pages": [
@@ -64,7 +55,7 @@
       "terminal_page": 24,
       "terminal_verified": true,
       "missing_pages": [],
-      "raw_rows": 2317,
+      "raw_rows": 2318,
       "page_counts": [
         100,
         100,
@@ -89,7 +80,7 @@
         100,
         100,
         100,
-        17
+        18
       ],
       "source_urls": [
         "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=1&num=100&sort=symbol&asc=1&node=sh_a",
@@ -222,9 +213,9 @@
     }
   },
   "session_halt_audit": {
-    "security_date": "2026-12-16",
+    "security_date": "2026-12-17",
     "source_urls": [
-      "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_CUSTOM_SUSPEND_DATA_INTERFACE&columns=ALL&pageNumber=1&pageSize=500&source=WEB&client=WEB&filter=%28MARKET%3D%22%E5%85%A8%E9%83%A8%22%29%28DATETIME%3D%272026-12-16%27%29"
+      "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_CUSTOM_SUSPEND_DATA_INTERFACE&columns=ALL&pageNumber=1&pageSize=500&source=WEB&client=WEB&filter=%28MARKET%3D%22%E5%85%A8%E9%83%A8%22%29%28DATETIME%3D%272026-12-17%27%29"
     ],
     "rows": 6,
     "provider_rows": [
@@ -315,14 +306,13 @@
     ],
     "whole_session_nontrading_codes": [
       "sh600180",
-      "sh603183",
       "sh603213",
       "sh603359",
       "sh688311",
       "sz301611"
     ],
     "complete": true,
-    "forecast_session": "2026-12-17",
+    "forecast_session": "2026-12-18",
     "known_forecast_whole_session_codes": [
       "sh600180",
       "sh603213",
@@ -334,193 +324,36 @@
   "history_success": 5026,
   "history_missing": {},
   "industry_source_audit": {
-    "required_codes": 5014,
-    "attempts": [],
-    "classification": "Eastmoney first-level industry",
-    "fallback": false,
-    "source_url": "https://82.push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90+t%3A2+f%3A%2150&fields=f12%2Cf13%2Cf14",
-    "covered_required_codes": 5014,
-    "membership_count": 5225,
-    "snapshot": {
-      "route": "verified_recent_snapshot",
-      "snapshot_path": "data/alpha5d/industry/2026-12-10-191747-bd02018ca1ac.json",
-      "observed_at": "2026-12-10T19:17:47.894817+08:00",
-      "boards_sha256": "bd02018ca1acd4ff9cd323bb1db5c516025cc93f720c92c2a09af80b5fa02dd6",
-      "live_error": "Current level1 industry membership incomplete: [\"Industry/profile access failed: [{'url': 'https://82.push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1211+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://79.push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1211+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1211+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'HTTPError: HTTP Error 502: Bad Gateway'}]\", \"Industry/profile access failed: [{'url': 'https://82.push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK0433+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://79.push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK0433+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK0433+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'HTTPError: HTTP Error 502: Bad Gateway'}]\", \"Industry/profile access failed: [{'url': 'https://82.push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1213+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://79.push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1213+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1213+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'HTTPError: HTTP Error 502: Bad Gateway'}]\", \"Industry/profile access failed: [{'url': 'https://82.push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1207+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://79.push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1207+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1207+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'HTTPError: HTTP Error 502: Bad Gateway'}]\", \"Industry/profile access failed: [{'url': 'https://82.push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1201+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://79.push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1201+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1201+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'HTTPError: HTTP Error 502: Bad Gateway'}]\", \"Industry/profile access failed: [{'url': 'https://82.push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK0478+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://79.push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK0478+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK0478+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'HTTPError: HTTP Error 502: Bad Gateway'}]\", \"Industry/profile access failed: [{'url': 'https://82.push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK0436+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://79.push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK0436+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK0436+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'HTTPError: HTTP Error 502: Bad Gateway'}]\", \"Industry/profile access failed: [{'url': 'https://82.push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1206+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://79.push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1206+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1206+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'HTTPError: HTTP Error 502: Bad Gateway'}]\"]"
-    }
+    "required_codes": 5016,
+    "attempts": [
+      {
+        "source": "Eastmoney first-level industry",
+        "error": "Current level1 industry membership incomplete: [\"Industry/profile access failed: [{'url': 'https://82.push2.eastmoney.com/api/qt/clist/get?pn=5&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1201+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://79.push2.eastmoney.com/api/qt/clist/get?pn=5&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1201+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://push2.eastmoney.com/api/qt/clist/get?pn=5&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1201+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'HTTPError: HTTP Error 502: Bad Gateway'}]\", \"Industry/profile access failed: [{'url': 'https://82.push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1211+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://79.push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1211+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1211+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'HTTPError: HTTP Error 502: Bad Gateway'}]\", \"Industry/profile access failed: [{'url': 'https://82.push2.eastmoney.com/api/qt/clist/get?pn=3&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1216+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://79.push2.eastmoney.com/api/qt/clist/get?pn=3&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1216+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://push2.eastmoney.com/api/qt/clist/get?pn=3&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1216+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'HTTPError: HTTP Error 502: Bad Gateway'}]\", \"Industry/profile access failed: [{'url': 'https://82.push2.eastmoney.com/api/qt/clist/get?pn=5&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1205+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://79.push2.eastmoney.com/api/qt/clist/get?pn=5&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1205+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://push2.eastmoney.com/api/qt/clist/get?pn=5&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1205+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'HTTPError: HTTP Error 502: Bad Gateway'}]\", \"Industry/profile access failed: [{'url': 'https://82.push2.eastmoney.com/api/qt/clist/get?pn=5&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1206+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://79.push2.eastmoney.com/api/qt/clist/get?pn=5&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1206+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://push2.eastmoney.com/api/qt/clist/get?pn=5&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1206+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'HTTPError: HTTP Error 502: Bad Gateway'}]\"]"
+      },
+      {
+        "source": "Sina industry",
+        "error": "Industry map incomplete: 2621 missing; first=['sh600025', 'sh600032', 'sh600071', 'sh600158', 'sh600392', 'sh600661', 'sh600679', 'sh600901', 'sh600903', 'sh600905', 'sh600906', 'sh600908', 'sh600909', 'sh600916', 'sh600918', 'sh600919', 'sh600925', 'sh600926', 'sh600927', 'sh600928']"
+      }
+    ]
   },
-  "technical_warmup_codes": [
-    "sh688837"
-  ],
-  "input_sha256": "a513fbfd96c9bf9a27d63a943e45b90ef7b08d8ab3614c360a60a12638b6231d",
-  "ranking_path": "data/alpha5d/runs/20261217T132205/ranking.json",
-  "ranker_version": "V8.0-bootstrap-1",
-  "top5": [
-    {
-      "symbol": "sh603040",
-      "name": "新坐标",
-      "sector": "汽车",
-      "score": 88.05601545,
-      "features": {
-        "r5": 0.11726857617268571,
-        "r10": 0.3802564102564101,
-        "r20": 0.5334757419136442,
-        "breakout": 0.0766,
-        "close_pos": 1.0,
-        "volume_ratio": 1.4723014224921969,
-        "trend": 0.08737516127490808,
-        "above_ma10": true,
-        "overheat": 0.03279097361077535,
-        "sector": "汽车"
-      },
-      "penalty": 0.0,
-      "reference_raw_close": 53.83,
-      "catalyst_points": 0,
-      "earnings_points": 0,
-      "rank": 1
-    },
-    {
-      "symbol": "sz002472",
-      "name": "双环传动",
-      "sector": "汽车",
-      "score": 87.22461369,
-      "features": {
-        "r5": 0.1897705544933077,
-        "r10": 0.2064953950557442,
-        "r20": 0.33565870673463905,
-        "breakout": 0.10011049723756904,
-        "close_pos": 1.0,
-        "volume_ratio": 1.2993767406975343,
-        "trend": 0.03457660065605639,
-        "above_ma10": true,
-        "overheat": 0.01914838649067599,
-        "sector": "汽车"
-      },
-      "penalty": 0.0,
-      "reference_raw_close": 49.78,
-      "catalyst_points": 0,
-      "earnings_points": 0,
-      "rank": 2
-    },
-    {
-      "symbol": "sh603915",
-      "name": "国茂股份",
-      "sector": "机械设备",
-      "score": 85.66429174,
-      "features": {
-        "r5": 0.25589225589225584,
-        "r10": 0.3426925845932325,
-        "r20": 0.3990997749437357,
-        "breakout": 0.0,
-        "close_pos": 0.7584269662921347,
-        "volume_ratio": 2.47088038775372,
-        "trend": 0.09231635237827196,
-        "above_ma10": true,
-        "overheat": 0.05136562741561437,
-        "sector": "机械设备"
-      },
-      "penalty": 0.0,
-      "reference_raw_close": 18.65,
-      "catalyst_points": 0,
-      "earnings_points": 0,
-      "rank": 3
-    },
-    {
-      "symbol": "sz300258",
-      "name": "精锻科技",
-      "sector": "汽车",
-      "score": 85.61911332,
-      "features": {
-        "r5": 0.4051407588739291,
-        "r10": 0.3666666666666667,
-        "r20": 0.3650416171224733,
-        "breakout": -0.0008703220191470518,
-        "close_pos": 0.6527777777777781,
-        "volume_ratio": 2.411038618251265,
-        "trend": 0.09312530472940028,
-        "above_ma10": true,
-        "overheat": 0.1301070472792151,
-        "sector": "汽车"
-      },
-      "penalty": 0.0,
-      "reference_raw_close": 11.48,
-      "catalyst_points": 0,
-      "earnings_points": 0,
-      "rank": 4
-    },
-    {
-      "symbol": "sh600256",
-      "name": "广汇能源",
-      "sector": "煤炭",
-      "score": 85.32087119,
-      "features": {
-        "r5": 0.08287292817679548,
-        "r10": 0.17365269461077837,
-        "r20": 0.19512195121951215,
-        "breakout": 0.05234899328859055,
-        "close_pos": 0.9069767441860463,
-        "volume_ratio": 1.2081543709427673,
-        "trend": 0.04330651060716906,
-        "above_ma10": true,
-        "overheat": 0.0,
-        "sector": "煤炭"
-      },
-      "penalty": 0.0,
-      "reference_raw_close": 7.84,
-      "catalyst_points": 0,
-      "earnings_points": 0,
-      "rank": 5
-    }
-  ],
-  "errors": [],
-  "publication_state": "AWAITING_EVIDENCE_REVIEW",
-  "review_path": "data/alpha5d/runs/20261217T132205/review.json",
-  "generated_at": "2026-12-17T13:22:42.391118+08:00",
-  "provider_route_health": {
-    "eastmoney_daily": {
-      "attempted": 12,
-      "succeeded": 12,
-      "failed": 0,
-      "data_errors": 0,
-      "consecutive_failures": 0,
-      "circuit_open": false
-    },
-    "sample_eastmoney_daily": {
-      "attempted": 8,
-      "succeeded": 0,
-      "failed": 8,
-      "data_errors": 0,
-      "consecutive_failures": 8,
-      "circuit_open": true
-    },
-    "sample_sina_klc2": {
-      "attempted": 20,
-      "succeeded": 20,
-      "failed": 0,
-      "data_errors": 0,
-      "consecutive_failures": 0,
-      "circuit_open": false
-    }
-  },
-  "industry_classification": "Eastmoney first-level industry",
-  "verified_sample_count": 20,
-  "is_0850_live_prediction": false,
+  "failed_stage": "industry",
+  "error": "ValueError: All coherent industry sources incomplete: [{\"source\": \"Eastmoney first-level industry\", \"error\": \"Current level1 industry membership incomplete: [\\\"Industry/profile access failed: [{'url': 'https://82.push2.eastmoney.com/api/qt/clist/get?pn=5&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1201+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://79.push2.eastmoney.com/api/qt/clist/get?pn=5&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1201+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://push2.eastmoney.com/api/qt/clist/get?pn=5&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1201+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'HTTPError: HTTP Error 502: Bad Gateway'}]\\\", \\\"Industry/profile access failed: [{'url': 'https://82.push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1211+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://79.push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1211+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1211+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'HTTPError: HTTP Error 502: Bad Gateway'}]\\\", \\\"Industry/profile access failed: [{'url': 'https://82.push2.eastmoney.com/api/qt/clist/get?pn=3&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1216+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://79.push2.eastmoney.com/api/qt/clist/get?pn=3&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1216+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://push2.eastmoney.com/api/qt/clist/get?pn=3&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1216+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'HTTPError: HTTP Error 502: Bad Gateway'}]\\\", \\\"Industry/profile access failed: [{'url': 'https://82.push2.eastmoney.com/api/qt/clist/get?pn=5&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1205+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://79.push2.eastmoney.com/api/qt/clist/get?pn=5&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1205+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://push2.eastmoney.com/api/qt/clist/get?pn=5&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1205+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'HTTPError: HTTP Error 502: Bad Gateway'}]\\\", \\\"Industry/profile access failed: [{'url': 'https://82.push2.eastmoney.com/api/qt/clist/get?pn=5&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1206+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://79.push2.eastmoney.com/api/qt/clist/get?pn=5&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1206+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://push2.eastmoney.com/api/qt/clist/get?pn=5&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=b%3ABK1206+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'HTTPError: HTTP Error 502: Bad Gateway'}]\\\"]\"}, {\"source\": \"Sina industry\", \"error\": \"Industry map incomplete: 2621 missing; first=['sh600025', 'sh600032', 'sh600071', 'sh600158', 'sh600392', 'sh600661', 'sh600679', 'sh600901', 'sh600903', 'sh600905', 'sh600906', 'sh600908', 'sh600909', 'sh600916', 'sh600918', 'sh600919', 'sh600925', 'sh600926', 'sh600927', 'sh600928']\"}]",
   "formal_top5_allowed": false,
-  "ended_at": "2026-12-17T13:22:59.674050+08:00",
+  "ended_at": "2026-12-17T22:37:58.920414+08:00",
   "retrieval_progress": {
-    "attempted": 12,
-    "succeeded": 12,
+    "attempted": 17,
+    "succeeded": 17,
     "failed": 0,
     "consecutive_failures": 0,
     "circuit_open": false,
     "circuit_scope": "per_provider_only",
     "last_error": null,
-    "recorded_at": "2026-12-17T13:22:59.821831+08:00"
+    "recorded_at": "2026-12-17T22:37:58.921119+08:00"
   },
   "cached_history_files": 5026,
-  "workflow_run_id": "49982880573",
+  "workflow_run_id": "50077151094",
   "workflow_run_attempt": "1",
-  "evidence_artifact_name": "alpha5d-public-evidence-49982880573-1",
-  "source_commit": "5a274872332a72f85c393a361b1d0168378f5e7d",
-  "persisted_at": "2026-12-17T05:23:28.724739+00:00"
+  "evidence_artifact_name": "alpha5d-public-evidence-50077151094-1",
+  "source_commit": "d09716032754e4c10c75672e6bc2ea7c1aa2f969",
+  "persisted_at": "2026-12-17T14:38:21.113149+00:00"
 }
