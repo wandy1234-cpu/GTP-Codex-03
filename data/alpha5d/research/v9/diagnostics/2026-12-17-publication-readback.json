@@ -1,0 +1,69 @@
+{
+  "status": "FORMAL_RESEARCH_READBACK_VERIFIED",
+  "forecast_date": "2026-12-17",
+  "publication_commit": "7a5181f2e6048fe5d008a6d9c919f17371864a86",
+  "publication_committed_at": "2026-12-17T00:51:57Z",
+  "checked_at": "2026-12-17T08:52:57.758178+08:00",
+  "freeze_verified_at": "2026-12-17T08:50:29.087578+08:00",
+  "files_sha256": {
+    "data/alpha5d/cohorts/2026-12-17.json": "a4948a4e5bc80c3eba4eadcc2dfbafe00bcccc89e6304bb4ed44d9d71267898d",
+    "data/alpha5d/publications/2026-12-17-0850-evidence.json": "3000d29296fdb4dcd6b2edc42900af504f45a06be3448591603f93831f85ba28"
+  },
+  "input_sha256": "947c47bc75dca3c711d1853178c17a4240919152d9fc2ab6fed9ed6d8c7b83f6",
+  "model_sha256": "ae4f81ce6922a22a7eb76c556376a4899b109461d93f7e703a4a17aac4e7ca46",
+  "top5": [
+    {
+      "rank": 1,
+      "symbol": "sh600376",
+      "name": "首开股份",
+      "sector": "房地产",
+      "reference_raw_close": 3.17,
+      "v8_score": 69.6647351,
+      "v8_rank": 247,
+      "score": 1.2100763609477299
+    },
+    {
+      "rank": 2,
+      "symbol": "sz002472",
+      "name": "双环传动",
+      "sector": "汽车",
+      "reference_raw_close": 49.78,
+      "v8_score": 87.22461369,
+      "v8_rank": 2,
+      "score": 1.1933489818375154
+    },
+    {
+      "rank": 3,
+      "symbol": "sh600877",
+      "name": "电科芯片",
+      "sector": "电子",
+      "reference_raw_close": 12.45,
+      "v8_score": 79.52290287,
+      "v8_rank": 42,
+      "score": 1.1868070426320358
+    },
+    {
+      "rank": 4,
+      "symbol": "sz002692",
+      "name": "远程股份",
+      "sector": "电力设备",
+      "reference_raw_close": 4.17,
+      "v8_score": 78.26269316,
+      "v8_rank": 57,
+      "score": 0.7678921661346506
+    },
+    {
+      "rank": 5,
+      "symbol": "sh603933",
+      "name": "睿能科技",
+      "sector": "电子",
+      "reference_raw_close": 17.97,
+      "v8_score": 65.95860927,
+      "v8_rank": 366,
+      "score": 0.6956506244282357
+    }
+  ],
+  "delivery_at": null,
+  "experimental": true,
+  "is_0850_live_prediction": true
+}

@@ -1,0 +1,127 @@
+{
+  "forecast_date": "2026-12-17",
+  "cutoff": "2026-12-17T08:50:00+08:00",
+  "market_prediction": {
+    "score": 39,
+    "weighted_sum": 39,
+    "components": [
+      50,
+      25,
+      30,
+      43,
+      60
+    ],
+    "weights": [
+      0.2,
+      0.25,
+      0.2,
+      0.25,
+      0.1
+    ],
+    "light": "RED_YELLOW",
+    "regime": "Narrow Leadership",
+    "risk_reference": "30% conservative",
+    "confidence": "MEDIUM",
+    "calibrated": false,
+    "raw": {
+      "scope": "Shanghai and Shenzhen A raw, includes excluded securities",
+      "advancing": 1416,
+      "declining": 3698,
+      "flat": 108,
+      "median_pct": -0.871,
+      "amount_cny": 1401024461346,
+      "ge_5pct": 122,
+      "le_minus_5pct": 127
+    },
+    "factor_evidence": [
+      "Mixed indices, turnover 1.401T vs 1.351T prior session, below 20-day average as reported",
+      "27.1% advancing, median -0.871%",
+      "Negative yesterday candidate feedback, weak breadth, high-return concentration",
+      "Shenwan communication +2.69%, coal +1.27%, machinery +0.59%, only 8 of 31 positive",
+      "US Nasdaq +1.48%, SPX +1.17%, DXY 106.59 and 10Y yield 4.905% temper rebound"
+    ],
+    "source_urls": [
+      "https://finance.eastmoney.com/a/202612163956910240.html",
+      "https://finance.eastmoney.com/a/202612163956938710.html",
+      "https://www.cnfin.com/yw-lb/detail/20261217/4510158_1.html"
+    ]
+  },
+  "heat": {
+    "version": "Heat-v0.1",
+    "H_prev": null,
+    "H_forecast": null,
+    "status": "UNVERIFIED",
+    "missing": "strict ST/IPO universe and same-scope 20-session turnover median; comparable complete Shenwan breadth not fully reconstructed"
+  },
+  "historical_research": {
+    "basis": "D1/D3 unadjusted previous-close proxy, not executable return; D5 total return and exact capture INCOMPLETE",
+    "dec16_V9_D1": {
+      "mean_pct": -0.983907759759479,
+      "median_pct": -1.13547376664056,
+      "returns_pct": [
+        10.069444444444443,
+        -1.13547376664056,
+        1.7647058823529571,
+        -5.571847507331373,
+        -10.046367851622861
+      ]
+    },
+    "dec14_V8_D3": {
+      "mean_pct": -4.593769819678788,
+      "median_pct": -1.6426082628173133,
+      "returns_pct": [
+        7.205139972464436,
+        -25.571428571428566,
+        -4.275741710296699,
+        -1.6426082628173133,
+        1.3157894736842035
+      ]
+    },
+    "dec10_formal_cohort": "NOT_FOUND",
+    "dec08_D5_prior_diagnostic": {
+      "V9_mean_pct": 4.76235,
+      "V9_median_pct": -2.62787,
+      "V8_mean_pct": 5.05015,
+      "V8_median_pct": -1.69133
+    },
+    "nine_overlapping_historical_proxy": {
+      "V9_mean_pct": -2.59,
+      "V8_mean_pct": -0.73,
+      "independent_validation": false
+    },
+    "iteration": "No strategy/weight change; concentration in prior-limit-up names remains; no promotion. Proposed separate executable portfolio validation not implemented."
+  },
+  "sector_capture": {
+    "scope": "Shenwan daily industry index, not Eastmoney model taxonomy",
+    "strong": [
+      [
+        "通信",
+        2.69
+      ],
+      [
+        "煤炭",
+        1.27
+      ],
+      [
+        "机械设备",
+        0.59
+      ]
+    ],
+    "weak": [
+      [
+        "美容护理",
+        -2.94
+      ],
+      [
+        "商贸零售",
+        -2.19
+      ],
+      [
+        "社会服务",
+        -2.19
+      ]
+    ]
+  },
+  "publication_commit": "7a5181f2e6048fe5d008a6d9c919f17371864a86",
+  "private_holdings_in_public": false
+}
