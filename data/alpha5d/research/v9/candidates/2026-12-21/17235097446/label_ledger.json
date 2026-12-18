@@ -1,0 +1,41 @@
+[
+  {
+    "forecast_date": "2026-12-11",
+    "previous_session": "2026-12-10",
+    "d5": "2026-12-17",
+    "eligible": 3642,
+    "rows": 3638,
+    "scheduled": true,
+    "input_sha256": "facbf28e816d35f30944d8327ae7ca9651fa7793382d1972fa0403f0fcf03d50",
+    "observed_at": "2026-12-18T22:23:34.397129+08:00",
+    "source_input_sha256": "7ab9b8950aa0e72802bdab40af82e39d6786813657373aa6cf93039bdbd3e2bb",
+    "source_artifact_id": 17235097446,
+    "missing_codes": [
+      "sh603159",
+      "sh688130",
+      "sh688311",
+      "sz301073"
+    ],
+    "included": true,
+    "reason": "MATURE"
+  },
+  {
+    "forecast_date": "2026-12-14",
+    "previous_session": "2026-12-11",
+    "d5": "2026-12-18",
+    "eligible": 3638,
+    "rows": 3635,
+    "scheduled": true,
+    "input_sha256": "b6e63f0c27f09589c0d34584d349b644688124f867e87698e61c758d41beee7a",
+    "observed_at": "2026-12-18T22:23:34.397129+08:00",
+    "source_input_sha256": "7ab9b8950aa0e72802bdab40af82e39d6786813657373aa6cf93039bdbd3e2bb",
+    "source_artifact_id": 17235097446,
+    "missing_codes": [
+      "sh603159",
+      "sh688311",
+      "sz301073"
+    ],
+    "included": true,
+    "reason": "MATURE"
+  }
+]
