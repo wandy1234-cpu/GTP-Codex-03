@@ -1,0 +1,327 @@
+{
+  "forecast_date": "2026-12-18",
+  "previous_session": "2026-12-17",
+  "sessions": [
+    "2026-12-18",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24"
+  ],
+  "calendar_source": "https://www.sse.com.cn/disclosure/dealinstruc/closed/c/c_20251222_10802510.shtml",
+  "actual_started_at": "2026-12-18T08:30:47.481976+08:00",
+  "observed_at": "2026-12-18T00:39:45.190Z",
+  "cutoff": "2026-12-18T08:50:00+08:00",
+  "cutoff_reached": false,
+  "formal_freeze_status": "NOT_EXECUTED_INPUT_INCOMPLETE",
+  "formal_top5_allowed": false,
+  "ranking": "NO_RANK_AT_ACTUAL_CHECK",
+  "source_commit": "5d906227bcea907d09006accc086cff1df8a5198",
+  "upstream": {
+    "run_id": "20261218T083349",
+    "workflow_run_id": "50077151094",
+    "attempt": "2",
+    "status": "INCOMPLETE",
+    "failed_stage": "industry",
+    "ended_at": "2026-12-18T08:34:12.140978+08:00",
+    "required_industry_codes": 5016,
+    "history_success": 5026,
+    "history_missing": {},
+    "artifact_id": 17180977274,
+    "artifact_digest_reported_by_github": "sha256:4958aca123ce6acfa9d6b224846179df40d8c214534e5ae1462a12f39baf05b9",
+    "artifact_bytes_verified": false,
+    "industry_attempts": [
+      {
+        "source": "Eastmoney first-level industry",
+        "error": "Industry/profile access failed: [{'url': 'https://82.push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90+t%3A2+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://79.push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90+t%3A2+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90+t%3A2+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'HTTPError: HTTP Error 502: Bad Gateway'}]"
+      },
+      {
+        "source": "Sina industry",
+        "error": "Industry map incomplete: 2621 missing; first=['sh600025', 'sh600032', 'sh600071', 'sh600158', 'sh600392', 'sh600661', 'sh600679', 'sh600901', 'sh600903', 'sh600905', 'sh600906', 'sh600908', 'sh600909', 'sh600916', 'sh600918', 'sh600919', 'sh600925', 'sh600926', 'sh600927', 'sh600928']"
+      }
+    ]
+  },
+  "recovery": {
+    "retry": "GitHub Actions failed jobs rerun 50077151094 attempt2; completed failure",
+    "candidate_dir": "404 at actual check",
+    "ranking_and_review": "404 at pinned source commit",
+    "prior_industry_snapshot": "2026-12-10T19:17:47.894817+08:00",
+    "cache_max_age_days": 7,
+    "cache_expired": true,
+    "local_primary_and_alt": "DNS resolution failure",
+    "web_primary_and_alt": "URL inaccessible",
+    "v8_rank": "NOT_RUN no complete current input",
+    "v9_quickrefit": "NOT_RUN no validated original source package",
+    "prefreeze": "NOT_RUN",
+    "freeze": "NOT_RUN",
+    "confirm": "NOT_RUN",
+    "production_model_changed": false
+  },
+  "coverage": {
+    "raw": 5223,
+    "pages": 54,
+    "missing_pages": 0,
+    "samples_reported": 20,
+    "history": 5026,
+    "industry": "INCOMPLETE",
+    "eligible": null
+  },
+  "market": {
+    "score_status": "EARLY_ASSESSMENT_NOT_0850_FROZEN",
+    "component_scores": [
+      48,
+      52,
+      52,
+      40,
+      75
+    ],
+    "weights": [
+      0.2,
+      0.25,
+      0.2,
+      0.25,
+      0.1
+    ],
+    "weighted_sum": 50.5,
+    "rounded_score": 51,
+    "raw": {
+      "up": 2550,
+      "down": 2450,
+      "flat": 223,
+      "median_pct": 0,
+      "amount_cny": 1348676165361,
+      "plus5": 173,
+      "minus5": 79
+    },
+    "evidence": [
+      "A-share major indexes mixed; turnover contracted",
+      "Raw breadth about 51% incl half flats",
+      "Raw strong tails 173 vs 79, median flat",
+      "Only 7/31 Shenwan industries up; narrow tech leadership",
+      "US Nasdaq +4.14%, SP500 +3.19%, rate and oil headwinds"
+    ],
+    "sources": [
+      "https://finance.eastmoney.com/a/202612173957897626.html",
+      "https://stcn.com/article/detail/4385407.html",
+      "https://finance.eastmoney.com/a/202612173958019160.html",
+      "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-17/"
+    ],
+    "heat_status": "UNVERIFIED strict universe and same-scope 20-session turnover median"
+  },
+  "evaluation": {
+    "dec11_partial_v9_D5": {
+      "rows": [
+        {
+          "symbol": "sh603370",
+          "name": "华新精科",
+          "reference": 27.48,
+          "final": 36.65,
+          "return_pct": 33.369723435225616
+        },
+        {
+          "symbol": "sz000721",
+          "name": "西安饮食",
+          "reference": 8.31,
+          "final": 9.48,
+          "return_pct": 14.079422382671481
+        },
+        {
+          "symbol": "sz300859",
+          "name": "西域旅游",
+          "reference": 24.53,
+          "final": 21.25,
+          "return_pct": -13.371381981247454
+        },
+        {
+          "symbol": "sh600983",
+          "name": "惠而浦",
+          "reference": 10.11,
+          "final": 10.02,
+          "return_pct": -0.8902077151335286
+        },
+        {
+          "symbol": "sz000978",
+          "name": "桂林旅游",
+          "reference": 6.79,
+          "final": 6.15,
+          "return_pct": -9.425625920471282
+        }
+      ],
+      "mean_pct": 4.752386040208966,
+      "median_pct": -0.8902077151335286,
+      "basis": "raw previous close to Dec17 close; corporate actions not independently certified; not fills"
+    },
+    "dec11_partial_v8_D5": {
+      "rows": [
+        {
+          "symbol": "sz000721",
+          "name": "西安饮食",
+          "reference": 8.31,
+          "final": 9.48,
+          "return_pct": 14.079422382671481
+        },
+        {
+          "symbol": "sz002568",
+          "name": "百润股份",
+          "reference": 20.08,
+          "final": 19.45,
+          "return_pct": -3.1374501992031845
+        },
+        {
+          "symbol": "sz000888",
+          "name": "峨眉山Ａ",
+          "reference": 13.11,
+          "final": 13.6,
+          "return_pct": 3.7376048817696406
+        },
+        {
+          "symbol": "sh600702",
+          "name": "舍得酒业",
+          "reference": 34.45,
+          "final": 33.19,
+          "return_pct": -3.657474600870847
+        },
+        {
+          "symbol": "sh600882",
+          "name": "妙可蓝多",
+          "reference": 21.52,
+          "final": 21.71,
+          "return_pct": 0.8828996282527868
+        }
+      ],
+      "mean_pct": 2.3810004185239753,
+      "median_pct": 0.8828996282527868,
+      "basis": "raw previous close to Dec17 close; corporate actions not independently certified; not fills"
+    },
+    "dec17_v9_D1": {
+      "rows": [
+        {
+          "symbol": "sh600376",
+          "name": "首开股份",
+          "reference": 3.17,
+          "final": 3.49,
+          "return_pct": 10.094637223974768
+        },
+        {
+          "symbol": "sz002472",
+          "name": "双环传动",
+          "reference": 49.78,
+          "final": 49.16,
+          "return_pct": -1.24548011249499
+        },
+        {
+          "symbol": "sh600877",
+          "name": "电科芯片",
+          "reference": 12.45,
+          "final": 13.7,
+          "return_pct": 10.040160642570273
+        },
+        {
+          "symbol": "sz002692",
+          "name": "远程股份",
+          "reference": 4.17,
+          "final": 3.95,
+          "return_pct": -5.27577937649879
+        },
+        {
+          "symbol": "sh603933",
+          "name": "睿能科技",
+          "reference": 17.97,
+          "final": 17.78,
+          "return_pct": -1.057317751808562
+        }
+      ],
+      "mean_pct": 2.51124412514854,
+      "median_pct": -1.057317751808562,
+      "basis": "raw previous close to Dec17 close; corporate actions not independently certified; not fills"
+    },
+    "dec16_v9_D2": {
+      "rows": [
+        {
+          "symbol": "sh600376",
+          "name": "首开股份",
+          "reference": 2.88,
+          "final": 3.49,
+          "return_pct": 21.180555555555557
+        },
+        {
+          "symbol": "sh600171",
+          "name": "上海贝岭",
+          "reference": 25.54,
+          "final": 23.61,
+          "return_pct": -7.55677368833203
+        },
+        {
+          "symbol": "sz002031",
+          "name": "巨轮智能",
+          "reference": 5.1,
+          "final": 5.06,
+          "return_pct": -0.7843137254901933
+        },
+        {
+          "symbol": "sz000572",
+          "name": "海马汽车",
+          "reference": 3.41,
+          "final": 3.18,
+          "return_pct": -6.74486803519061
+        },
+        {
+          "symbol": "sz000890",
+          "name": "法尔胜",
+          "reference": 6.47,
+          "final": 5.24,
+          "return_pct": -19.010819165378667
+        }
+      ],
+      "mean_pct": -2.5832438117671885,
+      "median_pct": -6.74486803519061,
+      "basis": "raw previous close to Dec17 close; corporate actions not independently certified; not fills"
+    },
+    "dec14_v8_D4": {
+      "rows": [
+        {
+          "symbol": "sh603112",
+          "name": "华翔股份",
+          "reference": 21.79,
+          "final": 23.6,
+          "return_pct": 8.306562643414427
+        },
+        {
+          "symbol": "sz000521",
+          "name": "长虹美菱",
+          "reference": 7,
+          "final": 5.01,
+          "return_pct": -28.428571428571438
+        },
+        {
+          "symbol": "sz003010",
+          "name": "若羽臣",
+          "reference": 34.38,
+          "final": 32.48,
+          "return_pct": -5.526468877254231
+        },
+        {
+          "symbol": "sz002568",
+          "name": "百润股份",
+          "reference": 20.09,
+          "final": 19.45,
+          "return_pct": -3.1856645097063208
+        },
+        {
+          "symbol": "sh600315",
+          "name": "上海家化",
+          "reference": 19,
+          "final": 19.07,
+          "return_pct": 0.36842105263157343
+        }
+      ],
+      "mean_pct": -5.693144223897198,
+      "median_pct": -3.1856645097063208,
+      "basis": "raw previous close to Dec17 close; corporate actions not independently certified; not fills"
+    },
+    "formal_total_return": "INCOMPLETE",
+    "exact_capture": "INCOMPLETE",
+    "note": "Dec11 original partial archive, never formal promotion; raw-price diagnosis only"
+  },
+  "private_holdings_in_public": false
+}
