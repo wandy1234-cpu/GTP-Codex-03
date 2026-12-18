@@ -1,8 +1,8 @@
 {
   "adapter_version": "alpha5d-pipeline-1.1.2",
-  "run_id": "20261218T083349",
-  "stage": "industry",
-  "started_at": "2026-12-18T08:33:49.232093+08:00",
+  "run_id": "20261218T100059",
+  "stage": "evidence_review",
+  "started_at": "2026-12-18T10:00:59.724641+08:00",
   "forecast_date": "2026-12-18",
   "previous_session": "2026-12-17",
   "sessions": [
@@ -13,14 +13,14 @@
     "2026-12-24"
   ],
   "calendar_source": "https://www.sse.com.cn/disclosure/dealinstruc/closed/c/c_20251222_10802510.shtml",
-  "status": "INCOMPLETE",
-  "run_kind": "prefetch",
+  "status": "COMPLETE",
+  "run_kind": "late_research",
   "market_snapshot_audit": {
     "security_date": "2026-12-17",
     "captured_at": "2026-12-17T22:00:42.166694+08:00",
     "sha256": "883184961fc60109b5a639720b8c4722c70477edd28eeab94c865275ac19969a",
     "frozen_samples_verified": 20,
-    "source": "data/universe_latest.json",
+    "source": "data/alpha5d/market/2026-12-17.json",
     "recovered_attempts_backed_by_identical_raw_shards": []
   },
   "raw_count": 5223,
@@ -325,21 +325,185 @@
   "history_missing": {},
   "industry_source_audit": {
     "required_codes": 5016,
-    "attempts": [
-      {
-        "source": "Eastmoney first-level industry",
-        "error": "Industry/profile access failed: [{'url': 'https://82.push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90+t%3A2+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://79.push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90+t%3A2+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90+t%3A2+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'HTTPError: HTTP Error 502: Bad Gateway'}]"
-      },
-      {
-        "source": "Sina industry",
-        "error": "Industry map incomplete: 2621 missing; first=['sh600025', 'sh600032', 'sh600071', 'sh600158', 'sh600392', 'sh600661', 'sh600679', 'sh600901', 'sh600903', 'sh600905', 'sh600906', 'sh600908', 'sh600909', 'sh600916', 'sh600918', 'sh600919', 'sh600925', 'sh600926', 'sh600927', 'sh600928']"
-      }
-    ]
+    "attempts": [],
+    "classification": "Eastmoney first-level industry",
+    "fallback": false,
+    "source_url": "https://82.push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90+t%3A2+f%3A%2150&fields=f12%2Cf13%2Cf14",
+    "covered_required_codes": 5016,
+    "membership_count": 5223,
+    "snapshot": {
+      "route": "live_provider_pages",
+      "snapshot_path": ".cache/alpha5d/industry_snapshots/2026-12-18-100140-59c4ecd3079b.json",
+      "observed_at": "2026-12-18T10:01:40.032714+08:00",
+      "boards_sha256": "59c4ecd3079b732c811b5c7783275ec9d6acba6a819cd1f0f1c8f79d3f43c47f"
+    }
   },
-  "failed_stage": "industry",
-  "error": "ValueError: All coherent industry sources incomplete: [{\"source\": \"Eastmoney first-level industry\", \"error\": \"Industry/profile access failed: [{'url': 'https://82.push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90+t%3A2+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://79.push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90+t%3A2+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90+t%3A2+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'HTTPError: HTTP Error 502: Bad Gateway'}]\"}, {\"source\": \"Sina industry\", \"error\": \"Industry map incomplete: 2621 missing; first=['sh600025', 'sh600032', 'sh600071', 'sh600158', 'sh600392', 'sh600661', 'sh600679', 'sh600901', 'sh600903', 'sh600905', 'sh600906', 'sh600908', 'sh600909', 'sh600916', 'sh600918', 'sh600919', 'sh600925', 'sh600926', 'sh600927', 'sh600928']\"}]",
+  "technical_warmup_codes": [
+    "sh601091"
+  ],
+  "input_sha256": "6f624917d893bb45f5a56c185428b98927fd497ca1bbf93a3042c54b86dbab9c",
+  "ranking_path": "data/alpha5d/runs/20261218T100059/ranking.json",
+  "ranker_version": "V8.0-bootstrap-1",
+  "top5": [
+    {
+      "symbol": "sh603009",
+      "name": "北特科技",
+      "sector": "汽车",
+      "score": 87.44349268,
+      "features": {
+        "r5": 0.14560321331229398,
+        "r10": 0.41095406360424014,
+        "r20": 0.8039304269256831,
+        "breakout": 0.10000000000000009,
+        "close_pos": 1.0,
+        "volume_ratio": 1.0893429081912467,
+        "trend": 0.08677789625540999,
+        "above_ma10": true,
+        "overheat": 0.0022811877759502386,
+        "sector": "汽车"
+      },
+      "penalty": 0.0,
+      "reference_raw_close": 79.86,
+      "catalyst_points": 0,
+      "earnings_points": 0,
+      "rank": 1
+    },
+    {
+      "symbol": "sh603728",
+      "name": "鸣志电器",
+      "sector": "电力设备",
+      "score": 86.56673114,
+      "features": {
+        "r5": 0.27029608404966576,
+        "r10": 0.2585162755488266,
+        "r20": 0.3941299790356394,
+        "breakout": 0.0993552653331129,
+        "close_pos": 1.0,
+        "volume_ratio": 1.4141216818533644,
+        "trend": 0.03875525009545622,
+        "above_ma10": true,
+        "overheat": 0.0722018011394964,
+        "sector": "电力设备"
+      },
+      "penalty": 0.0,
+      "reference_raw_close": 66.5,
+      "catalyst_points": 0,
+      "earnings_points": 0,
+      "rank": 2
+    },
+    {
+      "symbol": "sh603166",
+      "name": "福达股份",
+      "sector": "汽车",
+      "score": 86.24462995,
+      "features": {
+        "r5": 0.13767518549051938,
+        "r10": 0.24548736462093879,
+        "r20": 0.44805876180482707,
+        "breakout": 0.034482758620689724,
+        "close_pos": 0.7368421052631587,
+        "volume_ratio": 1.7219803574757546,
+        "trend": 0.05873140172278779,
+        "above_ma10": true,
+        "overheat": 0.0,
+        "sector": "汽车"
+      },
+      "penalty": 0.0,
+      "reference_raw_close": 13.8,
+      "catalyst_points": 0,
+      "earnings_points": 0,
+      "rank": 3
+    },
+    {
+      "symbol": "sh600877",
+      "name": "电科芯片",
+      "sector": "电子",
+      "score": 85.85866261,
+      "features": {
+        "r5": 0.28277153558052426,
+        "r10": 0.35509396636993085,
+        "r20": 0.39511201629327886,
+        "breakout": 0.10040160642570273,
+        "close_pos": 1.0,
+        "volume_ratio": 1.6484038146571018,
+        "trend": 0.07508599508599523,
+        "above_ma10": true,
+        "overheat": 0.10239967090227622,
+        "sector": "电子"
+      },
+      "penalty": 0.0,
+      "reference_raw_close": 13.7,
+      "catalyst_points": 0,
+      "earnings_points": 0,
+      "rank": 4
+    },
+    {
+      "symbol": "sh603370",
+      "name": "华新精科",
+      "sector": "电力设备",
+      "score": 85.69333042,
+      "features": {
+        "r5": 0.3336972343522562,
+        "r10": 0.6060473269062225,
+        "r20": 0.6881621372639335,
+        "breakout": 0.001913613996719521,
+        "close_pos": 0.8023255813953484,
+        "volume_ratio": 2.612681621395344,
+        "trend": 0.16177002532052565,
+        "above_ma10": true,
+        "overheat": 0.1179028575382274,
+        "sector": "电力设备"
+      },
+      "penalty": 0.0,
+      "reference_raw_close": 36.65,
+      "catalyst_points": 0,
+      "earnings_points": 0,
+      "rank": 5
+    }
+  ],
+  "errors": [],
+  "publication_state": "AWAITING_EVIDENCE_REVIEW",
+  "review_path": "data/alpha5d/runs/20261218T100059/review.json",
+  "generated_at": "2026-12-18T10:01:41.410279+08:00",
+  "provider_route_health": {
+    "eastmoney_daily": {
+      "attempted": 10,
+      "succeeded": 0,
+      "failed": 10,
+      "data_errors": 0,
+      "consecutive_failures": 10,
+      "circuit_open": true
+    },
+    "sina_klc2": {
+      "attempted": 10,
+      "succeeded": 10,
+      "failed": 0,
+      "data_errors": 0,
+      "consecutive_failures": 0,
+      "circuit_open": false
+    },
+    "sample_eastmoney_daily": {
+      "attempted": 15,
+      "succeeded": 0,
+      "failed": 15,
+      "data_errors": 0,
+      "consecutive_failures": 15,
+      "circuit_open": true
+    },
+    "sample_sina_klc2": {
+      "attempted": 20,
+      "succeeded": 20,
+      "failed": 0,
+      "data_errors": 0,
+      "consecutive_failures": 0,
+      "circuit_open": false
+    }
+  },
+  "industry_classification": "Eastmoney first-level industry",
+  "verified_sample_count": 20,
+  "is_0850_live_prediction": false,
   "formal_top5_allowed": false,
-  "ended_at": "2026-12-18T08:34:12.140978+08:00",
+  "ended_at": "2026-12-18T10:03:07.056878+08:00",
   "retrieval_progress": {
     "attempted": 10,
     "succeeded": 10,
@@ -348,12 +512,12 @@
     "circuit_open": false,
     "circuit_scope": "per_provider_only",
     "last_error": null,
-    "recorded_at": "2026-12-18T08:34:12.141534+08:00"
+    "recorded_at": "2026-12-18T10:03:07.216651+08:00"
   },
   "cached_history_files": 5026,
-  "workflow_run_id": "50077151094",
-  "workflow_run_attempt": "2",
-  "evidence_artifact_name": "alpha5d-public-evidence-50077151094-2",
-  "source_commit": "d09716032754e4c10c75672e6bc2ea7c1aa2f969",
-  "persisted_at": "2026-12-18T00:34:45.239366+00:00"
+  "workflow_run_id": "50205684102",
+  "workflow_run_attempt": "1",
+  "evidence_artifact_name": "alpha5d-public-evidence-50205684102-1",
+  "source_commit": "d37af1f933ba3ceaa4295e4e732b8f033896d8f7",
+  "persisted_at": "2026-12-18T02:03:33.750331+00:00"
 }
