@@ -43,7 +43,7 @@ jobs:
                   copy(pathlib.Path(source)/v['archive_dir']/name,root/dest/name,expected)
           for name, expected in v['source_files_sha256'].items():
               copy(pathlib.Path('upstream/data/alpha5d/runs')/v['producer_run_id']/name,root/'producer'/name,expected)
-          for name in ['runner_v2','runner_v3']:
+          for name in ['runner_v3']:
               shutil.copytree('original/research/alpha5d_v9/'+name,root/name)
           shutil.copyfile('original/scripts/alpha5d_engine.py',root/'alpha5d_engine.py')
           PY
