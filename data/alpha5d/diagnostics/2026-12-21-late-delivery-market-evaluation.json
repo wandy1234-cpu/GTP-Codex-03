@@ -1,0 +1,123 @@
+{
+  "forecast_date": "2026-12-21",
+  "run_started_at": "2026-12-21T09:02:09.343811+08:00",
+  "run_kind": "late_delivery_existing_frozen_research",
+  "new_prediction": false,
+  "original_publication_commit": "aa1df6a8db0f0b13f5b1aa3838e27eece4e4bc4f",
+  "original_freeze_verified_at": "2026-12-21T08:50:29.526113+08:00",
+  "original_readback_at": "2026-12-21T08:58:21.895951+08:00",
+  "current_pinned_and_main_text_exact_match": true,
+  "source_three_files_read": true,
+  "original_archive_replay_reported_rows": 3597,
+  "current_full_archive_replay": "NOT_RUN_EXISTING_FREEZE_REUSED",
+  "market_prediction": {
+    "status": "LATE_ASSESSMENT_NOT_0850_FROZEN",
+    "score": 39,
+    "weighted_sum": 38.95,
+    "components": [
+      42,
+      30,
+      39,
+      35,
+      65
+    ],
+    "weights": [
+      0.2,
+      0.25,
+      0.2,
+      0.25,
+      0.1
+    ],
+    "light": "RED_YELLOW",
+    "reasons": [
+      "沪指微涨、创业板跌1.19%、成交缩量48亿元",
+      "沪深1584涨3423跌",
+      "57涨停22跌停",
+      "交通旅游油气强、通信汽车机械弱",
+      "美国三大指数上涨但日本加息、美元偏强"
+    ],
+    "sources": [
+      "https://m.21jingji.com/article/20261218/herald/8b785b13edfba93dbd7986a3e2cfb35b.html",
+      "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/strategy/rptid/850924830004/index.phtml",
+      "https://apnews.com/article/d4b680a5fa081093dd08a4b022ae55ac",
+      "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/"
+    ]
+  },
+  "heat": "UNVERIFIED strict universe and same-scope 20-day turnover median",
+  "evaluation": [
+    {
+      "forecast_date": "2026-12-14",
+      "stage": "D5",
+      "basis": "raw close proxy only",
+      "symbols": [
+        "sh603112",
+        "sz000521",
+        "sz003010",
+        "sz002568",
+        "sh600315"
+      ],
+      "reference": [
+        21.79,
+        7,
+        34.38,
+        20.09,
+        19
+      ],
+      "end": [
+        22.87,
+        5.12,
+        32.15,
+        19.48,
+        19.21
+      ],
+      "mean_pct": -6.063628685397089,
+      "median_pct": -3.0363364858138397,
+      "formal_total_return": "INCOMPLETE",
+      "capture": "INCOMPLETE",
+      "sources": [
+        "https://cn.investing.com/equities/shanxi-huaxiang-group-historical-data",
+        "https://cn.investing.com/equities/meiling-a-historical-data",
+        "https://cn.investing.com/equities/guangzhou-ruoyuchen-information-tec-historical-data",
+        "https://cn.investing.com/equities/shanghai-bairun-a-historical-data",
+        "https://cn.investing.com/equities/shanghai-jahwa-historical-data"
+      ]
+    },
+    {
+      "forecast_date": "2026-12-17",
+      "stage": "D2",
+      "basis": "raw close proxy only",
+      "symbols": [
+        "sh600376",
+        "sz002472",
+        "sh600877",
+        "sz002692",
+        "sh603933"
+      ],
+      "reference": [
+        3.17,
+        49.78,
+        12.45,
+        4.17,
+        17.97
+      ],
+      "end": [
+        3.72,
+        47.66,
+        14.16,
+        3.93,
+        17.94
+      ],
+      "mean_pct": 4.180803689386574,
+      "median_pct": -0.16694490818028873,
+      "sources": [
+        "https://cn.investing.com/equities/capital-dev-historical-data",
+        "https://cn.investing.com/equities/zj-sh-driveline-a-historical-data",
+        "https://quote.cfi.cn/cfi_lhb_stock.aspx?stockcode=600877",
+        "https://quote.cfi.cn/quote.aspx?stockcode=002692",
+        "https://cn.investing.com/equities/fujian-raynen-historical-data"
+      ]
+    }
+  ],
+  "model_changed_in_this_run": false,
+  "private_holdings_in_public": false
+}
