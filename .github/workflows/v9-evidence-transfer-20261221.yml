@@ -1,0 +1,54 @@
+name: Isolated V9 evidence transfer 20261221
+on:
+  push:
+    branches: ['repair/alpha5d-v9-readback-20261221']
+    paths: ['.github/workflows/v9-evidence-transfer-20261221.yml']
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: c3512a3f68bb69fcd7dde3ff2492534c4edb1b5c
+          fetch-depth: 1
+      - name: Copy original and independently fetch pinned public archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import json, pathlib, shutil, subprocess, hashlib, concurrent.futures
+          root=pathlib.Path('transfer')
+          root.mkdir()
+          proof=pathlib.Path('data/alpha5d/research/v9/verified/2026-12-21/17235097446.json')
+          v=json.loads(proof.read_bytes())
+          shutil.copyfile(proof,root/'proof.json')
+          def fetch(path, ref, dest, expected):
+              dest.parent.mkdir(parents=True,exist_ok=True)
+              with dest.open('wb') as out:
+                  subprocess.run(['gh','api','-H','Accept: application/vnd.github.raw+json',f'repos/wandy1234-cpu/GTP-Codex-03/contents/{path}?ref={ref}'],stdout=out,check=True)
+              assert hashlib.sha256(dest.read_bytes()).hexdigest()==expected, str(dest)
+          def one(item):
+              name, expected=item
+              path=pathlib.Path(v['archive_dir'])/name
+              dest=root/'candidate'/name
+              dest.parent.mkdir(parents=True,exist_ok=True)
+              shutil.copyfile(path,dest)
+              assert hashlib.sha256(dest.read_bytes()).hexdigest()==expected
+              fetch(str(path),v['archive_commit'],root/'remote'/name,expected)
+          with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
+              list(pool.map(one,v['files'].items()))
+          for name, expected in v['source_files_sha256'].items():
+              fetch('data/alpha5d/runs/'+v['producer_run_id']+'/'+name,v['source_repo_commit'],root/'producer'/name,expected)
+          for name in ['runner_v2','runner_v3']:
+              shutil.copytree('research/alpha5d_v9/'+name,root/name)
+          shutil.copyfile('scripts/alpha5d_engine.py',root/'alpha5d_engine.py')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v9-isolated-readback-20261221
+          path: transfer/
+          retention-days: 1
+          compression-level: 0
