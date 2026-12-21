@@ -1,0 +1,17 @@
+{
+  "artifacts": [
+    [
+      "20261222",
+      17461477269,
+      "fdd5e2d2bdc4826b4029fc0021dd083d28763672239484ce5661ad475ff5e296"
+    ]
+  ],
+  "forecast_date": "2026-12-22",
+  "input_sha256": "c5269f303fbe0118cf8bed85618fcd14bb0d053cb345a67c4613d0f1eb70e166",
+  "base_forecast_date": "2026-12-21",
+  "base_receipt_sha256": "86e26ea4f40a4e937e668a4655dd4ac7c5a7ec9cba2077b89b6520e61bfbfe96",
+  "base_model_sha256": "57b8bf0e4c6cbf0429e74d38e8b9a0c432cb76c0ac6815c2668e16f3252c43ad",
+  "base_training_sha256": "cfbd1a2aa7f88f70f276b1dec394c9b9939f17c08da2efc81dd3700f43a039ad",
+  "label_ledger_sha256": "d3a8b3c74bcc4a1bc40bfbe9ded138b5e2daa26182e92e56713323bfdaeceed2",
+  "method": "First available subsequent adjusted-close vintage. D5 before target, 98% coverage, no tuning."
+}
