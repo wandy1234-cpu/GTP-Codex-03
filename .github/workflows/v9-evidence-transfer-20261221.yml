@@ -14,37 +14,38 @@ jobs:
         with:
           ref: c3512a3f68bb69fcd7dde3ff2492534c4edb1b5c
           fetch-depth: 1
-      - name: Copy original and independently fetch pinned public archive
-        env:
-          GH_TOKEN: ${{ github.token }}
+          path: original
+      - uses: actions/checkout@v4
+        with:
+          ref: ebe71b01e6241b125989b12c06aed85636a7f509
+          fetch-depth: 1
+          path: independent
+      - uses: actions/checkout@v4
+        with:
+          ref: 26a59904d8b3efad9bf98e675164b6a70482b485
+          fetch-depth: 1
+          path: upstream
+      - name: Validate independently fetched pinned public archive and source
         run: |
           python - <<'PY'
-          import json, pathlib, shutil, subprocess, hashlib, concurrent.futures
+          import json, pathlib, shutil, hashlib
           root=pathlib.Path('transfer')
           root.mkdir()
-          proof=pathlib.Path('data/alpha5d/research/v9/verified/2026-12-21/17235097446.json')
+          proof=pathlib.Path('original/data/alpha5d/research/v9/verified/2026-12-21/17235097446.json')
           v=json.loads(proof.read_bytes())
           shutil.copyfile(proof,root/'proof.json')
-          def fetch(path, ref, dest, expected):
+          def copy(path, dest, expected):
               dest.parent.mkdir(parents=True,exist_ok=True)
-              with dest.open('wb') as out:
-                  subprocess.run(['gh','api','-H','Accept: application/vnd.github.raw+json',f'repos/wandy1234-cpu/GTP-Codex-03/contents/{path}?ref={ref}'],stdout=out,check=True)
-              assert hashlib.sha256(dest.read_bytes()).hexdigest()==expected, str(dest)
-          def one(item):
-              name, expected=item
-              path=pathlib.Path(v['archive_dir'])/name
-              dest=root/'candidate'/name
-              dest.parent.mkdir(parents=True,exist_ok=True)
+              assert hashlib.sha256(path.read_bytes()).hexdigest()==expected, str(path)
               shutil.copyfile(path,dest)
-              assert hashlib.sha256(dest.read_bytes()).hexdigest()==expected
-              fetch(str(path),v['archive_commit'],root/'remote'/name,expected)
-          with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
-              list(pool.map(one,v['files'].items()))
+          for name, expected in v['files'].items():
+              for source, dest in [('original','candidate'),('independent','remote')]:
+                  copy(pathlib.Path(source)/v['archive_dir']/name,root/dest/name,expected)
           for name, expected in v['source_files_sha256'].items():
-              fetch('data/alpha5d/runs/'+v['producer_run_id']+'/'+name,v['source_repo_commit'],root/'producer'/name,expected)
+              copy(pathlib.Path('upstream/data/alpha5d/runs')/v['producer_run_id']/name,root/'producer'/name,expected)
           for name in ['runner_v2','runner_v3']:
-              shutil.copytree('research/alpha5d_v9/'+name,root/name)
-          shutil.copyfile('scripts/alpha5d_engine.py',root/'alpha5d_engine.py')
+              shutil.copytree('original/research/alpha5d_v9/'+name,root/name)
+          shutil.copyfile('original/scripts/alpha5d_engine.py',root/'alpha5d_engine.py')
           PY
       - uses: actions/upload-artifact@v4
         with:
