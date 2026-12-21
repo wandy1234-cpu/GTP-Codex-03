@@ -1,0 +1,69 @@
+{
+  "status": "FORMAL_RESEARCH_READBACK_VERIFIED",
+  "forecast_date": "2026-12-21",
+  "publication_commit": "aa1df6a8db0f0b13f5b1aa3838e27eece4e4bc4f",
+  "publication_committed_at": "2026-12-21T00:56:42Z",
+  "checked_at": "2026-12-21T08:58:21.895951+08:00",
+  "freeze_verified_at": "2026-12-21T08:50:29.526113+08:00",
+  "files_sha256": {
+    "data/alpha5d/cohorts/2026-12-21.json": "7431c999bb3648b1621d939ce598d96e8bb722dd407ed48ff96f62df5873be9a",
+    "data/alpha5d/publications/2026-12-21-0850-evidence.json": "9ac58d5ef4d2f6e1bcf4431b0f540a31463bd89626019ab8c8177d46e00c9f8c"
+  },
+  "input_sha256": "7ab9b8950aa0e72802bdab40af82e39d6786813657373aa6cf93039bdbd3e2bb",
+  "model_sha256": "57b8bf0e4c6cbf0429e74d38e8b9a0c432cb76c0ac6815c2668e16f3252c43ad",
+  "top5": [
+    {
+      "rank": 1,
+      "symbol": "sz000573",
+      "name": "粤宏远Ａ",
+      "sector": "房地产",
+      "reference_raw_close": 5.07,
+      "v8_score": 74.55951057,
+      "v8_rank": 95,
+      "score": 1.4737952615525889
+    },
+    {
+      "rank": 2,
+      "symbol": "sh600658",
+      "name": "电子城",
+      "sector": "房地产",
+      "reference_raw_close": 4.31,
+      "v8_score": 74.11067853,
+      "v8_rank": 102,
+      "score": 1.1174137453959445
+    },
+    {
+      "rank": 3,
+      "symbol": "sz002031",
+      "name": "巨轮智能",
+      "sector": "机械设备",
+      "reference_raw_close": 5.57,
+      "v8_score": 85.96190211,
+      "v8_rank": 1,
+      "score": 0.9418320960472465
+    },
+    {
+      "rank": 4,
+      "symbol": "sh603690",
+      "name": "至纯科技",
+      "sector": "电子",
+      "reference_raw_close": 21.25,
+      "v8_score": 77.55005562,
+      "v8_rank": 45,
+      "score": 0.9392577489207865
+    },
+    {
+      "rank": 5,
+      "symbol": "sz000888",
+      "name": "峨眉山Ａ",
+      "sector": "社会服务",
+      "reference_raw_close": 14.96,
+      "v8_score": 72.91657397,
+      "v8_rank": 125,
+      "score": 0.8847225304962603
+    }
+  ],
+  "delivery_at": null,
+  "experimental": true,
+  "is_0850_live_prediction": true
+}
