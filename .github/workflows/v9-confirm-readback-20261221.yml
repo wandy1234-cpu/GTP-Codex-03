@@ -1,0 +1,27 @@
+name: Independent V9 publication readback 20261221
+on:
+  push:
+    branches: ['repair/alpha5d-v9-readback-20261221']
+    paths: ['.github/workflows/v9-confirm-readback-20261221.yml']
+permissions:
+  contents: read
+jobs:
+  readback:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: aa1df6a8db0f0b13f5b1aa3838e27eece4e4bc4f
+          fetch-depth: 1
+      - name: Verify immutable publication bytes
+        run: |
+          echo '7431c999bb3648b1621d939ce598d96e8bb722dd407ed48ff96f62df5873be9a  data/alpha5d/cohorts/2026-12-21.json' | sha256sum -c
+          echo '9ac58d5ef4d2f6e1bcf4431b0f540a31463bd89626019ab8c8177d46e00c9f8c  data/alpha5d/publications/2026-12-21-0850-evidence.json' | sha256sum -c
+      - uses: actions/upload-artifact@v4
+        with:
+          name: independently-read-published-pair-20261221
+          path: |
+            data/alpha5d/cohorts/2026-12-21.json
+            data/alpha5d/publications/2026-12-21-0850-evidence.json
+          retention-days: 1
