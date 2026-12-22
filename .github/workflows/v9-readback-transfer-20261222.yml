@@ -1,4 +1,4 @@
-name: V9 isolated archive transfer 20261222
+name: V9 isolated publication pair readback 20261222
 on:
   push:
     branches: [research/v9-readback-transfer-20261222]
@@ -8,38 +8,41 @@ permissions:
 jobs:
   transfer:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: dee196c38e3ac5e394ad91b23264f8202ca9f448
-          path: source
+          ref: a331453ab1c5bf3388088d9d55b66801bcec38f4
+          path: original
           persist-credentials: false
+          sparse-checkout: |
+            data/alpha5d/cohorts/2026-12-22.json
+            data/alpha5d/publications/2026-12-22-0850-evidence.json
+          sparse-checkout-cone-mode: false
       - uses: actions/checkout@v4
         with:
-          ref: dee196c38e3ac5e394ad91b23264f8202ca9f448
+          ref: main
           path: independent
           persist-credentials: false
-      - uses: actions/checkout@v4
-        with:
-          ref: 62403a6103b0c07a5742b55e5b3a57e5837c2a77
-          path: producer
-          persist-credentials: false
-      - name: Package only pinned public research data
+          sparse-checkout: |
+            data/alpha5d/cohorts/2026-12-22.json
+            data/alpha5d/publications/2026-12-22-0850-evidence.json
+          sparse-checkout-cone-mode: false
+      - name: Preserve original committed pair and separately fetched current pair
         shell: bash
         run: |
           set -euo pipefail
-          mkdir -p transfer
-          d=data/alpha5d/research/v9/candidates/2026-12-22/17461477269
-          cp -a source/"$d" transfer/candidate
-          cp -a independent/"$d" transfer/remote
-          cp -a source/research/alpha5d_v9/runner_v3 transfer/runner_v3
-          mkdir -p transfer/producer
-          for f in receipt review ranking; do cp producer/data/alpha5d/runs/20261222T010958/$f.json transfer/producer/; done
-          printf '%s\n' 'dee196c38e3ac5e394ad91b23264f8202ca9f448' > transfer/archive_commit.txt
+          for f in data/alpha5d/cohorts/2026-12-22.json data/alpha5d/publications/2026-12-22-0850-evidence.json; do
+            mkdir -p "transfer/original/$(dirname "$f")" "transfer/independent/$(dirname "$f")"
+            cp "original/$f" "transfer/original/$f"
+            cp "independent/$f" "transfer/independent/$f"
+            cmp "transfer/original/$f" "transfer/independent/$f"
+          done
+          git -C original rev-parse HEAD > transfer/original_commit.txt
+          git -C independent rev-parse HEAD > transfer/independent_commit.txt
+          sha256sum transfer/original/data/alpha5d/{cohorts/2026-12-22.json,publications/2026-12-22-0850-evidence.json}
       - uses: actions/upload-artifact@v4
         with:
-          name: v9-pinned-readback-20261222
+          name: v9-original-publication-pair-20261222
           path: transfer
           retention-days: 1
-          compression-level: 1
