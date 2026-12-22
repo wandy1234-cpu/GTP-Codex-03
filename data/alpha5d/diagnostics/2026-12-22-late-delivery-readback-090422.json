@@ -1,0 +1,128 @@
+{
+  "forecast_date": "2026-12-22",
+  "previous_session": "2026-12-21",
+  "actual_start": "2026-12-22T08:58:59.116853+08:00",
+  "checked_at": "2026-12-22T09:04:22+08:00",
+  "run_kind": "late_delivery_existing_frozen_research",
+  "is_0850_live_prediction": false,
+  "original": {
+    "prefreeze_at": "2026-12-22T08:37:27.375040+08:00",
+    "freeze_at": "2026-12-22T08:50:47.198739+08:00",
+    "publication_commit": "a331453ab1c5bf3388088d9d55b66801bcec38f4",
+    "publication_committed_at": "2026-12-22T08:53:42+08:00",
+    "cohort_blob": "654e991b1014c6de3f46454c7d0588a69516467b",
+    "publication_blob": "6e9ae79ef65ec27f1a30d5fcbf5d321a65b1b9e3",
+    "pinned_vs_main_exact_match": true,
+    "archive_commit": "dee196c38e3ac5e394ad91b23264f8202ca9f448",
+    "verified_proof_commit": "de679466f45b8f637ed187d5633d00d6835cf619",
+    "source_commit": "62403a6103b0c07a5742b55e5b3a57e5837c2a77",
+    "input_sha256": "c5269f303fbe0118cf8bed85618fcd14bb0d053cb345a67c4613d0f1eb70e166",
+    "model_sha256": "ec7939d75ffbe2f6a712606ae341dc2b882a485905a68997274e869aed6bead6",
+    "artifact_id": 17461477269,
+    "workflow_run_id": 50854268688,
+    "top5": [
+      "sz000573",
+      "sz000796",
+      "sz002583",
+      "sh603712",
+      "sz002432"
+    ],
+    "v8_comparison": [
+      "sz300674",
+      "sz002368",
+      "sh603119",
+      "sh688225",
+      "sz002467"
+    ],
+    "coverage": {
+      "raw": 5222,
+      "pages": 54,
+      "history": 5024,
+      "industry": "5014/5014",
+      "samples": "20/20",
+      "eligible": 3564
+    },
+    "training_rows": 74266,
+    "groups": 20,
+    "missing_proxy_labels": 51,
+    "original_replay_error": 0
+  },
+  "acceptance": {
+    "original_frozen_files_exist": true,
+    "original_verified_candidate_record": true,
+    "exact_readback_current": true,
+    "independent_full_archive_hash_check": "INCOMPLETE_TOOL_CALL_LIMIT",
+    "confirm_script": "NOT_RUN",
+    "canonical_readback_path": "404 at current check",
+    "latest_pointer": "Dec21 V9; Dec17 generic pointer; unchanged",
+    "new_cohort": false,
+    "new_publication": false,
+    "formal_delivery": "PENDING_CONFIRM",
+    "no_model_change": true
+  },
+  "market": {
+    "score": 71,
+    "weighted_sum": 71.25,
+    "components": [
+      55,
+      85,
+      80,
+      70,
+      55
+    ],
+    "weights": [
+      0.2,
+      0.25,
+      0.2,
+      0.25,
+      0.1
+    ],
+    "status": "LATE_ASSESSMENT_NOT_0850_FROZEN",
+    "scope": "raw Shanghai/Shenzhen",
+    "market_blob": "3cf2cbe2b464d3ca71ebf599f3340fd325681c72",
+    "raw": 5222,
+    "up": 4388,
+    "down": 745,
+    "flat": 89,
+    "median_pct": 1.818,
+    "amount_cny": 1359307938198,
+    "ge5": 583,
+    "le_minus5": 36,
+    "source_urls": [
+      "https://finance.eastmoney.com/a/202612213960342754.html",
+      "https://www.thepaper.cn/newsDetail_forward_34753024",
+      "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-21/",
+      "https://cn.investing.com/indices/csi300-historical-data",
+      "https://cn.investing.com/indices/china-securities-500-historical-data",
+      "https://cn.investing.com/indices/csi1000-historical-data"
+    ],
+    "heat": "UNVERIFIED strict filtered universe and 20-session turnover median"
+  },
+  "evaluation": {
+    "basis": "raw prior-close proxies not executable total return; exact capture INCOMPLETE",
+    "dec15_late_D5": {
+      "mean": -2.7410448665759835,
+      "median": -3.5889070146818858,
+      "returns": [
+        4.034090909,
+        -8.499630451,
+        -3.588907015,
+        -11.355475763,
+        5.704697987
+      ]
+    },
+    "dec21_D1": {
+      "mean": 4.658356722396822,
+      "median": 2.5522041763341052
+    },
+    "dec17_D3": {
+      "mean": 5.411774109642748,
+      "median": 1.807955002008832
+    },
+    "dec16_D4": {
+      "mean": 3.124487699866085,
+      "median": 4.105571847507328
+    }
+  },
+  "private_holdings_in_public": false
+}
