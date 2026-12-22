@@ -1,0 +1,95 @@
+{
+  "forecast_date": "2026-12-22",
+  "run_kind": "late_delivery_existing_frozen_research",
+  "is_0850_live_prediction": false,
+  "original_freeze_at": "2026-12-22T08:50:47.198739+08:00",
+  "original_publication_commit": "a331453ab1c5bf3388088d9d55b66801bcec38f4",
+  "original_publication_committed_at": "2026-12-22T08:53:42+08:00",
+  "verified_at": "2026-12-22T09:28:01.730591+08:00",
+  "confirm_at": "2026-12-22T09:31:01.265726+08:00",
+  "verification": {
+    "source_artifact_id": 17461477269,
+    "source_artifact_sha256": "fdd5e2d2bdc4826b4029fc0021dd083d28763672239484ce5661ad475ff5e296",
+    "source_files_sha256": {
+      "receipt": "4e3d67bc08fbbb6b376a8f8853bd2085dd02593ab1a49ad0d941f83ec76dffea",
+      "review": "3f199e18765bf15e9e5cbc9182a1e0c018361303894f82d20d303659c23a217a",
+      "ranking": "09bd3b500f5cf97890785b0ad89f42aaadfc38ec7b88a952794593ec9747f8ab"
+    },
+    "archive_commit": "dee196c38e3ac5e394ad91b23264f8202ca9f448",
+    "archive_transfer_artifact": 17496083395,
+    "archive_transfer_sha256": "c3089281fb3883891729d362204f0f9419a661971f43023adbb18b50451171c8",
+    "archive_files_matching": 35,
+    "runner_verification_status": "ARCHIVE_BYTES_MATCH_REPLAY_VERIFIED",
+    "replay_rows": 3564,
+    "max_abs_replay_error": 0,
+    "pair_transfer_workflow": 50945119781,
+    "pair_transfer_artifact": 17499396823,
+    "pair_transfer_sha256": "053933981c8d21038c82b1ae15714543bacf3bafe800954ec9ac1925ef9aa367",
+    "independent_main_checkout": "cc58bf7c397d8077df50f06e824e78e71a56a8b3",
+    "confirm_status": "FORMAL_RESEARCH_READBACK_VERIFIED",
+    "confirm_blob_sha": "9e4cdde95290e2f97ff3c98d484466a676827fe3",
+    "confirm_sha256": "300b63c38d8e8a1b1daee0157b25bd49b127b78f25d67c52a639b8cd81369613",
+    "confirm_commit": "633fac0ec902017892c56be158fa4e6f16b75136",
+    "pointer_commits": [
+      "2cc15d64a05e7830fef2a4d040f66a954f623577",
+      "08eaaf4e978eb7d7407072dfa432d51506a630ea"
+    ],
+    "all_exact_readback": true,
+    "original_pair_modified": false,
+    "new_cohort": false,
+    "new_publication": false,
+    "isolated_transfer_branch_commit": "117d31bf66bd5e5608fea48c062bfa1184709617"
+  },
+  "market": {
+    "score": 71,
+    "weighted_sum": 71.25,
+    "components": [
+      55,
+      85,
+      80,
+      70,
+      55
+    ],
+    "weights": [
+      0.2,
+      0.25,
+      0.2,
+      0.25,
+      0.1
+    ],
+    "status": "LATE_ASSESSMENT_NOT_0850_FROZEN",
+    "raw": 5222,
+    "up": 4388,
+    "down": 745,
+    "flat": 89,
+    "median_pct": 1.818,
+    "amount_cny": 1359307938198,
+    "heat": "UNVERIFIED strict historical same-scope turnover"
+  },
+  "evaluation": {
+    "basis": "same current artifact qfq close series proxies; total return and exact capture not verified",
+    "dec15_late_D5": {
+      "mean": -2.741044866575984,
+      "median": -3.5889070146818858
+    },
+    "dec14_v8_D5": {
+      "mean": -6.063628685397089,
+      "median": -3.0363364858138397
+    },
+    "dec21_D1": {
+      "mean": 4.658356722396822,
+      "median": 2.5522041763341052
+    },
+    "dec17_D3": {
+      "mean": 5.411774109642747,
+      "median": 1.807955002008832
+    },
+    "dec16_D4": {
+      "mean": 3.124487699866085,
+      "median": 4.105571847507328
+    }
+  },
+  "private_holdings_in_public": false,
+  "production_model_changed": false,
+  "actual_delivery_time": null
+}
