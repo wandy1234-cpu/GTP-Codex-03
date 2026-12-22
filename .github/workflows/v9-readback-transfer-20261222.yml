@@ -34,7 +34,6 @@ jobs:
           cp -a source/"$d" transfer/candidate
           cp -a independent/"$d" transfer/remote
           cp -a source/research/alpha5d_v9/runner_v3 transfer/runner_v3
-          cp -a source/research/alpha5d_v9/runner_v2 transfer/runner_v2
           mkdir -p transfer/producer
           for f in receipt review ranking; do cp producer/data/alpha5d/runs/20261222T010958/$f.json transfer/producer/; done
           printf '%s\n' 'dee196c38e3ac5e394ad91b23264f8202ca9f448' > transfer/archive_commit.txt
