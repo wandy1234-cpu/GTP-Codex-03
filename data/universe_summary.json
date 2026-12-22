@@ -1,6 +1,6 @@
 {
   "schema_version": "2.6.0",
-  "captured_at_beijing": "2026-12-22T15:45:01.885803+08:00",
+  "captured_at_beijing": "2026-12-22T16:09:54.229290+08:00",
   "nodes": {
     "sh_a": {
       "successful_pages": [
@@ -93,83 +93,143 @@
   "stratified_checks": [
     {
       "symbol": "sh688808",
-      "refresh_required": true
+      "tencent_time": "2026-12-22T16:10:49+08:00",
+      "sina_ticktime": "15:34:59",
+      "same_time_gate": false,
+      "price_agrees": true
     },
     {
       "symbol": "sh603283",
-      "refresh_required": true
+      "tencent_time": "2026-12-22T16:10:55+08:00",
+      "sina_ticktime": "15:34:59",
+      "same_time_gate": false,
+      "price_agrees": true
     },
     {
       "symbol": "sh603610",
-      "refresh_required": true
+      "tencent_time": "2026-12-22T16:11:04+08:00",
+      "sina_ticktime": "15:34:59",
+      "same_time_gate": false,
+      "price_agrees": true
     },
     {
       "symbol": "sh600208",
-      "refresh_required": true
+      "tencent_time": "2026-12-22T16:11:05+08:00",
+      "sina_ticktime": "15:34:59",
+      "same_time_gate": false,
+      "price_agrees": true
     },
     {
       "symbol": "sh603113",
-      "refresh_required": true
+      "tencent_time": "2026-12-22T16:11:07+08:00",
+      "sina_ticktime": "15:34:59",
+      "same_time_gate": false,
+      "price_agrees": true
     },
     {
       "symbol": "sh600628",
-      "refresh_required": true
+      "tencent_time": "2026-12-22T16:10:51+08:00",
+      "sina_ticktime": "15:34:59",
+      "same_time_gate": false,
+      "price_agrees": true
     },
     {
       "symbol": "sh601890",
-      "refresh_required": true
+      "tencent_time": "2026-12-22T16:10:47+08:00",
+      "sina_ticktime": "15:34:59",
+      "same_time_gate": false,
+      "price_agrees": true
     },
     {
       "symbol": "sh688750",
-      "refresh_required": true
+      "tencent_time": "2026-12-22T16:11:06+08:00",
+      "sina_ticktime": "15:00:02",
+      "same_time_gate": false,
+      "price_agrees": true
     },
     {
       "symbol": "sh603638",
-      "refresh_required": true
+      "tencent_time": "2026-12-22T16:10:49+08:00",
+      "sina_ticktime": "15:00:01",
+      "same_time_gate": false,
+      "price_agrees": true
     },
     {
       "symbol": "sh688215",
-      "refresh_required": true
+      "tencent_time": "2026-12-22T16:10:42+08:00",
+      "sina_ticktime": "15:34:59",
+      "same_time_gate": false,
+      "price_agrees": true
     },
     {
       "symbol": "sz300608",
-      "refresh_required": true
+      "tencent_time": "2026-12-22T16:10:45+08:00",
+      "sina_ticktime": "15:35:45",
+      "same_time_gate": false,
+      "price_agrees": true
     },
     {
       "symbol": "sz300214",
-      "refresh_required": true
+      "tencent_time": "2026-12-22T16:11:00+08:00",
+      "sina_ticktime": "15:35:45",
+      "same_time_gate": false,
+      "price_agrees": true
     },
     {
       "symbol": "sz300746",
-      "refresh_required": true
+      "tencent_time": "2026-12-22T16:10:33+08:00",
+      "sina_ticktime": "15:35:15",
+      "same_time_gate": false,
+      "price_agrees": true
     },
     {
       "symbol": "sz002669",
-      "refresh_required": true
+      "tencent_time": "2026-12-22T16:11:00+08:00",
+      "sina_ticktime": "15:35:30",
+      "same_time_gate": false,
+      "price_agrees": true
     },
     {
       "symbol": "sz300018",
-      "refresh_required": true
+      "tencent_time": "2026-12-22T16:10:33+08:00",
+      "sina_ticktime": "15:35:15",
+      "same_time_gate": false,
+      "price_agrees": true
     },
     {
       "symbol": "sz002809",
-      "refresh_required": true
+      "tencent_time": "2026-12-22T16:11:00+08:00",
+      "sina_ticktime": "15:35:00",
+      "same_time_gate": false,
+      "price_agrees": true
     },
     {
       "symbol": "sz300340",
-      "refresh_required": true
+      "tencent_time": "2026-12-22T16:10:54+08:00",
+      "sina_ticktime": "15:35:30",
+      "same_time_gate": false,
+      "price_agrees": true
     },
     {
       "symbol": "sz002004",
-      "refresh_required": true
+      "tencent_time": "2026-12-22T16:11:00+08:00",
+      "sina_ticktime": "15:36:00",
+      "same_time_gate": false,
+      "price_agrees": true
     },
     {
       "symbol": "sz301116",
-      "refresh_required": true
+      "tencent_time": "2026-12-22T16:10:57+08:00",
+      "sina_ticktime": "15:35:30",
+      "same_time_gate": false,
+      "price_agrees": true
     },
     {
       "symbol": "sz301268",
-      "refresh_required": true
+      "tencent_time": "2026-12-22T16:11:00+08:00",
+      "sina_ticktime": "15:35:00",
+      "same_time_gate": false,
+      "price_agrees": true
     }
   ],
   "security_dates_from_samples": [
@@ -178,42 +238,8 @@
   "complete_pagination": true,
   "stock_pick_gate": "VERIFIED_CLOSED_DATASET",
   "point_in_time_note": "Consumer must verify dataset security date and cutoff; retrieval time is not trade time.",
-  "pagination_recovery": {
-    "started_at_beijing": "2026-12-22T15:46:39.285881+08:00",
-    "completed_at_beijing": "2026-12-22T15:46:46.465238+08:00",
-    "recovered_pages": [
-      {
-        "node": "sz_a",
-        "page": 26,
-        "row_count": 100
-      },
-      {
-        "node": "sz_a",
-        "page": 27,
-        "row_count": 100
-      },
-      {
-        "node": "sz_a",
-        "page": 28,
-        "row_count": 100
-      },
-      {
-        "node": "sz_a",
-        "page": 29,
-        "row_count": 100
-      },
-      {
-        "node": "sz_a",
-        "page": 30,
-        "row_count": 5
-      }
-    ],
-    "same_stable_window": true,
-    "original_capture_time_preserved": true,
-    "independent_frozen_checks_required": true
-  },
   "frozen_verification": {
-    "checked_at_beijing": "2026-12-22T15:46:55.762759+08:00",
+    "checked_at_beijing": "2026-12-22T16:11:14.260356+08:00",
     "cutoff_hhmm": "1500",
     "security_date": "20261222",
     "sample_count": 20,
@@ -230,10 +256,10 @@
         "daily_close": 2.24,
         "daily_close_checked": true,
         "daily_close_agrees": true,
-        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh600208&_ts=1797925607801",
+        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh600208&_ts=1797927070849",
         "symbol": "sh600208",
         "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sh600208,day,,,5,qfq",
-        "tencent_snapshot_update_time": "2026-12-22T15:46:35+08:00"
+        "tencent_snapshot_update_time": "2026-12-22T16:11:05+08:00"
       },
       {
         "passed": true,
@@ -246,10 +272,10 @@
         "daily_close": 5.9,
         "daily_close_checked": true,
         "daily_close_agrees": true,
-        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh600628&_ts=1797925607802",
+        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh600628&_ts=1797927070850",
         "symbol": "sh600628",
         "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sh600628,day,,,5,qfq",
-        "tencent_snapshot_update_time": "2026-12-22T15:46:39+08:00"
+        "tencent_snapshot_update_time": "2026-12-22T16:10:51+08:00"
       },
       {
         "passed": true,
@@ -262,10 +288,10 @@
         "daily_close": 7.82,
         "daily_close_checked": true,
         "daily_close_agrees": true,
-        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh601890&_ts=1797925607802",
+        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh601890&_ts=1797927070850",
         "symbol": "sh601890",
         "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sh601890,day,,,5,qfq",
-        "tencent_snapshot_update_time": "2026-12-22T15:46:44+08:00"
+        "tencent_snapshot_update_time": "2026-12-22T16:10:47+08:00"
       },
       {
         "passed": true,
@@ -278,10 +304,10 @@
         "daily_close": 3.97,
         "daily_close_checked": true,
         "daily_close_agrees": true,
-        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh603113&_ts=1797925607802",
+        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh603113&_ts=1797927070850",
         "symbol": "sh603113",
         "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sh603113,day,,,5,qfq",
-        "tencent_snapshot_update_time": "2026-12-22T15:46:37+08:00"
+        "tencent_snapshot_update_time": "2026-12-22T16:11:07+08:00"
       },
       {
         "passed": true,
@@ -294,10 +320,10 @@
         "daily_close": 37.48,
         "daily_close_checked": true,
         "daily_close_agrees": true,
-        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh603283&_ts=1797925607801",
+        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh603283&_ts=1797927070849",
         "symbol": "sh603283",
         "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sh603283,day,,,5,qfq",
-        "tencent_snapshot_update_time": "2026-12-22T15:46:25+08:00"
+        "tencent_snapshot_update_time": "2026-12-22T16:10:55+08:00"
       },
       {
         "passed": true,
@@ -310,10 +336,10 @@
         "daily_close": 9.88,
         "daily_close_checked": true,
         "daily_close_agrees": true,
-        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh603610&_ts=1797925607801",
+        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh603610&_ts=1797927070849",
         "symbol": "sh603610",
         "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sh603610,day,,,5,qfq",
-        "tencent_snapshot_update_time": "2026-12-22T15:46:34+08:00"
+        "tencent_snapshot_update_time": "2026-12-22T16:11:04+08:00"
       },
       {
         "passed": true,
@@ -326,10 +352,10 @@
         "daily_close": 17.97,
         "daily_close_checked": true,
         "daily_close_agrees": true,
-        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh603638&_ts=1797925611560",
+        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh603638&_ts=1797927071930",
         "symbol": "sh603638",
         "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sh603638,day,,,5,qfq",
-        "tencent_snapshot_update_time": "2026-12-22T15:46:40+08:00"
+        "tencent_snapshot_update_time": "2026-12-22T16:10:49+08:00"
       },
       {
         "passed": true,
@@ -342,10 +368,10 @@
         "daily_close": 47.82,
         "daily_close_checked": true,
         "daily_close_agrees": true,
-        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh688215&_ts=1797925611562",
+        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh688215&_ts=1797927071932",
         "symbol": "sh688215",
         "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sh688215,day,,,5,qfq",
-        "tencent_snapshot_update_time": "2026-12-22T15:46:42+08:00"
+        "tencent_snapshot_update_time": "2026-12-22T16:10:42+08:00"
       },
       {
         "passed": true,
@@ -358,10 +384,10 @@
         "daily_close": 12.63,
         "daily_close_checked": true,
         "daily_close_agrees": true,
-        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh688750&_ts=1797925607803",
+        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh688750&_ts=1797927070850",
         "symbol": "sh688750",
         "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sh688750,day,,,5,qfq",
-        "tencent_snapshot_update_time": "2026-12-22T15:46:36+08:00"
+        "tencent_snapshot_update_time": "2026-12-22T16:11:06+08:00"
       },
       {
         "passed": true,
@@ -374,10 +400,10 @@
         "daily_close": 656.01,
         "daily_close_checked": true,
         "daily_close_agrees": true,
-        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh688808&_ts=1797925607800",
+        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh688808&_ts=1797927070848",
         "symbol": "sh688808",
         "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sh688808,day,,,5,qfq",
-        "tencent_snapshot_update_time": "2026-12-22T15:46:19+08:00"
+        "tencent_snapshot_update_time": "2026-12-22T16:10:49+08:00"
       },
       {
         "passed": true,
@@ -390,10 +416,10 @@
         "daily_close": 4.19,
         "daily_close_checked": true,
         "daily_close_agrees": true,
-        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz002004&_ts=1797925613639",
+        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz002004&_ts=1797927073068",
         "symbol": "sz002004",
         "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sz002004,day,,,5,qfq",
-        "tencent_snapshot_update_time": "2026-12-22T15:46:09+08:00"
+        "tencent_snapshot_update_time": "2026-12-22T16:11:09+08:00"
       },
       {
         "passed": true,
@@ -406,10 +432,10 @@
         "daily_close": 9.96,
         "daily_close_checked": true,
         "daily_close_agrees": true,
-        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz002669&_ts=1797925611569",
+        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz002669&_ts=1797927071937",
         "symbol": "sz002669",
         "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sz002669,day,,,5,qfq",
-        "tencent_snapshot_update_time": "2026-12-22T15:46:30+08:00"
+        "tencent_snapshot_update_time": "2026-12-22T16:11:00+08:00"
       },
       {
         "passed": true,
@@ -422,10 +448,10 @@
         "daily_close": 6.57,
         "daily_close_checked": true,
         "daily_close_agrees": true,
-        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz002809&_ts=1797925611576",
+        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz002809&_ts=1797927071986",
         "symbol": "sz002809",
         "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sz002809,day,,,5,qfq",
-        "tencent_snapshot_update_time": "2026-12-22T15:46:39+08:00"
+        "tencent_snapshot_update_time": "2026-12-22T16:11:00+08:00"
       },
       {
         "passed": true,
@@ -438,10 +464,10 @@
         "daily_close": 9.9,
         "daily_close_checked": true,
         "daily_close_agrees": true,
-        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz300018&_ts=1797925611570",
+        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz300018&_ts=1797927071938",
         "symbol": "sz300018",
         "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sz300018,day,,,5,qfq",
-        "tencent_snapshot_update_time": "2026-12-22T15:46:33+08:00"
+        "tencent_snapshot_update_time": "2026-12-22T16:10:33+08:00"
       },
       {
         "passed": true,
@@ -454,10 +480,10 @@
         "daily_close": 6.63,
         "daily_close_checked": true,
         "daily_close_agrees": true,
-        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz300214&_ts=1797925611564",
+        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz300214&_ts=1797927071935",
         "symbol": "sz300214",
         "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sz300214,day,,,5,qfq",
-        "tencent_snapshot_update_time": "2026-12-22T15:46:00+08:00"
+        "tencent_snapshot_update_time": "2026-12-22T16:11:00+08:00"
       },
       {
         "passed": true,
@@ -470,10 +496,10 @@
         "daily_close": 7.09,
         "daily_close_checked": true,
         "daily_close_agrees": true,
-        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz300340&_ts=1797925613635",
+        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz300340&_ts=1797927073066",
         "symbol": "sz300340",
         "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sz300340,day,,,5,qfq",
-        "tencent_snapshot_update_time": "2026-12-22T15:46:30+08:00"
+        "tencent_snapshot_update_time": "2026-12-22T16:10:54+08:00"
       },
       {
         "passed": true,
@@ -486,10 +512,10 @@
         "daily_close": 11.15,
         "daily_close_checked": true,
         "daily_close_agrees": true,
-        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz300608&_ts=1797925611563",
+        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz300608&_ts=1797927071935",
         "symbol": "sz300608",
         "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sz300608,day,,,5,qfq",
-        "tencent_snapshot_update_time": "2026-12-22T15:46:15+08:00"
+        "tencent_snapshot_update_time": "2026-12-22T16:10:45+08:00"
       },
       {
         "passed": true,
@@ -502,10 +528,10 @@
         "daily_close": 13.21,
         "daily_close_checked": true,
         "daily_close_agrees": true,
-        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz300746&_ts=1797925611565",
+        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz300746&_ts=1797927071936",
         "symbol": "sz300746",
         "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sz300746,day,,,5,qfq",
-        "tencent_snapshot_update_time": "2026-12-22T15:46:33+08:00"
+        "tencent_snapshot_update_time": "2026-12-22T16:10:33+08:00"
       },
       {
         "passed": true,
@@ -518,10 +544,10 @@
         "daily_close": 7.55,
         "daily_close_checked": true,
         "daily_close_agrees": true,
-        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz301116&_ts=1797925613642",
+        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz301116&_ts=1797927073069",
         "symbol": "sz301116",
         "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sz301116,day,,,5,qfq",
-        "tencent_snapshot_update_time": "2026-12-22T15:46:30+08:00"
+        "tencent_snapshot_update_time": "2026-12-22T16:10:57+08:00"
       },
       {
         "passed": true,
@@ -534,10 +560,10 @@
         "daily_close": 11.04,
         "daily_close_checked": true,
         "daily_close_agrees": true,
-        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz301268&_ts=1797925613652",
+        "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz301268&_ts=1797927073072",
         "symbol": "sz301268",
         "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sz301268,day,,,5,qfq",
-        "tencent_snapshot_update_time": "2026-12-22T15:46:18+08:00"
+        "tencent_snapshot_update_time": "2026-12-22T16:11:00+08:00"
       }
     ],
     "state": "PASS",
@@ -557,272 +583,272 @@
     {
       "path": "data/universe_pages/sh_a_001.json",
       "count": 100,
-      "sha256": "7999108f2eab522095f1710ab16e20b7529618ced9d1f525f3a89339ea98c6ae"
+      "sha256": "47b0f8ec1ab37af614611df343a87d1785c057d2a2746ef4527008516847e1cc"
     },
     {
       "path": "data/universe_pages/sh_a_002.json",
       "count": 100,
-      "sha256": "509eb6b372b7e1c45823bfcca1b633ab3a449de82e7af9ccad4192c32481d7a3"
+      "sha256": "e41b9a96692bfe654b4ad420041dcd8e1e40ec1600c4cb8c30923cdff9c422b7"
     },
     {
       "path": "data/universe_pages/sh_a_003.json",
       "count": 100,
-      "sha256": "4f87177c0202cd0643c569b83e281d98c60362d6230422d1875e929d0a664445"
+      "sha256": "e94a21899a397fa2c69a9b574c3c9073750f244ee1607ce2977ddeab6bc30cb4"
     },
     {
       "path": "data/universe_pages/sh_a_004.json",
       "count": 100,
-      "sha256": "3782f597302912dc4d15796e725e139e9f3238dc100793eaa8b6a29853efcf22"
+      "sha256": "dd27ba7f7d828b27544525bf9b092cd3ce9b0a1c999d6cfcc30428b72d3e8826"
     },
     {
       "path": "data/universe_pages/sh_a_005.json",
       "count": 100,
-      "sha256": "9a850be21584d7a89bb1e6ae119e3c8ceec81e215c534dc6004eb46d3fdbdd61"
+      "sha256": "ad22b9317676ac622375703b7972ab8d56e0cf57c3c5a42c4f3790949aa69fd5"
     },
     {
       "path": "data/universe_pages/sh_a_006.json",
       "count": 100,
-      "sha256": "42fbd092634609dae1e7d98415d243b8a5d591bf071617dd5302337cb3c32f5a"
+      "sha256": "63f89696f5818ccf429346e699b5c1d456c9394e57dc1cd0acee443c8d72762d"
     },
     {
       "path": "data/universe_pages/sh_a_007.json",
       "count": 100,
-      "sha256": "df63001c17acedd86369f061b575d7530d5820bd8a8e58d323d3ccc5aac7882e"
+      "sha256": "7941cb53937b2f05db40d51bdb4a006d3a7f366c17b7d8b188c5f3f634ea75ed"
     },
     {
       "path": "data/universe_pages/sh_a_008.json",
       "count": 100,
-      "sha256": "0443bc1779bd9b3d5064de1a26f5fb775aa5013fa029c5829b6c9d483253cfaf"
+      "sha256": "38edda2f0105cb48823fb42588c38bc2e6a7fa5fbdfcaf184214ff6ba08fe9f9"
     },
     {
       "path": "data/universe_pages/sh_a_009.json",
       "count": 100,
-      "sha256": "5cce292ba3cd8b080fbf100fc77af81f96b8101cd069dfa5a89fcdcbe50c5af9"
+      "sha256": "db7709c4ce20eec151bfdfabf895a78ae4278458c6991b1d405f5ad352249796"
     },
     {
       "path": "data/universe_pages/sh_a_010.json",
       "count": 100,
-      "sha256": "5ece37a9c622940c3cab6800604e405f61e02eb059d5d655da97aa07275d48a5"
+      "sha256": "780467f12be941af0f0315b0e644c8d21659087dffcb5fae3a4ecdb94c3761c6"
     },
     {
       "path": "data/universe_pages/sh_a_011.json",
       "count": 100,
-      "sha256": "7ad5bebda7b86592f037422331b4e98c4d2da11cd4adc7450539baf91ae1541b"
+      "sha256": "88b41ecd9c724dee12db37a8bc16c7047bcad6768c6b6dbcc15940eea7e5ee9a"
     },
     {
       "path": "data/universe_pages/sh_a_012.json",
       "count": 100,
-      "sha256": "b39e93c5458ca2ba56acbcce9fcc9db6d5cd37b3687cb247063029fe397e16d7"
+      "sha256": "c592b5c7a508b014f63f2a51305e5e250d24628d8b40e1ce80f98d2abeccc5e1"
     },
     {
       "path": "data/universe_pages/sh_a_013.json",
       "count": 100,
-      "sha256": "5934024ced08777bcd66f400a00abc1e9edea3cf989bf9bdb82f25e13fcc4fd2"
+      "sha256": "6fbd4e49410e683bb5ea76d0c9c95f5b54d8a54b7713e476877effc992712d2f"
     },
     {
       "path": "data/universe_pages/sh_a_014.json",
       "count": 100,
-      "sha256": "4ea9b4804d8ad222b13df86c088fc27ac4b32198a5751eeefc5f9fe7204f862e"
+      "sha256": "096a3540fec19a8dfdeba5844848505e218bf8c8751fa22303a4bd4bc017df98"
     },
     {
       "path": "data/universe_pages/sh_a_015.json",
       "count": 100,
-      "sha256": "129435561fbb49ad8e716591d525626c88dd2371f6328d793f572e0af4c0ed04"
+      "sha256": "469f5ea36e23cf4050b2699276c21da66fc727cdab516f03b38c3dcb5c7b08ff"
     },
     {
       "path": "data/universe_pages/sh_a_016.json",
       "count": 100,
-      "sha256": "030415c2c6bc56c2f8b008fa9be4bf95383cb372b0efb190763aa1c228c682e3"
+      "sha256": "ad88ee9973dc057bd9b56ef2b9884b22fa13deef722b56642361b26241446284"
     },
     {
       "path": "data/universe_pages/sh_a_017.json",
       "count": 100,
-      "sha256": "2758ff4d58e5b49ba9cc6831035699b53784036d9cfba01905cd5a2e89621516"
+      "sha256": "084413079d2d0d850763ad9cf744747d91bcbbb68e1b1d68a1c6264c79d08045"
     },
     {
       "path": "data/universe_pages/sh_a_018.json",
       "count": 100,
-      "sha256": "343b0f4e4f4a8d0cd309321c2f8697d14c795a0ec518e2dff0750331fc7101a7"
+      "sha256": "769f02b06e1acb9a82b6656b088312b901070d5224cb3827b7c0ebecd16f6088"
     },
     {
       "path": "data/universe_pages/sh_a_019.json",
       "count": 100,
-      "sha256": "03891ce4f532fdcd4fe633367dc5451648bce9926b8820902e8a72d42f71215d"
+      "sha256": "26fa436648693f5afb6282fe41a3602a2a0a91cc75145906b25374a138ec39ed"
     },
     {
       "path": "data/universe_pages/sh_a_020.json",
       "count": 100,
-      "sha256": "a86f51fc1a4d6a90655d8fb6ef862a52f84cfb36f43f3f5e075caa5c7850119e"
+      "sha256": "e1d0b8a8b26d2f82cae58c645518a05cc1de87716fb4115a92c1a9884debf85d"
     },
     {
       "path": "data/universe_pages/sh_a_021.json",
       "count": 100,
-      "sha256": "186059d37dcfe8e8f20d102110f92792ed350cae1e1d2a0746f81c20b4ac8547"
+      "sha256": "94aea4937b423b647971accf3c19e9d23b470a29fc511cb8e8aa609257a4f017"
     },
     {
       "path": "data/universe_pages/sh_a_022.json",
       "count": 100,
-      "sha256": "827501e7d904e224f84e9fa407ed4883424a0b242b518d0c684657a509ee8443"
+      "sha256": "b9a1528f495aa73a5bd7490edd09c61ca58f0a37238584ebb08d2fafd9b08d99"
     },
     {
       "path": "data/universe_pages/sh_a_023.json",
       "count": 100,
-      "sha256": "bf92934ffd7bdb6d257873926297cb13512bfc20b39729d4e42669fb53e5c33c"
+      "sha256": "3f291a4b726b470d843a3ac96c8216abda7a1a574ea912d6ecbb8dc0fd8eab18"
     },
     {
       "path": "data/universe_pages/sh_a_024.json",
       "count": 17,
-      "sha256": "852ca357d609b9173061f17bbd8c0122e4e4a11dcfe4308d5b26d344d1449c56"
+      "sha256": "f6569021c8e0223e06fea5ba7b2d3d1bd91ea754b8efa7e8aaadf5f7a8f214e0"
     },
     {
       "path": "data/universe_pages/sz_a_001.json",
       "count": 100,
-      "sha256": "c48c73112bd344102344cc88be4204a75ef2bf559283d291a59934c638f4e3d8"
+      "sha256": "45a6677c7fa4e86644631deaa5745a50faf9c15accb13f313ed19dcea2b303f4"
     },
     {
       "path": "data/universe_pages/sz_a_002.json",
       "count": 100,
-      "sha256": "649d6d43d19832eb9875903789f53bacf3bcdf2d16729e7d81198d68dbac843c"
+      "sha256": "e94cdac9267e9a120f5bcbe9c22e58da610a3371537b0ede004659d59ab575a8"
     },
     {
       "path": "data/universe_pages/sz_a_003.json",
       "count": 100,
-      "sha256": "c017ec0c271dd9f03fa15fd6b90d44c4938c722f78787fd669b8e1998ce829c7"
+      "sha256": "0f244baecc001942c6e0c34d7704b2985f1c6229db647ccd099227cac6ad7f3a"
     },
     {
       "path": "data/universe_pages/sz_a_004.json",
       "count": 100,
-      "sha256": "49be3132d1711644f02d5af645c83d69434d08d0a83010ea6efb7bd4ee15f9ad"
+      "sha256": "dd5a53fe9d0cfa8778109f79f148bb4e0b3bb25b05c364cbd97d149919c85c33"
     },
     {
       "path": "data/universe_pages/sz_a_005.json",
       "count": 100,
-      "sha256": "ed0a0693d5dd6dccd0cbd6fbd810d68a1632bef5c8547e5c61585fa8e4728335"
+      "sha256": "1fbd7c4a0ff9abb7ab2d561afb835a2a173be5fa3471ac0137a5b553adaf26a1"
     },
     {
       "path": "data/universe_pages/sz_a_006.json",
       "count": 100,
-      "sha256": "4f36e2034f29ea9d46ad3fc2a3cf2150946836b46c81de4a02f73f3c8733f6e7"
+      "sha256": "9123b06a45753da75111ff81d25fd95132180edef184edaee8f2a6303b4b5de7"
     },
     {
       "path": "data/universe_pages/sz_a_007.json",
       "count": 100,
-      "sha256": "b496ff6b25f3ce2adfec7260d6400d60bfd46c6a3f952c468f68e436d9315ee7"
+      "sha256": "79371c1d09237fd099adffb2ff7a3148c0e722860a31e2a3ccd93b4b25574359"
     },
     {
       "path": "data/universe_pages/sz_a_008.json",
       "count": 100,
-      "sha256": "4935919529bc23268b7a19de9a4a4adc78b5e686727cfc65142bf0c5cc2ad90a"
+      "sha256": "b5f9f492e51b2c08993860bc9bcfb931adb4d27d09d08b90f6f83e7bd2d5ad67"
     },
     {
       "path": "data/universe_pages/sz_a_009.json",
       "count": 100,
-      "sha256": "2e9d8f74f38e30e3eb65dd74a3b62a559ee377137a8b32e61a00c9d6a944c3a9"
+      "sha256": "bd4031b2736c76174b80e648a81f812582c0433880ff3e164cae76cae0d42e02"
     },
     {
       "path": "data/universe_pages/sz_a_010.json",
       "count": 100,
-      "sha256": "ec11a4d7e9555f9964f849d85b01b446b827246b2470a75cd6d9e51df0fe1b55"
+      "sha256": "2d43fdb5e266307f4a187d4bad5454df03e39cfc0f740b4f7bdf9cae9bce8785"
     },
     {
       "path": "data/universe_pages/sz_a_011.json",
       "count": 100,
-      "sha256": "be38c57f8ed0b6a6a264cbf0eecc5af54ccd2814e2a341db1a26d943e9d672a2"
+      "sha256": "2a782d85c91087907ab382b7924d9944057891cb4e1803230a5e4d60ab3602a5"
     },
     {
       "path": "data/universe_pages/sz_a_012.json",
       "count": 100,
-      "sha256": "bbd345f6445c3f0fd8b88b85fdf352e5df527b4f12795d575be8dce8f1cd4c6f"
+      "sha256": "268ed41b1c44e1a5b57b8c74b0b39fa04c73f2ebcf349806f5b9fda079aa3efb"
     },
     {
       "path": "data/universe_pages/sz_a_013.json",
       "count": 100,
-      "sha256": "f255002aaac0c2f9344997761527b9b210975b306bbe4dcd992ea2688b70f703"
+      "sha256": "93bc6d639449e51417d0e6c7c7c2eccdacbd26b1cfcd0b656c33f397a4f9e026"
     },
     {
       "path": "data/universe_pages/sz_a_014.json",
       "count": 100,
-      "sha256": "28fc449230443b26596b112297d41a4eb6ae7ddebc43bf97be325c62ecca3428"
+      "sha256": "a04747f23de601b755ef4f66a76511aafb7d5c1bc424051ad4e4612c0c0cfc3f"
     },
     {
       "path": "data/universe_pages/sz_a_015.json",
       "count": 100,
-      "sha256": "5f1c25d4d952d5388d2c21283b4513ddf79e00b838406db2c9093d21bfe1f69e"
+      "sha256": "f817bd40eeeea887d4e1029b69c67c603554b934f85b46851a2052892d59e63c"
     },
     {
       "path": "data/universe_pages/sz_a_016.json",
       "count": 100,
-      "sha256": "65cb3171c21f5817d0dd74a8a836c81b55bc16bb7328ead46a4f0b816659fcf5"
+      "sha256": "09bab4960a6c56f608317ae3abad8b09e14b267415395da97c461c718d61d97a"
     },
     {
       "path": "data/universe_pages/sz_a_017.json",
       "count": 100,
-      "sha256": "8d159064f6c45b8de6204e577a1a2565f62b524c68957ba689e10b392a928281"
+      "sha256": "f229dd3b756459aa2d482dfe78c33594f045f2e5528c48aea71aee98228ed114"
     },
     {
       "path": "data/universe_pages/sz_a_018.json",
       "count": 100,
-      "sha256": "af13276c2a7fd1f60157f48bd5c4bf568f2bb55123a1c72e7894d54b316de8a4"
+      "sha256": "0fd2a9cdba40107bbb7b94a3c1f0e7bc3fbf3c394ef378654a89db684b8f88c2"
     },
     {
       "path": "data/universe_pages/sz_a_019.json",
       "count": 100,
-      "sha256": "78494b82061174545305456619c98e48938406e0cff06f52ef84b3d80e3f61c5"
+      "sha256": "dc275d42c74f9a8a7e8e35ade816b67fb0bca30986399d716c89befbc36db8c5"
     },
     {
       "path": "data/universe_pages/sz_a_020.json",
       "count": 100,
-      "sha256": "07610269316b2ad97207cf480d7a7184179ea17da2cec3e5fd7b532272b21852"
+      "sha256": "2cdc72f539c331801ed25788e1feff71503bcebc243261db22e764ade781d851"
     },
     {
       "path": "data/universe_pages/sz_a_021.json",
       "count": 100,
-      "sha256": "0b03dd8b360dfaf7f3abb8378e59e5db258b5a53694fdf621ffd10c713ce150a"
+      "sha256": "2c58df2838c720fb0bcb1c36c18e9079a1c5e4b2e07e3a22c3de9891a7bce663"
     },
     {
       "path": "data/universe_pages/sz_a_022.json",
       "count": 100,
-      "sha256": "fc86877bbafd2e314444f2ccf652c34dac62a122acb29418f2eb3083ff7a74f2"
+      "sha256": "0b3d1bf393af2d96e5190a8f02d710a2800fd9fd2e3fc0785e6b33827e713833"
     },
     {
       "path": "data/universe_pages/sz_a_023.json",
       "count": 100,
-      "sha256": "bbb895cfa008583b3d5a009e8b6b66f6e950de7dff7454e28bcfb02f73545e1f"
+      "sha256": "18310d36c03a39eebf8a2d7e506ceed7657ba6b1a59153b0bc35eccc686a1740"
     },
     {
       "path": "data/universe_pages/sz_a_024.json",
       "count": 100,
-      "sha256": "eeb61f1d466e827761f832a4cf6bd7b259ed949175efb148acea567d677a7ef9"
+      "sha256": "7d741a9dc13dca928b1dc6174e0d87d73e7958492a3c7e11bf93ab8d5dc3a421"
     },
     {
       "path": "data/universe_pages/sz_a_025.json",
       "count": 100,
-      "sha256": "76be2700916fc91f4ae511813943e50df96def9c91de500bc5dbbb1ed239b2e4"
+      "sha256": "d96e861059d5811c90c07a268fad4063bd6034c94fcb0558da1b581e1edc0e96"
     },
     {
       "path": "data/universe_pages/sz_a_026.json",
       "count": 100,
-      "sha256": "ceaa7b509cae4367484746f4c3618b8628d59851fb1370deee8192812850f370"
+      "sha256": "548bbafa4e8b9c3a21589c01fd99d94e4737f7bf0034c4abbdee990ba156d6e3"
     },
     {
       "path": "data/universe_pages/sz_a_027.json",
       "count": 100,
-      "sha256": "514894451abe80c79d7a8a40316c6fa8f6a8fb85513343acd6ef8301d321c29c"
+      "sha256": "9f9baa8c9288e68664cea895a559835859270463ee80d9c0ab80a4a9fea9b372"
     },
     {
       "path": "data/universe_pages/sz_a_028.json",
       "count": 100,
-      "sha256": "98f0e687efc91f28bff0d6f1e4d2da45decd893304df2420489c2ec8546bf811"
+      "sha256": "2659044ab1f42530d4b2f11236a5a8aa4ac315b456bebd09abcdf9300e79ce05"
     },
     {
       "path": "data/universe_pages/sz_a_029.json",
       "count": 100,
-      "sha256": "ae86b3a21810fe77b394262f4ee35e03bf578ae0a86cf347c08407a02b8753aa"
+      "sha256": "bdf59c0456695982be72fc8d2305cb661767d4c21ce0bf0ad2795b9699c1ff30"
     },
     {
       "path": "data/universe_pages/sz_a_030.json",
       "count": 5,
-      "sha256": "639e20a605a47062d3cf045478e102a10f9c2770542fd60773f9d11d33ee81e1"
+      "sha256": "c7063f2c206d969c40dbc8e5cb8e2be2876a3c3077c6d089cd2773bbd8a3ddd8"
     }
   ],
   "no_future_data_permission": true
