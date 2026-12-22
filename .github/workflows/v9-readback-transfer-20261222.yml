@@ -1,0 +1,46 @@
+name: V9 isolated archive transfer 20261222
+on:
+  push:
+    branches: [research/v9-readback-transfer-20261222]
+    paths: ['.github/workflows/v9-readback-transfer-20261222.yml']
+permissions:
+  contents: read
+jobs:
+  transfer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: dee196c38e3ac5e394ad91b23264f8202ca9f448
+          path: source
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: dee196c38e3ac5e394ad91b23264f8202ca9f448
+          path: independent
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 62403a6103b0c07a5742b55e5b3a57e5837c2a77
+          path: producer
+          persist-credentials: false
+      - name: Package only pinned public research data
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p transfer
+          d=data/alpha5d/research/v9/candidates/2026-12-22/17461477269
+          cp -a source/"$d" transfer/candidate
+          cp -a independent/"$d" transfer/remote
+          cp -a source/research/alpha5d_v9/runner_v3 transfer/runner_v3
+          cp -a source/research/alpha5d_v9/runner_v2 transfer/runner_v2
+          mkdir -p transfer/producer
+          for f in receipt review ranking; do cp producer/data/alpha5d/runs/20261222T010958/$f.json transfer/producer/; done
+          printf '%s\n' 'dee196c38e3ac5e394ad91b23264f8202ca9f448' > transfer/archive_commit.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v9-pinned-readback-20261222
+          path: transfer
+          retention-days: 1
+          compression-level: 1
