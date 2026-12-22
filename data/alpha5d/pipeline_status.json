@@ -1,27 +1,44 @@
 {
   "adapter_version": "alpha5d-pipeline-1.1.2",
-  "run_id": "20261222T141039",
+  "run_id": "20261222T231733",
   "stage": "evidence_review",
-  "started_at": "2026-12-22T14:10:39.676261+08:00",
-  "forecast_date": "2026-12-22",
-  "previous_session": "2026-12-21",
+  "started_at": "2026-12-22T23:17:33.627134+08:00",
+  "forecast_date": "2026-12-23",
+  "previous_session": "2026-12-22",
   "sessions": [
-    "2026-12-22",
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
   ],
   "calendar_source": "https://www.sse.com.cn/disclosure/dealinstruc/closed/c/c_20251222_10802510.shtml",
   "status": "COMPLETE",
-  "run_kind": "late_research",
+  "run_kind": "scheduled",
   "market_snapshot_audit": {
-    "security_date": "2026-12-21",
-    "captured_at": "2026-12-21T20:30:43.382265+08:00",
-    "sha256": "0ce78ba8cc79ab57712c2a4470a6514dc65655c7b26cb9a3462d9804ff43c45c",
+    "security_date": "2026-12-22",
+    "captured_at": "2026-12-22T22:50:15.237194+08:00",
+    "sha256": "0ef633ee5344c6bb7289ec15cb86fcd315db18752c4a139e601aabcd6dae9605",
     "frozen_samples_verified": 20,
-    "source": "data/alpha5d/market/2026-12-21.json",
-    "recovered_attempts_backed_by_identical_raw_shards": []
+    "source": "data/universe_latest.json",
+    "recovered_attempts_backed_by_identical_raw_shards": [
+      {
+        "node": "sh_a",
+        "page": 14,
+        "original_errors": [
+          "URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>"
+        ],
+        "verified_recovery_from": "data/universe_pages/sh_a_014.json"
+      },
+      {
+        "node": "sz_a",
+        "page": 21,
+        "original_errors": [
+          "URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>"
+        ],
+        "verified_recovery_from": "data/universe_pages/sz_a_021.json"
+      }
+    ]
   },
   "raw_count": 5222,
   "coverage": {
@@ -213,11 +230,11 @@
     }
   },
   "session_halt_audit": {
-    "security_date": "2026-12-21",
+    "security_date": "2026-12-22",
     "source_urls": [
-      "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_CUSTOM_SUSPEND_DATA_INTERFACE&columns=ALL&pageNumber=1&pageSize=500&source=WEB&client=WEB&filter=%28MARKET%3D%22%E5%85%A8%E9%83%A8%22%29%28DATETIME%3D%272026-12-21%27%29"
+      "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_CUSTOM_SUSPEND_DATA_INTERFACE&columns=ALL&pageNumber=1&pageSize=500&source=WEB&client=WEB&filter=%28MARKET%3D%22%E5%85%A8%E9%83%A8%22%29%28DATETIME%3D%272026-12-22%27%29"
     ],
-    "rows": 9,
+    "rows": 13,
     "provider_rows": [
       {
         "SECURITY_CODE": "603213",
@@ -248,6 +265,20 @@
         "SECUCODE": "603359.SH"
       },
       {
+        "SECURITY_CODE": "000610",
+        "SECURITY_NAME_ABBR": "*ST西旅",
+        "SUSPEND_START_TIME": "2026-12-25 09:30:00",
+        "SUSPEND_END_TIME": "2026-12-25 15:00:00",
+        "SUSPEND_EXPIRE": "停牌一天",
+        "SUSPEND_REASON": "刊登重要公告",
+        "TRADE_MARKET": "深交所风险警示板",
+        "SUSPEND_START_DATE": "2026-12-25 00:00:00",
+        "PREDICT_RESUME_DATE": "2026-12-28 00:00:00",
+        "TRADE_MARKET_CODE": "069001002005",
+        "SECURITY_TYPE_CODE": "058001001",
+        "SECUCODE": "000610.SZ"
+      },
+      {
         "SECURITY_CODE": "603360",
         "SECURITY_NAME_ABBR": "百傲化学",
         "SUSPEND_START_TIME": "2026-12-22 09:30:00",
@@ -274,6 +305,20 @@
         "TRADE_MARKET_CODE": "069001001003",
         "SECURITY_TYPE_CODE": "058001001",
         "SECUCODE": "600491.SH"
+      },
+      {
+        "SECURITY_CODE": "002382",
+        "SECURITY_NAME_ABBR": "蓝帆医疗",
+        "SUSPEND_START_TIME": "2026-12-23 09:30:00",
+        "SUSPEND_END_TIME": null,
+        "SUSPEND_EXPIRE": "连续停牌",
+        "SUSPEND_REASON": "刊登重要公告",
+        "TRADE_MARKET": "深交所主板",
+        "SUSPEND_START_DATE": "2026-12-23 00:00:00",
+        "PREDICT_RESUME_DATE": null,
+        "TRADE_MARKET_CODE": "069001002001",
+        "SECURITY_TYPE_CODE": "058001001",
+        "SECUCODE": "002382.SZ"
       },
       {
         "SECURITY_CODE": "603159",
@@ -318,6 +363,34 @@
         "SECUCODE": "600180.SH"
       },
       {
+        "SECURITY_CODE": "000656",
+        "SECURITY_NAME_ABBR": "金科股份",
+        "SUSPEND_START_TIME": "2026-12-23 09:30:00",
+        "SUSPEND_END_TIME": null,
+        "SUSPEND_EXPIRE": "连续停牌",
+        "SUSPEND_REASON": "刊登重要公告",
+        "TRADE_MARKET": "深交所主板",
+        "SUSPEND_START_DATE": "2026-12-23 00:00:00",
+        "PREDICT_RESUME_DATE": null,
+        "TRADE_MARKET_CODE": "069001002001",
+        "SECURITY_TYPE_CODE": "058001001",
+        "SECUCODE": "000656.SZ"
+      },
+      {
+        "SECURITY_CODE": "605300",
+        "SECURITY_NAME_ABBR": "佳禾食品",
+        "SUSPEND_START_TIME": "2026-12-23 09:30:00",
+        "SUSPEND_END_TIME": null,
+        "SUSPEND_EXPIRE": "连续停牌",
+        "SUSPEND_REASON": "刊登重要公告",
+        "TRADE_MARKET": "上交所主板",
+        "SUSPEND_START_DATE": "2026-12-23 00:00:00",
+        "PREDICT_RESUME_DATE": null,
+        "TRADE_MARKET_CODE": "069001001001",
+        "SECURITY_TYPE_CODE": "058001001",
+        "SECUCODE": "605300.SH"
+      },
+      {
         "SECURITY_CODE": "301611",
         "SECURITY_NAME_ABBR": "珂玛科技",
         "SUSPEND_START_TIME": "2026-12-11 09:30:00",
@@ -335,12 +408,12 @@
         "SECURITY_CODE": "301073",
         "SECURITY_NAME_ABBR": "君亭酒店",
         "SUSPEND_START_TIME": "2026-12-21 09:30:00",
-        "SUSPEND_END_TIME": null,
+        "SUSPEND_END_TIME": "2026-12-22 15:00:00",
         "SUSPEND_EXPIRE": "连续停牌",
         "SUSPEND_REASON": "刊登重要公告",
         "TRADE_MARKET": "深交所创业板",
         "SUSPEND_START_DATE": "2026-12-21 00:00:00",
-        "PREDICT_RESUME_DATE": null,
+        "PREDICT_RESUME_DATE": "2026-12-23 00:00:00",
         "TRADE_MARKET_CODE": "069001002002",
         "SECURITY_TYPE_CODE": "058001001",
         "SECUCODE": "301073.SZ"
@@ -349,35 +422,36 @@
     "whole_session_nontrading_codes": [
       "sh600180",
       "sh600491",
-      "sh603159",
-      "sh603213",
-      "sh603359",
-      "sh688311",
-      "sz301073",
-      "sz301611"
-    ],
-    "complete": true,
-    "forecast_session": "2026-12-22",
-    "known_forecast_whole_session_codes": [
-      "sh600180",
-      "sh600491",
       "sh603213",
       "sh603359",
       "sh603360",
       "sh688311",
       "sz301073",
       "sz301611"
+    ],
+    "complete": true,
+    "forecast_session": "2026-12-23",
+    "known_forecast_whole_session_codes": [
+      "sh600180",
+      "sh600491",
+      "sh603213",
+      "sh603359",
+      "sh605300",
+      "sh688311",
+      "sz000656",
+      "sz002382",
+      "sz301611"
     ]
   },
-  "history_success": 5024,
+  "history_success": 5022,
   "history_missing": {},
   "industry_source_audit": {
-    "required_codes": 5014,
+    "required_codes": 5012,
     "attempts": [],
     "classification": "Eastmoney first-level industry",
     "fallback": false,
     "source_url": "https://82.push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90+t%3A2+f%3A%2150&fields=f12%2Cf13%2Cf14",
-    "covered_required_codes": 5014,
+    "covered_required_codes": 5012,
     "membership_count": 5223,
     "snapshot": {
       "route": "verified_published_snapshot",
@@ -386,30 +460,32 @@
       "boards_sha256": "57eb032b0adab63ae9894c41da123c9415f0aa1b027e65374167dc669e12a87b"
     }
   },
-  "technical_warmup_codes": [],
-  "input_sha256": "8d45decc019e8fa31dfa2a6446ccf041cdc44da536e3bbbbfac64790b3262f05",
-  "ranking_path": "data/alpha5d/runs/20261222T141039/ranking.json",
+  "technical_warmup_codes": [
+    "sz301686"
+  ],
+  "input_sha256": "bca0b516026e9a68b4dd68a2c73e096fe38973f7b430d55978f8bc8feb86da78",
+  "ranking_path": "data/alpha5d/runs/20261222T231733/ranking.json",
   "ranker_version": "V8.0-bootstrap-1",
   "top5": [
     {
-      "symbol": "sz300674",
-      "name": "宇信科技",
-      "sector": "计算机",
-      "score": 88.62475442,
+      "symbol": "sh603712",
+      "name": "七一二",
+      "sector": "国防军工",
+      "score": 88.53586557,
       "features": {
-        "r5": 0.1737823211064342,
-        "r10": 0.32879509870660306,
-        "r20": 0.515527950310559,
-        "breakout": 0.15914489311163904,
+        "r5": 0.2843866171003717,
+        "r10": 0.23835125448028682,
+        "r20": 0.32248803827751216,
+        "breakout": 0.10031847133757954,
         "close_pos": 1.0,
-        "volume_ratio": 1.4902799457832936,
-        "trend": 0.04846641646175742,
+        "volume_ratio": 1.9393823712606473,
+        "trend": 0.05200333117423894,
         "above_ma10": true,
-        "overheat": 0.054715176201937915,
-        "sector": "计算机"
+        "overheat": 0.06558624329316567,
+        "sector": "国防军工"
       },
       "penalty": 0.0,
-      "reference_raw_close": 19.52,
+      "reference_raw_close": 13.82,
       "catalyst_points": 0,
       "earnings_points": 0,
       "rank": 1
@@ -418,90 +494,90 @@
       "symbol": "sz002368",
       "name": "太极股份",
       "sector": "计算机",
-      "score": 87.97361774,
+      "score": 86.94789896,
       "features": {
-        "r5": 0.2867647058823528,
-        "r10": 0.2984336356141797,
-        "r20": 0.5158806544754571,
-        "breakout": 0.02739726027397249,
-        "close_pos": 1.0,
-        "volume_ratio": 1.2432409460126308,
-        "trend": 0.0435205446146365,
+        "r5": 0.441722972972973,
+        "r10": 0.3799514955537593,
+        "r20": 0.6445086705202312,
+        "breakout": 0.08380952380952378,
+        "close_pos": 0.7346938775510216,
+        "volume_ratio": 1.8154607276185846,
+        "trend": 0.08187418936446167,
         "above_ma10": true,
-        "overheat": 0.07320596458527509,
+        "overheat": 0.1290349168290125,
         "sector": "计算机"
       },
       "penalty": 0.0,
-      "reference_raw_close": 15.75,
+      "reference_raw_close": 17.07,
       "catalyst_points": 0,
       "earnings_points": 0,
       "rank": 2
     },
     {
-      "symbol": "sh603119",
-      "name": "浙江荣泰",
-      "sector": "汽车",
-      "score": 87.68004491,
+      "symbol": "sh688435",
+      "name": "英方软件",
+      "sector": "计算机",
+      "score": 86.31643245,
       "features": {
-        "r5": 0.27702702702702675,
-        "r10": 0.3687821612349913,
-        "r20": 0.4132231404958677,
-        "breakout": 0.06321243523316067,
-        "close_pos": 1.0,
-        "volume_ratio": 1.3025550603448095,
-        "trend": 0.07526613291489093,
+        "r5": 0.43878838872528414,
+        "r10": 0.40278917145201,
+        "r20": 0.596638655462185,
+        "breakout": 0.09720885466794993,
+        "close_pos": 0.6928406466512708,
+        "volume_ratio": 1.579240806041084,
+        "trend": 0.07685707281196374,
         "above_ma10": true,
-        "overheat": 0.041005273456933417,
-        "sector": "汽车"
+        "overheat": 0.14766647694934557,
+        "sector": "计算机"
       },
       "penalty": 0.0,
-      "reference_raw_close": 71.82,
+      "reference_raw_close": 34.2,
       "catalyst_points": 0,
       "earnings_points": 0,
       "rank": 3
     },
     {
-      "symbol": "sh688225",
-      "name": "亚信集团",
-      "sector": "计算机",
-      "score": 87.56834129,
+      "symbol": "sz000795",
+      "name": "英洛华",
+      "sector": "有色金属",
+      "score": 84.20700367,
       "features": {
-        "r5": 0.27117437722419924,
-        "r10": 0.24200278164116829,
-        "r20": 0.5122777307366637,
-        "breakout": 0.08176862507571148,
+        "r5": 0.1505646173149311,
+        "r10": 0.1696428571428572,
+        "r20": 0.2081686429512517,
+        "breakout": 0.06257242178447275,
         "close_pos": 1.0,
-        "volume_ratio": 1.3477004987423897,
-        "trend": 0.02761436777631676,
+        "volume_ratio": 1.525645409777036,
+        "trend": 0.031150261713264404,
         "above_ma10": true,
-        "overheat": 0.052855603448275806,
-        "sector": "计算机"
+        "overheat": 0.0,
+        "sector": "有色金属"
       },
       "penalty": 0.0,
-      "reference_raw_close": 17.86,
+      "reference_raw_close": 9.17,
       "catalyst_points": 0,
       "earnings_points": 0,
       "rank": 4
     },
     {
-      "symbol": "sz002467",
-      "name": "二六三",
-      "sector": "通信",
-      "score": 87.5664702,
+      "symbol": "sz300454",
+      "name": "深信服",
+      "sector": "计算机",
+      "score": 84.1729124,
       "features": {
-        "r5": 0.4214162348877375,
-        "r10": 0.9642004773269688,
-        "r20": 1.0941475826972011,
-        "breakout": 0.06468305304010347,
-        "close_pos": 0.9166666666666664,
-        "volume_ratio": 2.5562679044964263,
-        "trend": 0.20299596696754385,
+        "r5": 0.12114617337685907,
+        "r10": 0.17510644768856443,
+        "r20": 0.4298269960218337,
+        "breakout": 0.010460934946060929,
+        "close_pos": 0.8615160349854247,
+        "volume_ratio": 0.9590096677867719,
+        "trend": 0.040061723429306806,
         "above_ma10": true,
-        "overheat": 0.1638569604086845,
-        "sector": "通信"
+        "overheat": 0.0,
+        "sector": "计算机"
       },
       "penalty": 0.0,
-      "reference_raw_close": 8.23,
+      "reference_raw_close": 154.55,
       "catalyst_points": 0,
       "earnings_points": 0,
       "rank": 5
@@ -509,28 +585,36 @@
   ],
   "errors": [],
   "publication_state": "AWAITING_EVIDENCE_REVIEW",
-  "review_path": "data/alpha5d/runs/20261222T141039/review.json",
-  "generated_at": "2026-12-22T14:10:48.302894+08:00",
+  "review_path": "data/alpha5d/runs/20261222T231733/review.json",
+  "generated_at": "2026-12-22T23:19:03.597956+08:00",
   "provider_route_health": {
     "eastmoney_daily": {
-      "attempted": 10,
-      "succeeded": 10,
+      "attempted": 13,
+      "succeeded": 0,
+      "failed": 13,
+      "data_errors": 0,
+      "consecutive_failures": 13,
+      "circuit_open": true
+    },
+    "sina_klc2": {
+      "attempted": 13,
+      "succeeded": 13,
       "failed": 0,
       "data_errors": 0,
       "consecutive_failures": 0,
       "circuit_open": false
     },
     "sample_eastmoney_daily": {
-      "attempted": 20,
-      "succeeded": 18,
-      "failed": 2,
+      "attempted": 15,
+      "succeeded": 0,
+      "failed": 15,
       "data_errors": 0,
-      "consecutive_failures": 1,
-      "circuit_open": false
+      "consecutive_failures": 15,
+      "circuit_open": true
     },
     "sample_sina_klc2": {
-      "attempted": 2,
-      "succeeded": 2,
+      "attempted": 20,
+      "succeeded": 20,
       "failed": 0,
       "data_errors": 0,
       "consecutive_failures": 0,
@@ -539,23 +623,23 @@
   },
   "industry_classification": "Eastmoney first-level industry",
   "verified_sample_count": 20,
-  "is_0850_live_prediction": false,
+  "is_0850_live_prediction": null,
   "formal_top5_allowed": false,
-  "ended_at": "2026-12-22T14:11:19.152766+08:00",
+  "ended_at": "2026-12-22T23:19:49.991943+08:00",
   "retrieval_progress": {
-    "attempted": 10,
-    "succeeded": 10,
+    "attempted": 13,
+    "succeeded": 13,
     "failed": 0,
     "consecutive_failures": 0,
     "circuit_open": false,
     "circuit_scope": "per_provider_only",
     "last_error": null,
-    "recorded_at": "2026-12-22T14:11:19.377941+08:00"
+    "recorded_at": "2026-12-22T23:19:50.112947+08:00"
   },
-  "cached_history_files": 5024,
-  "workflow_run_id": "50987535456",
+  "cached_history_files": 5022,
+  "workflow_run_id": "51093145983",
   "workflow_run_attempt": "1",
-  "evidence_artifact_name": "alpha5d-public-evidence-50987535456-1",
-  "source_commit": "ceb02ec0502f438e51646ac94d108953bd22d6c2",
-  "persisted_at": "2026-12-22T06:12:12.233322+00:00"
+  "evidence_artifact_name": "alpha5d-public-evidence-51093145983-1",
+  "source_commit": "22ce4e038e8a88c0a8ad9807330c6a79d4215858",
+  "persisted_at": "2026-12-22T15:20:27.227705+00:00"
 }
