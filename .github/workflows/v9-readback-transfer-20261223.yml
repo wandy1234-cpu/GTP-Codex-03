@@ -1,0 +1,58 @@
+name: V9 isolated candidate byte transfer 20261223
+on:
+  push:
+    branches: [research/v9-readback-transfer-20261223]
+    paths: ['.github/workflows/v9-readback-transfer-20261223.yml']
+permissions:
+  contents: read
+jobs:
+  transfer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: a4ce6596fbebe1f532248f74c293157fab17eaa0
+          path: original
+          persist-credentials: false
+          sparse-checkout: |
+            data/alpha5d/research/v9/candidates/2026-12-23/17562540800
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          path: independent
+          persist-credentials: false
+          sparse-checkout: |
+            data/alpha5d/research/v9/candidates/2026-12-23/17562540800
+            research/alpha5d_v9/runner_v3
+            research/alpha5d_v9/runner_v2
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 7b810e509d1fc67b81b1ddf720a25ee2bb1c64f7
+          path: producer
+          persist-credentials: false
+          sparse-checkout: |
+            data/alpha5d/runs/20261222T231733
+          sparse-checkout-cone-mode: false
+      - name: Transfer original and independent checkouts of public research only
+        shell: bash
+        run: |
+          set -euo pipefail
+          p=data/alpha5d/research/v9/candidates/2026-12-23/17562540800
+          mkdir -p transfer
+          cp -a "original/$p" transfer/original
+          cp -a "independent/$p" transfer/independent
+          diff -qr transfer/original transfer/independent
+          cp -a producer/data/alpha5d/runs/20261222T231733 transfer/producer
+          cp -a independent/research/alpha5d_v9/runner_v3 transfer/runner_v3
+          cp -a independent/research/alpha5d_v9/runner_v2 transfer/runner_v2
+          git -C original rev-parse HEAD > transfer/original_commit.txt
+          git -C independent rev-parse HEAD > transfer/independent_commit.txt
+          git -C producer rev-parse HEAD > transfer/producer_commit.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v9-candidate-transfer-20261223
+          path: transfer
+          retention-days: 1
