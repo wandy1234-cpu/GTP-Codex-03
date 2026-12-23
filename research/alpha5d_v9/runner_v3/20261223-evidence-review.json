@@ -1,0 +1,503 @@
+{
+  "status": "PASSED",
+  "forecast_date": "2026-12-23",
+  "prefreeze_sha256": "31062872a6333f8d68487b702dfbfae754d518b7fd90285f089b94fc803cfd6d",
+  "input_sha256": "bca0b516026e9a68b4dd68a2c73e096fe38973f7b430d55978f8bc8feb86da78",
+  "model_sha256": "caf192fbf0439ed54dcdaa20fb61cdfb59207308752fa8da2b4c229feba32d1f",
+  "through": "2026-12-23T08:50:00+08:00",
+  "refreshed_at": "2026-12-23T00:51:24.692Z",
+  "calendar_verified": true,
+  "industry_verified": true,
+  "source_timing_verified": true,
+  "rerank_required": false,
+  "unresolved_blockers": [],
+  "refresh": {
+    "finding": "08:50后实际对20名定向公告新闻及唯一verified候选进行复核，未发现已证实截止前改变合格宇宙或需要重跑的增量。明确风险与部分正文/首发时间缺口，不授予事件正分。不是穷尽全部公告；仅以截至截止可得事实作研究解释。",
+    "sources": [
+      {
+        "url": "https://www.sse.com.cn/disclosure/dealinstruc/closed/c/c_20251222_10802510.shtml",
+        "retrieved_at": "2026-12-23T00:51:24.692Z",
+        "timing": "UNVERIFIED",
+        "scored": false
+      },
+      {
+        "url": "https://github.com/wandy1234-cpu/GTP-Codex-03/blob/main/data/alpha5d/research/v9/verified/2026-12-23/17562540800.json",
+        "retrieved_at": "2026-12-23T00:51:24.692Z",
+        "timing": "UNVERIFIED",
+        "scored": false
+      },
+      {
+        "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_BulletinGather.php?page_index=41",
+        "retrieved_at": "2026-12-23T00:51:24.692Z",
+        "timing": "UNVERIFIED",
+        "scored": false
+      },
+      {
+        "url": "https://finance.sina.com.cn/jjxw/2026-12-22/doc-inkeyxxw0897779.shtml",
+        "retrieved_at": "2026-12-23T00:51:24.692Z",
+        "timing": "UNVERIFIED",
+        "scored": false
+      },
+      {
+        "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-22/",
+        "retrieved_at": "2026-12-23T00:51:24.692Z",
+        "timing": "UNVERIFIED",
+        "scored": false
+      }
+    ]
+  },
+  "top20": [
+    {
+      "symbol": "sh603712",
+      "finding": "13.82，2连板；公司异动公告否认应披露未披露重大信息，亏损和高换手风险；不追加事件分。",
+      "sources": [
+        {
+          "url": "https://stock.cfi.cn/p20261222000638.html",
+          "retrieved_at": "2026-12-23T00:51:24.692Z",
+          "timing": "UNVERIFIED",
+          "scored": false
+        },
+        {
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-22/doc-inkeyxxw0897779.shtml",
+          "retrieved_at": "2026-12-23T00:51:24.692Z",
+          "timing": "UNVERIFIED",
+          "scored": false
+        }
+      ]
+    },
+    {
+      "symbol": "sz000573",
+      "finding": "6.14，4连板；机器人业务收入占比较低，公告提示炒作风险；没有确认新增大额订单。",
+      "sources": [
+        {
+          "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12776627&stockid=000573",
+          "retrieved_at": "2026-12-23T00:51:24.692Z",
+          "timing": "UNVERIFIED",
+          "scored": false
+        },
+        {
+          "url": "https://www.stcn.com/article/detail/4391646.html",
+          "retrieved_at": "2026-12-23T00:51:24.692Z",
+          "timing": "UNVERIFIED",
+          "scored": false
+        }
+      ]
+    },
+    {
+      "symbol": "sz000796",
+      "finding": "4.09，3连板；前三季度归母亏2010.69万元，扣非亏5705.83万元，旅游景气叙事不等于盈利。",
+      "sources": [
+        {
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-22/1225737536.PDF",
+          "retrieved_at": "2026-12-23T00:51:24.692Z",
+          "timing": "UNVERIFIED",
+          "scored": false
+        },
+        {
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-22/doc-inkeyxxw0897779.shtml",
+          "retrieved_at": "2026-12-23T00:51:24.692Z",
+          "timing": "UNVERIFIED",
+          "scored": false
+        }
+      ]
+    },
+    {
+      "symbol": "sh603777",
+      "finding": "14.51，2连板；前三季亏损1.38亿元，食品轮动不代表业绩拐点。",
+      "sources": [
+        {
+          "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12775604&stockid=603777",
+          "retrieved_at": "2026-12-23T00:51:24.692Z",
+          "timing": "UNVERIFIED",
+          "scored": false
+        },
+        {
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-22/doc-inkeyxxw0897779.shtml",
+          "retrieved_at": "2026-12-23T00:51:24.692Z",
+          "timing": "UNVERIFIED",
+          "scored": false
+        }
+      ]
+    },
+    {
+      "symbol": "sh603069",
+      "finding": "13.37，3天2板；前三季亏损约0.67亿，重组存在重大障碍，未确认新催化。",
+      "sources": [
+        {
+          "url": "https://finance.eastmoney.com/a/202612223961462594.html",
+          "retrieved_at": "2026-12-23T00:51:24.692Z",
+          "timing": "UNVERIFIED",
+          "scored": false
+        },
+        {
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-22/doc-inkeyxxw0897779.shtml",
+          "retrieved_at": "2026-12-23T00:51:24.692Z",
+          "timing": "UNVERIFIED",
+          "scored": false
+        }
+      ]
+    },
+    {
+      "symbol": "sz000795",
+      "finding": "9.17，涨停；机构龙虎榜净卖1467万元，深股通净卖1156万元，子公司担保公告目录存在，担保正文未核；不授予正分。",
+      "sources": [
+        {
+          "url": "https://finance.eastmoney.com/a/202612223961309781.html",
+          "retrieved_at": "2026-12-23T00:51:24.692Z",
+          "timing": "UNVERIFIED",
+          "scored": false
+        },
+        {
+          "url": "https://emweb.eastmoney.com/PC_HSF10/NewsBulletin/Index?code=SZ000795&type=web",
+          "retrieved_at": "2026-12-23T00:51:24.692Z",
+          "timing": "UNVERIFIED",
+          "scored": false
+        }
+      ]
+    },
+    {
+      "symbol": "sh603080",
+      "finding": "36.42；风险提示6个交易日累计涨43.39%，股权转让尚未登记完成；不追。",
+      "sources": [
+        {
+          "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12775307&stockid=603080",
+          "retrieved_at": "2026-12-23T00:51:24.692Z",
+          "timing": "UNVERIFIED",
+          "scored": false
+        }
+      ]
+    },
+    {
+      "symbol": "sh603719",
+      "finding": "10.13，休闲食品涨停；轮动与旺季推断，未核实新增公司业绩催化。",
+      "sources": [
+        {
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-22/doc-inkeyxxw0897779.shtml",
+          "retrieved_at": "2026-12-23T00:51:24.692Z",
+          "timing": "UNVERIFIED",
+          "scored": false
+        },
+        {
+          "url": "https://m.21jingji.com/article/20261222/herald/60e7e3a0c6c7d478c09cbb1e95ea3166.html",
+          "retrieved_at": "2026-12-23T00:51:24.692Z",
+          "timing": "UNVERIFIED",
+          "scored": false
+        }
+      ]
+    },
+    {
+      "symbol": "sz002482",
+      "finding": "1.07，前期14日低于面值，昨日回到1元上方中断计数；仍有严重交易和基本面风险，当前原始输入未标ST或停牌，不事后剔除。",
+      "sources": [
+        {
+          "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80151503&gather=1&id=12773954",
+          "retrieved_at": "2026-12-23T00:51:24.692Z",
+          "timing": "UNVERIFIED",
+          "scored": false
+        },
+        {
+          "url": "https://finance.sina.com.cn/roll/2026-12-22/doc-inkezefm7193362.shtml",
+          "retrieved_at": "2026-12-23T00:51:24.692Z",
+          "timing": "UNVERIFIED",
+          "scored": false
+        }
+      ]
+    },
+    {
+      "symbol": "sh603696",
+      "finding": "13.76，食品调味品涨停；板块扩散，未核实新增公司公告正文。",
+      "sources": [
+        {
+          "url": "https://m.21jingji.com/article/20261222/herald/60e7e3a0c6c7d478c09cbb1e95ea3166.html",
+          "retrieved_at": "2026-12-23T00:51:24.692Z",
+          "timing": "UNVERIFIED",
+          "scored": false
+        },
+        {
+          "url": "https://gg.cfi.cn/quote.aspx?client=pc&lm=hg_stock&stockid=93276",
+          "retrieved_at": "2026-12-23T00:51:24.692Z",
+          "timing": "UNVERIFIED",
+          "scored": false
+        }
+      ]
+    },
+    {
+      "symbol": "sh603178",
+      "finding": "16.62，汽车机器人题材涨停；新增订单未核实，注意板块逆市冲高回落。",
+      "sources": [
+        {
+          "url": "https://www.stcn.com/article/detail/4391646.html",
+          "retrieved_at": "2026-12-23T00:51:24.692Z",
+          "timing": "UNVERIFIED",
+          "scored": false
+        }
+      ]
+    },
+    {
+      "symbol": "sz002406",
+      "finding": "7.11，机器人题材涨停；13:30封板，新增订单未核实。",
+      "sources": [
+        {
+          "url": "https://stock.stockstar.com/RB2026122200025576.shtml",
+          "retrieved_at": "2026-12-23T00:51:24.692Z",
+          "timing": "UNVERIFIED",
+          "scored": false
+        },
+        {
+          "url": "https://www.stcn.com/article/detail/4391646.html",
+          "retrieved_at": "2026-12-23T00:51:24.692Z",
+          "timing": "UNVERIFIED",
+          "scored": false
+        }
+      ]
+    },
+    {
+      "symbol": "sz002366",
+      "finding": "5.47，核电概念涨停，核聚变主题非已确认盈利变化；公告正文覆盖不完整。",
+      "sources": [
+        {
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-22/doc-inkeyxxw0897779.shtml",
+          "retrieved_at": "2026-12-23T00:51:24.692Z",
+          "timing": "UNVERIFIED",
+          "scored": false
+        },
+        {
+          "url": "https://finance.eastmoney.com/a/202612223961155084.html",
+          "retrieved_at": "2026-12-23T00:51:24.692Z",
+          "timing": "UNVERIFIED",
+          "scored": false
+        }
+      ]
+    },
+    {
+      "symbol": "sz300320",
+      "finding": "9.67，涨14.03%，日内最高10.06，放量冲高回落风险；公司新公告正文未确认。",
+      "sources": [
+        {
+          "url": "https://www.yyqyx.com/s/300320.SZ",
+          "retrieved_at": "2026-12-23T00:51:24.692Z",
+          "timing": "UNVERIFIED",
+          "scored": false
+        }
+      ]
+    },
+    {
+      "symbol": "sh605179",
+      "finding": "27.00，涨9.98%，近期风险提示；前三季净利润降27.17%、三季度亏损，估值压力。",
+      "sources": [
+        {
+          "url": "https://data.cfi.cn/cfi_lhb_stock.aspx?stockcode=605179",
+          "retrieved_at": "2026-12-23T00:51:24.692Z",
+          "timing": "UNVERIFIED",
+          "scored": false
+        },
+        {
+          "url": "https://stock.stockstar.com/RB2026122200018459.shtml",
+          "retrieved_at": "2026-12-23T00:51:24.692Z",
+          "timing": "UNVERIFIED",
+          "scored": false
+        }
+      ]
+    },
+    {
+      "symbol": "sz002918",
+      "finding": "9.12，涨停且开板；建筑陶瓷及海外投资叙事，投资项目未验证增量盈利。",
+      "sources": [
+        {
+          "url": "https://stock.stockstar.com/RB2026122200025589.shtml",
+          "retrieved_at": "2026-12-23T00:51:24.692Z",
+          "timing": "UNVERIFIED",
+          "scored": false
+        },
+        {
+          "url": "https://basic.10jqka.com.cn/002918/event.html",
+          "retrieved_at": "2026-12-23T00:51:24.692Z",
+          "timing": "UNVERIFIED",
+          "scored": false
+        }
+      ]
+    },
+    {
+      "symbol": "sz301368",
+      "finding": "48.80，涨11.34%，盘中52.60后回落；收盘源交叉对齐，另一个14:57快照非最终。EPS为负，拥挤风险。",
+      "sources": [
+        {
+          "url": "https://tw.stock.yahoo.com/quote/301368.SZ",
+          "retrieved_at": "2026-12-23T00:51:24.692Z",
+          "timing": "UNVERIFIED",
+          "scored": false
+        },
+        {
+          "url": "https://www.zhunshangshi.com/stock/301368/",
+          "retrieved_at": "2026-12-23T00:51:24.692Z",
+          "timing": "UNVERIFIED",
+          "scored": false
+        }
+      ]
+    },
+    {
+      "symbol": "sz003026",
+      "finding": "29.02，涨10.01%，半导体材料个股逆势强，行业整体走弱，订单催化未确认。",
+      "sources": [
+        {
+          "url": "https://cn.investing.com/equities/zhejiang-mtcn-technology-co-ltd-historical-data",
+          "retrieved_at": "2026-12-23T00:51:24.692Z",
+          "timing": "UNVERIFIED",
+          "scored": false
+        },
+        {
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-22/doc-inkeyxxp7222402.shtml",
+          "retrieved_at": "2026-12-23T00:51:24.692Z",
+          "timing": "UNVERIFIED",
+          "scored": false
+        }
+      ]
+    },
+    {
+      "symbol": "sz000908",
+      "finding": "4.94；已披露回购方案，金额5000万至1亿元，非已实现回购或盈利；首发精确分钟未核，不授予事件分。",
+      "sources": [
+        {
+          "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12773511&stockid=000908",
+          "retrieved_at": "2026-12-23T00:51:24.692Z",
+          "timing": "UNVERIFIED",
+          "scored": false
+        }
+      ]
+    },
+    {
+      "symbol": "sz002368",
+      "finding": "17.07；历史异动公告与业绩亏损风险，软件股昨日反转，不确认新订单。",
+      "sources": [
+        {
+          "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12771817&stockid=002368",
+          "retrieved_at": "2026-12-23T00:51:24.692Z",
+          "timing": "UNVERIFIED",
+          "scored": false
+        },
+        {
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-22/doc-inkeyxxp7222402.shtml",
+          "retrieved_at": "2026-12-23T00:51:24.692Z",
+          "timing": "UNVERIFIED",
+          "scored": false
+        }
+      ]
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "食品饮料",
+      "finding": "申万+1.59%，休闲零食强势，资金防御切换；不是普遍盈利反转。",
+      "sources": [
+        {
+          "url": "https://m.21jingji.com/article/20261222/herald/60e7e3a0c6c7d478c09cbb1e95ea3166.html",
+          "retrieved_at": "2026-12-23T00:51:24.692Z",
+          "timing": "UNVERIFIED",
+          "scored": false
+        }
+      ]
+    },
+    {
+      "sector": "银行",
+      "finding": "+1.44%，防御性资金相对集中。",
+      "sources": [
+        {
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-22/doc-inkeyxxp7222402.shtml",
+          "retrieved_at": "2026-12-23T00:51:24.692Z",
+          "timing": "UNVERIFIED",
+          "scored": false
+        }
+      ]
+    },
+    {
+      "sector": "煤炭",
+      "finding": "+0.92%，高股息与能源风险溢价；不把煤炭等同原油。",
+      "sources": [
+        {
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-22/doc-inkeyxxp7222402.shtml",
+          "retrieved_at": "2026-12-23T00:51:24.692Z",
+          "timing": "UNVERIFIED",
+          "scored": false
+        }
+      ]
+    },
+    {
+      "sector": "通信",
+      "finding": "-6.35%，光模块等高位成长急挫。",
+      "sources": [
+        {
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-22/doc-inkeyxxp7222402.shtml",
+          "retrieved_at": "2026-12-23T00:51:24.692Z",
+          "timing": "UNVERIFIED",
+          "scored": false
+        }
+      ]
+    },
+    {
+      "sector": "电子",
+      "finding": "-4.22%，芯片出口限制与风险偏好回落。",
+      "sources": [
+        {
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-22/doc-inkeyxxp7222402.shtml",
+          "retrieved_at": "2026-12-23T00:51:24.692Z",
+          "timing": "UNVERIFIED",
+          "scored": false
+        }
+      ]
+    },
+    {
+      "sector": "综合",
+      "finding": "-2.17%，市场宽度恶化。",
+      "sources": [
+        {
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-22/doc-inkeyxxp7222402.shtml",
+          "retrieved_at": "2026-12-23T00:51:24.692Z",
+          "timing": "UNVERIFIED",
+          "scored": false
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "symbol": "sh603712",
+      "hypothesis": "军工通信强动量延续，来自原V9排名",
+      "risk": "异动公告无新未披露重大信息、亏损与高换手",
+      "confirmation": "开盘不追涨，回踩13.82附近承接并且军工宽度扩张后观察",
+      "invalidation": "放量跌破前收且反抽失败",
+      "action": "WAIT"
+    },
+    {
+      "symbol": "sz000573",
+      "hypothesis": "机器人局部题材扩散",
+      "risk": "四连板，关联业务收入占比低",
+      "confirmation": "承接验证且公司订单实证；不追高",
+      "invalidation": "开板放量回落、题材退潮",
+      "action": "NO_TRADE"
+    },
+    {
+      "symbol": "sz000796",
+      "hypothesis": "旅游消费相对强势",
+      "risk": "三连板，前三季亏损",
+      "confirmation": "不高开追入，回踩并见旅游同业承接",
+      "invalidation": "跌破前收且板块走弱",
+      "action": "WAIT"
+    },
+    {
+      "symbol": "sh603777",
+      "hypothesis": "食品防御轮动延续",
+      "risk": "前3季度大幅亏损，两连板",
+      "confirmation": "观察食品行业广度与承接",
+      "invalidation": "前收失守且消费轮动消退",
+      "action": "WAIT"
+    },
+    {
+      "symbol": "sh603069",
+      "hypothesis": "海南旅游题材资金延续",
+      "risk": "重组重大障碍、亏损",
+      "confirmation": "等待经营与重组实证及回踩",
+      "invalidation": "重组预期落空或放量破位",
+      "action": "NO_TRADE"
+    }
+  ]
+}
