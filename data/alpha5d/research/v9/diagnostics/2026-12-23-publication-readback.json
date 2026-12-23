@@ -1,0 +1,69 @@
+{
+  "status": "FORMAL_RESEARCH_READBACK_VERIFIED",
+  "forecast_date": "2026-12-23",
+  "publication_commit": "00dfb47f3031d5968b8fb224ac729910ec4360c2",
+  "publication_committed_at": "2026-12-23T00:52:49Z",
+  "checked_at": "2026-12-23T08:53:00.558744+08:00",
+  "freeze_verified_at": "2026-12-23T08:52:49.843240+08:00",
+  "files_sha256": {
+    "data/alpha5d/cohorts/2026-12-23.json": "7ca9f1a86fcff3b1319084de79ee42055c024af0472ce03a93f1f60c7cbab17b",
+    "data/alpha5d/publications/2026-12-23-0850-evidence.json": "8daa0864868cd1e2dbcd934f120e6a0b389b046a36e51fab91b6d6d028144cac"
+  },
+  "input_sha256": "bca0b516026e9a68b4dd68a2c73e096fe38973f7b430d55978f8bc8feb86da78",
+  "model_sha256": "caf192fbf0439ed54dcdaa20fb61cdfb59207308752fa8da2b4c229feba32d1f",
+  "top5": [
+    {
+      "rank": 1,
+      "symbol": "sh603712",
+      "name": "七一二",
+      "sector": "国防军工",
+      "reference_raw_close": 13.82,
+      "v8_score": 88.53586557,
+      "v8_rank": 1,
+      "score": 1.3783140852942608
+    },
+    {
+      "rank": 2,
+      "symbol": "sz000573",
+      "name": "粤宏远Ａ",
+      "sector": "房地产",
+      "reference_raw_close": 6.14,
+      "v8_score": 71.87531771,
+      "v8_rank": 204,
+      "score": 1.3297150647170075
+    },
+    {
+      "rank": 3,
+      "symbol": "sz000796",
+      "name": "凯撒旅业",
+      "sector": "社会服务",
+      "reference_raw_close": 4.09,
+      "v8_score": 76.60519627,
+      "v8_rank": 98,
+      "score": 1.184218114043914
+    },
+    {
+      "rank": 4,
+      "symbol": "sh603777",
+      "name": "来伊份",
+      "sector": "食品饮料",
+      "reference_raw_close": 14.51,
+      "v8_score": 78.91894945,
+      "v8_rank": 58,
+      "score": 1.121585819450517
+    },
+    {
+      "rank": 5,
+      "symbol": "sh603069",
+      "name": "海汽集团",
+      "sector": "交通运输",
+      "reference_raw_close": 13.37,
+      "v8_score": 82.51016662,
+      "v8_rank": 16,
+      "score": 1.0570887833709686
+    }
+  ],
+  "delivery_at": null,
+  "experimental": true,
+  "is_0850_live_prediction": true
+}
