@@ -1,0 +1,108 @@
+name: V9 Dec23 isolated create-only publication and confirm
+on:
+  push:
+    branches: [research/v9-readback-transfer-20261223]
+    paths: ['research/alpha5d_v9/runner_v3/20261223-evidence-review.json']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  publication:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: review_branch
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          path: main
+      - uses: actions/checkout@v4
+        with:
+          ref: a4ce6596fbebe1f532248f74c293157fab17eaa0
+          path: original
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 7b810e509d1fc67b81b1ddf720a25ee2bb1c64f7
+          path: producer
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Freeze actual reviewed public research, commit pair atomically and confirm independently
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          root="$PWD"
+          d=2026-12-23
+          pre="$root/review_branch/research/alpha5d_v9/runner_v3/20261223-prefreeze.json"
+          review="$root/review_branch/research/alpha5d_v9/runner_v3/20261223-evidence-review.json"
+          cand=data/alpha5d/research/v9/candidates/$d/17562540800
+          proof=data/alpha5d/research/v9/verified/$d
+          cp1=data/alpha5d/cohorts/$d.json
+          cp2=data/alpha5d/publications/$d-0850-evidence.json
+          diag=data/alpha5d/research/v9/diagnostics/$d-publication-readback.json
+          git -C main config user.name 'github-actions[bot]'
+          git -C main config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git -C main fetch origin main
+          git -C main reset --hard FETCH_HEAD
+          test ! -e "main/$cp1" && test ! -e "main/$cp2" && test ! -e "main/$diag"
+          test "$(ls "main/$proof" | paste -sd, -)" = "17562540800.json"
+          python - <<'PY'
+          import json
+          p=json.load(open('main/data/alpha5d/pipeline_status.json'))
+          assert p['forecast_date']=='2026-12-23' and p['run_id']=='20261222T231733' and p['status']=='COMPLETE'
+          PY
+          diff -qr "original/$cand" "main/$cand"
+          gh api repos/${{ github.repository }}/actions/artifacts/17562540800/zip > source.zip
+          echo 'ffda20baff9e0e68a6a1e5be49dcca05c393662977726f3df6fa3ee0bc4faafa  source.zip' | sha256sum -c -
+          dir="$root/main/research/alpha5d_v9/runner_v3"
+          python -m pip install -q -r "$dir/requirements.txt"
+          args=(--forecast-date "$d" --producer "$root/producer/data/alpha5d/runs/20261222T231733" --artifact "$root/source.zip" --artifact-id 17562540800 --workflow-run-id 51093145983 --artifact-sha256 ffda20baff9e0e68a6a1e5be49dcca05c393662977726f3df6fa3ee0bc4faafa --source-commit 7b810e509d1fc67b81b1ddf720a25ee2bb1c64f7 --candidate "$root/original/$cand" --remote "$root/main/$cand" --archive-commit a4ce6596fbebe1f532248f74c293157fab17eaa0 --archive-committed-at 2026-12-22T15:21:25Z --out "$root/stage" --started-at 2026-12-23T08:33:53+08:00 --prefreeze "$pre" --review "$review")
+          python "$dir/v9_freeze.py" freeze "${args[@]}"
+          cp "stage/$cp1" "main/$cp1"
+          cp "stage/$cp2" "main/$cp2"
+          git -C main add -- "$cp1" "$cp2"
+          git -C main commit -m "Freeze Dec 23 V9 experimental public research after actual cutoff review"
+          commit="$(git -C main rev-parse HEAD)"
+          git -C main push origin HEAD:main
+          git -C main fetch origin main
+          git -C main merge-base --is-ancestor "$commit" FETCH_HEAD
+          mkdir -p "published/$(dirname "$cp1")" "published/$(dirname "$cp2")"
+          git -C main show "$commit:$cp1" > "published/$cp1"
+          git -C main show "$commit:$cp2" > "published/$cp2"
+          committed="$(git -C main show -s --format=%cI "$commit")"
+          python "$dir/v9_freeze.py" confirm "${args[@]}" --published "$root/published" --publication-commit "$commit" --publication-committed-at "$committed"
+          git -C main fetch origin main
+          git -C main reset --hard FETCH_HEAD
+          test ! -e "main/$diag"
+          cmp "main/$cp1" "stage/$cp1"
+          cmp "main/$cp2" "stage/$cp2"
+          mkdir -p "main/$(dirname "$diag")"
+          cp stage/publication_readback.json "main/$diag"
+          python - "$commit" <<'PY'
+          import json,sys,pathlib,shutil
+          m=pathlib.Path('main'); day='2026-12-23'; p='data/alpha5d/publications/'+day+'-0850-evidence.json'
+          pub=json.loads((m/p).read_text())
+          a=m/'data/alpha5d/publication_latest.json'; b=m/'data/alpha5d/research/v9/latest.json'
+          assert all(json.loads(x.read_text())['forecast_date'] < day for x in (a,b))
+          shutil.copyfile(m/p,a)
+          pointer=dict(forecast_date=day,model_sha256=pub['model_sha256'],input_sha256=pub['input_sha256'],publication=p,cohort=pub['cohort_path'],archive_dir='data/alpha5d/research/v9/candidates/'+day+'/17562540800',archive_commit=pub['archive_commit'],readback='data/alpha5d/research/v9/diagnostics/'+day+'-publication-readback.json',publication_commit=sys.argv[1],is_0850_live_prediction=True,formal_top5_allowed=True,run_kind='scheduled_research',experimental=True)
+          b.write_text(json.dumps(pointer,ensure_ascii=False,indent=2)+'\n')
+          PY
+          git -C main add -- "$diag" data/alpha5d/publication_latest.json data/alpha5d/research/v9/latest.json
+          git -C main commit -m "Confirm Dec 23 publication by independent readback; advance verified pointers"
+          git -C main push origin HEAD:main
+          ptr="$(git -C main rev-parse HEAD)"
+          git -C main fetch origin main
+          git -C main merge-base --is-ancestor "$ptr" FETCH_HEAD
+          for f in "$diag" data/alpha5d/publication_latest.json data/alpha5d/research/v9/latest.json; do
+            git -C main show "FETCH_HEAD:$f" | cmp - "main/$f"
+          done
+          echo "PUBLICATION_COMMIT=$commit POINTER_COMMIT=$ptr"
+          cat stage/publication_readback.json
