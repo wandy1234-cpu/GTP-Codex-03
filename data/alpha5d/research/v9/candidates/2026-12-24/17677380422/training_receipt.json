@@ -1,0 +1,296 @@
+{
+  "version": "V9.0-poc-1",
+  "runner_version": "V9-quickrefit-20261215",
+  "forecast_date": "2026-12-24",
+  "previous_session": "2026-12-23",
+  "sessions": [
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30"
+  ],
+  "created_at": "2026-12-23T23:14:28.513537+08:00",
+  "run_kind": "advance_candidate",
+  "is_0850_live_prediction": false,
+  "formal_top5_allowed": false,
+  "prediction_timing_status": "PRE_CUTOFF_CANDIDATE_PENDING_PUBLICATION",
+  "input_cutoff": "2026-12-24T08:50:00+08:00",
+  "input_generated_at": "2026-12-23T23:11:28.038493+08:00",
+  "input_sha256": "d945e52473dc4a62fd07981451ef15a4f25056df0780650efff679ee52500bf8",
+  "score_semantics": "Uncalibrated LambdaRank ranking score",
+  "validation_status": "EXPERIMENTAL_NOT_VALIDATED",
+  "label_basis": "Same subsequent adjusted-close vintage, certified total return incomplete",
+  "model_sha256": "88e1aa3bef1ff6d9fe3125cbd5135525ca4c47ec2cebea0c02129aaa0c1fddca",
+  "features_sha256": "c2425b073127b8ac5496473b330509a0958de1788ba9feb99ddc79f0bff8eb7a",
+  "parameters_sha256": "d9480deaaf29055e32147bf72a6d304dfd72a60c6dd41cc98c67ac953c00f643",
+  "source_sha256": "e2f52d78cd97826d1d39fad4895d4985e24efc54b5e6b5785f45ba617e52c504",
+  "preparer_sha256": "705511499bc15cd7222c325a851d265f392e3005ffcfab639bc1514dac3cfcc5",
+  "retrained": true,
+  "status": "TRAINED_AND_RELOAD_VERIFIED",
+  "started_at": "2026-12-23T23:14:10.269404+08:00",
+  "completed_at": "2026-12-23T23:14:28.543312+08:00",
+  "inference_rows": 3529,
+  "all_eligible_ranked": true,
+  "manifest_sha256": "bcd0e0a6e1adbaf5f4c3b993a3f195ee2964291ca2c544e2dcfc4dd9addca30e",
+  "inference_features_sha256": "c238ea646758773fce43d368b3a78b48fdf66f5dcec6c24b99ee1f2514fbc643",
+  "training_rows_sha256": "a9868a47c341a451b7045e8ae8bb005369a5bde60c6fcfdff52f5400d6fe579e",
+  "full_ranking_sha256": "143de2b3aa24b179ee0154cc60a947cdbe2ff02ae2e426e5f14f342e2d303ea9",
+  "reload_verification": {
+    "rows": 3529,
+    "scores_exactly_equal": true,
+    "order_exactly_equal": true,
+    "max_abs_score_difference": 0.0
+  },
+  "python_version": "3.12.16",
+  "dependencies": {
+    "lightgbm": "4.6.0",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0"
+  },
+  "top5": [
+    {
+      "rank": 1,
+      "symbol": "sz000795",
+      "name": "英洛华",
+      "sector": "有色金属",
+      "reference_raw_close": 10.09,
+      "v8_score": 80.29365079,
+      "v8_rank": 20,
+      "score": 1.2735010398511255
+    },
+    {
+      "rank": 2,
+      "symbol": "sh603696",
+      "name": "安记食品",
+      "sector": "食品饮料",
+      "reference_raw_close": 15.14,
+      "v8_score": 83.81689342,
+      "v8_rank": 6,
+      "score": 0.8534092513073634
+    },
+    {
+      "rank": 3,
+      "symbol": "sz000573",
+      "name": "粤宏远Ａ",
+      "sector": "房地产",
+      "reference_raw_close": 6.75,
+      "v8_score": 75.9393424,
+      "v8_rank": 67,
+      "score": 0.8189098337486764
+    },
+    {
+      "rank": 4,
+      "symbol": "sh603335",
+      "name": "迪生力",
+      "sector": "汽车",
+      "reference_raw_close": 5.92,
+      "v8_score": 85.33673469,
+      "v8_rank": 4,
+      "score": 0.739220465222869
+    },
+    {
+      "rank": 5,
+      "symbol": "sh605108",
+      "name": "同庆楼",
+      "sector": "社会服务",
+      "reference_raw_close": 13.5,
+      "v8_score": 82.60062358,
+      "v8_rank": 10,
+      "score": 0.7264570509606572
+    }
+  ],
+  "publication_status": "NOT_PUBLISHED",
+  "formal_total_return_status": "INCOMPLETE",
+  "new_train_rows": 3623,
+  "new_train_dates": [
+    "2026-12-17"
+  ],
+  "training_status": "TRAINED_AND_RELOAD_VERIFIED",
+  "train_dates": [
+    "2026-11-10",
+    "2026-11-13",
+    "2026-11-16",
+    "2026-11-17",
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-20",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-27",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-04",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-11",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17"
+  ],
+  "train_rows": 81514,
+  "train_date_count": 22,
+  "train_group_sizes": [
+    3857,
+    3806,
+    3795,
+    3777,
+    3771,
+    3756,
+    3747,
+    3734,
+    3729,
+    3695,
+    3696,
+    3699,
+    3695,
+    3644,
+    3646,
+    3652,
+    3656,
+    3638,
+    3635,
+    3638,
+    3625,
+    3623
+  ],
+  "train_latest_d5": "2026-12-23",
+  "train_latest_label_observed_at": "2026-12-23T23:11:28.038493+08:00",
+  "missing_training_labels_by_date": {
+    "2026-11-10": [
+      "sh600185",
+      "sz000635"
+    ],
+    "2026-11-13": [
+      "sh600567"
+    ],
+    "2026-11-16": [
+      "sh600567",
+      "sh603580",
+      "sz000892"
+    ],
+    "2026-11-17": [
+      "sh600567",
+      "sh603580",
+      "sz000892"
+    ],
+    "2026-11-18": [
+      "sh600567",
+      "sz000892",
+      "sz300670"
+    ],
+    "2026-11-19": [
+      "sz000892",
+      "sz300670"
+    ],
+    "2026-11-20": [
+      "sz000892",
+      "sz300670"
+    ],
+    "2026-11-24": [
+      "sh603030",
+      "sh688059",
+      "sz300663",
+      "sz300670"
+    ],
+    "2026-11-25": [
+      "sh603030",
+      "sh688059",
+      "sz300663"
+    ],
+    "2026-11-27": [
+      "sh603030",
+      "sh688059",
+      "sz300663"
+    ],
+    "2026-11-30": [
+      "sh688059",
+      "sz300663"
+    ],
+    "2026-12-01": [
+      "sh603778"
+    ],
+    "2026-12-02": [
+      "sh603778"
+    ],
+    "2026-12-04": [
+      "sh603778",
+      "sz301611"
+    ],
+    "2026-12-07": [
+      "sh603778",
+      "sh688130",
+      "sz301611"
+    ],
+    "2026-12-08": [
+      "sh688130",
+      "sz301611"
+    ],
+    "2026-12-09": [
+      "sh603183",
+      "sh688130",
+      "sh688311",
+      "sz301611"
+    ],
+    "2026-12-11": [
+      "sh603159",
+      "sh688130",
+      "sh688311",
+      "sz301073"
+    ],
+    "2026-12-14": [
+      "sh603159",
+      "sh688311",
+      "sz301073"
+    ],
+    "2026-12-15": [
+      "sh603360",
+      "sh688311",
+      "sz301073"
+    ],
+    "2026-12-16": [
+      "sh603360",
+      "sz000656",
+      "sz301073"
+    ],
+    "2026-12-17": [
+      "sh603360",
+      "sz000656"
+    ]
+  },
+  "missing_training_labels_total": 56,
+  "feature_importance_gain": {
+    "r1": 1141.8352930545807,
+    "r3": 40.704310432076454,
+    "r5": 16.677124172449112,
+    "r20": 14.20210388302803,
+    "r60": 261.41036493703723,
+    "accel": 37.703294694423676,
+    "ma10_dist": 55.69811652600765,
+    "ma20_slope": 133.3525067716837,
+    "breakout20": 130.52342501282692,
+    "drawdown20": 16.519993722438812,
+    "prior_drawdown": 6.030644968152046,
+    "vol_contraction": 10.38939893245697,
+    "rv20": 139.08594135940075,
+    "range_contraction": 31.687143426388502,
+    "close_pos": 7.187161087989807,
+    "upper_wick": 135.40202586352825,
+    "vol_surge": 34.4020806318149,
+    "amt_ratio": 9.115581035614014,
+    "log_amt20": 45.850835867226124,
+    "up_amount_share": 3.7647350430488586,
+    "sector_r5": 23.975802034139633,
+    "sector_accel": 17.883291020989418,
+    "sector_breadth": 22.52880666963756,
+    "market_breadth": 0.0,
+    "market_median": 0.0,
+    "ignition": 0.5521700084209442,
+    "reversal": 0.4188460111618042,
+    "second_wave": 2.888887941837311
+  }
+}
