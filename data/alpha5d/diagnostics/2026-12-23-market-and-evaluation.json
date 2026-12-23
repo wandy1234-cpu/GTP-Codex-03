@@ -1,0 +1,230 @@
+{
+  "forecast_date": "2026-12-23",
+  "recorded_at": "2026-12-23T00:54:41.553Z",
+  "cutoff": "2026-12-23T08:50:00+08:00",
+  "previous_session": "2026-12-22",
+  "publication_commit": "00dfb47f3031d5968b8fb224ac729910ec4360c2",
+  "source_selection": {
+    "verified_directory": "data/alpha5d/research/v9/verified/2026-12-23",
+    "selected": "17562540800.json",
+    "checked_after_cutoff": "2026-12-23T00:51:24.692Z",
+    "input_sha256": "bca0b516026e9a68b4dd68a2c73e096fe38973f7b430d55978f8bc8feb86da78",
+    "source_commit": "7b810e509d1fc67b81b1ddf720a25ee2bb1c64f7",
+    "artifact_id": 17562540800,
+    "artifact_sha256": "ffda20baff9e0e68a6a1e5be49dcca05c393662977726f3df6fa3ee0bc4faafa",
+    "archive_commit": "a4ce6596fbebe1f532248f74c293157fab17eaa0",
+    "original_and_independent_bytes_verified": 35,
+    "local_prefreeze_at": "2026-12-23T08:38:12.545184+08:00",
+    "archive_transfer": {
+      "first_run": 51209789490,
+      "first_failure": "isolated workflow referenced absent runner_v2 directory; runner_v3 self-contained",
+      "fixed_run": 51209926940,
+      "artifact": 17612465141,
+      "sha256": "5b265b4850d8c0d842247ea07c784ffa17a3fb4e949aa15f33c064545fb8dde6"
+    },
+    "freeze_confirm_run": 51212479732
+  },
+  "market": {
+    "raw_scope": "沪深原始5222只，未作Heat专用严格过滤",
+    "up": 1047,
+    "down": 4078,
+    "flat": 97,
+    "median_pct": -1.431,
+    "amount_cny": 1433484513854,
+    "up_ge5": 99,
+    "down_le_minus5": 456,
+    "source": "original evidence ZIP market/2026-12-22.json and raw sh_a/sz_a",
+    "indices": [
+      [
+        "SSE",
+        3603.06,
+        -0.59
+      ],
+      [
+        "SZSE",
+        10621.37,
+        -1.95
+      ],
+      [
+        "CSI300",
+        3956.55,
+        -0.77
+      ],
+      [
+        "ChiNext",
+        2284.84,
+        -3.4
+      ],
+      [
+        "STAR50",
+        1280.35,
+        -3.73
+      ],
+      [
+        "CSI500",
+        6485.18,
+        -1.32
+      ],
+      [
+        "CSI1000",
+        6132.67,
+        -2.02
+      ]
+    ],
+    "industry_classification": "Shenwan first-level Wind via Bosera (external independent, not Eastmoney input taxonomy)",
+    "industry_top3": [
+      [
+        "食品饮料",
+        1.59
+      ],
+      [
+        "银行",
+        1.44
+      ],
+      [
+        "煤炭",
+        0.92
+      ]
+    ],
+    "industry_bottom3": [
+      [
+        "通信",
+        -6.35
+      ],
+      [
+        "电子",
+        -4.22
+      ],
+      [
+        "综合",
+        -2.17
+      ]
+    ],
+    "score": {
+      "components": [
+        28,
+        18,
+        23,
+        30,
+        28
+      ],
+      "weights": [
+        0.2,
+        0.25,
+        0.2,
+        0.25,
+        0.1
+      ],
+      "weighted_sum": 25,
+      "score": 25,
+      "light": "RED",
+      "regime": "Risk-Off Liquidation",
+      "risk_reference": "30% research reference not personal target",
+      "confidence": "MEDIUM",
+      "basis": [
+        "放量下行，成长指数跌超3%",
+        "原始股票仅20.05%上涨",
+        "中位数负1.431%，跌幅≥5%的数量456",
+        "消费银行煤炭防御，科技剧烈回撤，机器人局部活跃",
+        "美股科技下跌，油价上涨，利率高位"
+      ],
+      "status": "POST_CUTOFF_RECORDED_PREOPEN_ASSESSMENT",
+      "not_probability": true
+    },
+    "heat": {
+      "version": "Heat-v0.1",
+      "H_prev": "UNVERIFIED",
+      "H_forecast": "UNVERIFIED",
+      "reason": "strict ST/IPO 20-day membership and comparable daily turnover median not fully verified",
+      "raw_B_proxy": 20.978552278820377,
+      "raw_F_proxy": 18.956521739130434
+    }
+  },
+  "evaluations": {
+    "date": "2026-12-16",
+    "D5": "2026-12-22",
+    "scope": "same subsequent adjusted close price proxy; current archived training label group 3625/3628, not independently certified total return",
+    "covered": 3625,
+    "expected": 3628,
+    "missing": 3,
+    "universe_mean_pct": -0.5894121794906857,
+    "V9": {
+      "mean_pct": -1.760666983876432,
+      "median_pct": 4.10557184750732,
+      "observed_top5_capture": 0,
+      "observed_top20_capture": 0,
+      "observed_top5percent_count": 1,
+      "rows": [
+        [
+          "sh600376",
+          12.8472,
+          105
+        ],
+        [
+          "sh600171",
+          -1.48786,
+          1964
+        ],
+        [
+          "sz002031",
+          5.09804,
+          396
+        ],
+        [
+          "sz000572",
+          4.10557,
+          488
+        ],
+        [
+          "sz000890",
+          -29.3663,
+          3619
+        ]
+      ]
+    },
+    "V8": {
+      "mean_pct": 4.556969972784537,
+      "median_pct": 1.47954743255003,
+      "observed_top5_capture": 0,
+      "observed_top20_capture": 1,
+      "observed_top5percent_count": 1
+    },
+    "momentum20": {
+      "mean_pct": 7.743474357951782,
+      "median_pct": 3.93890675241157,
+      "observed_top5_capture": 1,
+      "observed_top20_capture": 1,
+      "observed_top5percent_count": 2
+    },
+    "status": "INCOMPLETE formal total return/capture and actual execution",
+    "recent_stage": {
+      "date": "2026-12-22",
+      "D1_mean_pct": 4.3413,
+      "D1_median_pct": 9.9462,
+      "D1_prices_proxy": true,
+      "Dec21_D2_mean_pct": 4.667,
+      "Dec21_D2_median_pct": -3.341
+    }
+  },
+  "iteration": {
+    "status": "PROPOSED_ONLY",
+    "finding": "V9 repeated strong prior-day limit-up concentration; D5 underperformed V8 and momentum20 and had substantial downside tail. Model not promoted.",
+    "test": "register and independently evaluate downside/price-distance conditional and industry-relative hypotheses; do not tune on this already observed group; preserve current parameters."
+  },
+  "source_urls": [
+    "https://www.csindex.com.cn/sseportal/csiportal/hy_syl/syl.jsp",
+    "https://finance.sina.com.cn/jjxw/2026-12-22/doc-inkeyxxp7222402.shtml",
+    "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-22/",
+    "https://investors.gilead.com/news/news-details/2026/FDA-Approves-ZENDDMYA-anitocabtagene-autoleucel-or-anito-cel-a-Single-Infusion-CAR-T-Cell-Therapy-for-Relapsed-or-Refractory-Multiple-Myeloma/default.aspx",
+    "https://www.news.sanofi.us/2026-12-22-Sanofis-CABLIVI-R-approved-in-the-US-for-aTTP-iTTP-with-or-without-plasma-exchange-in-adults",
+    "https://www.stcn.com/article/detail/4391646.html",
+    "https://m.21jingji.com/article/20261222/herald/60e7e3a0c6c7d478c09cbb1e95ea3166.html"
+  ],
+  "limitations": [
+    "No complete announcement text or exact first public timestamp for all 20; no event points awarded",
+    "No full medical subfield exhaustive verification",
+    "Formal total returns and execution fills unverified",
+    "No private holdings written"
+  ],
+  "private_holdings_in_public": false
+}
