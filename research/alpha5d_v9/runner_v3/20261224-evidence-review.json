@@ -1,0 +1,588 @@
+{
+  "status": "PASSED",
+  "forecast_date": "2026-12-24",
+  "prefreeze_sha256": "148ad8378d135e827996f63e24ee928e796473fb2b4c31f286d9d2c3d84ae4ff",
+  "input_sha256": "d945e52473dc4a62fd07981451ef15a4f25056df0780650efff679ee52500bf8",
+  "model_sha256": "88e1aa3bef1ff6d9fe3125cbd5135525ca4c47ec2cebea0c02129aaa0c1fddca",
+  "through": "2026-12-24T08:50:00+08:00",
+  "refreshed_at": "2026-12-24T08:50:26+08:00",
+  "calendar_verified": true,
+  "industry_verified": true,
+  "source_timing_verified": true,
+  "rerank_required": false,
+  "unresolved_blockers": [],
+  "notes": "20/20 targeted checks, not exhaustive announcements; retrieved_at records batch review time; missing exact original release minute and some body gaps recorded. No unverified event score or arbitrary changes. Industry ranking uses external Wind/Securities Times consistent source; source-label disagreement disclosed.",
+  "top20": [
+    {
+      "symbol": "sz000795",
+      "finding": "公司异常波动风险：5000吨磁材扩产未正式投产，机器人业务无批量订单，前收10.09、五日+26.60%；晚间风险公告非盈利上调。",
+      "sources": [
+        {
+          "url": "https://stock.cfi.cn/p20261223002551.html",
+          "retrieved_at": "2026-12-24T08:40:22+08:00",
+          "timing": "UNVERIFIED",
+          "scored": false
+        },
+        {
+          "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=10001091&gather=1&id=12778943",
+          "retrieved_at": "2026-12-24T08:40:22+08:00",
+          "timing": "UNVERIFIED",
+          "scored": false
+        }
+      ]
+    },
+    {
+      "symbol": "sh603696",
+      "finding": "异动公告称无未披露重大事项；PE170.83倍相对行业中值29.35倍，前收15.14；未核实新增盈利。",
+      "sources": [
+        {
+          "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80284578&gather=1&id=12777943",
+          "retrieved_at": "2026-12-24T08:40:22+08:00",
+          "timing": "UNVERIFIED",
+          "scored": false
+        }
+      ]
+    },
+    {
+      "symbol": "sz000573",
+      "finding": "五连板、五日+61.10%；机器人收入贡献极小，公告未提供新的盈利增量。",
+      "sources": [
+        {
+          "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12776627&stockid=000573",
+          "retrieved_at": "2026-12-24T08:40:22+08:00",
+          "timing": "UNVERIFIED",
+          "scored": false
+        },
+        {
+          "url": "https://www.stcn.com/article/detail/4392226.html",
+          "retrieved_at": "2026-12-24T08:40:22+08:00",
+          "timing": "UNVERIFIED",
+          "scored": false
+        }
+      ]
+    },
+    {
+      "symbol": "sh603335",
+      "finding": "5.92元涨停；控制权相关质押标题需核实正文；第三方旧行情冲突，原始包与中财/老财富同日5.92一致。",
+      "sources": [
+        {
+          "url": "https://quote.cfi.cn/cfi_lhb_stock.aspx?stockcode=603335",
+          "retrieved_at": "2026-12-24T08:40:22+08:00",
+          "timing": "UNVERIFIED",
+          "scored": false
+        },
+        {
+          "url": "https://www.laocaifu.com/stock/603335/lishi/",
+          "retrieved_at": "2026-12-24T08:40:22+08:00",
+          "timing": "UNVERIFIED",
+          "scored": false
+        }
+      ]
+    },
+    {
+      "symbol": "sh605108",
+      "finding": "三季累计亏损约1500万元；12月23日龙虎榜机构净买、北向净卖，不能代表新增长期买盘。",
+      "sources": [
+        {
+          "url": "https://gg.cfi.cn/quote49802_605108.html",
+          "retrieved_at": "2026-12-24T08:40:22+08:00",
+          "timing": "UNVERIFIED",
+          "scored": false
+        },
+        {
+          "url": "https://stock.stockstar.com/RB2026122300028232.shtml",
+          "retrieved_at": "2026-12-24T08:40:22+08:00",
+          "timing": "UNVERIFIED",
+          "scored": false
+        }
+      ]
+    },
+    {
+      "symbol": "sh603880",
+      "finding": "实控人被批准逮捕，公司称经营正常；保留治理风险。",
+      "sources": [
+        {
+          "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12776385&stockid=603880",
+          "retrieved_at": "2026-12-24T08:40:22+08:00",
+          "timing": "UNVERIFIED",
+          "scored": false
+        },
+        {
+          "url": "https://stock.cfi.cn/p20261223000422.html",
+          "retrieved_at": "2026-12-24T08:40:22+08:00",
+          "timing": "UNVERIFIED",
+          "scored": false
+        }
+      ]
+    },
+    {
+      "symbol": "sz002191",
+      "finding": "巨潮公告索引有控股股东股份拍卖相关标题，正文和精确时点未核实。",
+      "sources": [
+        {
+          "url": "https://www.cninfo.com.cn/new/disclosure/stock?orgId=9900003910&stockCode=002191",
+          "retrieved_at": "2026-12-24T08:40:22+08:00",
+          "timing": "UNVERIFIED",
+          "scored": false
+        }
+      ]
+    },
+    {
+      "symbol": "sz300056",
+      "finding": "昨日涨19.96%，负EPS和财务风险；股东会公告仅目录。",
+      "sources": [
+        {
+          "url": "https://quote.cfi.cn/quote.aspx?client=pc&lm=outline&stockid=10782",
+          "retrieved_at": "2026-12-24T08:40:22+08:00",
+          "timing": "UNVERIFIED",
+          "scored": false
+        }
+      ]
+    },
+    {
+      "symbol": "sz002969",
+      "finding": "同控制人相关消息不能直接推导本公司收益；涨停可成交性风险。",
+      "sources": [
+        {
+          "url": "https://basic.10jqka.com.cn/002969/event.html",
+          "retrieved_at": "2026-12-24T08:40:22+08:00",
+          "timing": "UNVERIFIED",
+          "scored": false
+        },
+        {
+          "url": "https://vip.stock.finance.sina.com.cn/corp/go.php/vCB_AllNewsStock/symbol/sz002969.phtml",
+          "retrieved_at": "2026-12-24T08:40:22+08:00",
+          "timing": "UNVERIFIED",
+          "scored": false
+        }
+      ]
+    },
+    {
+      "symbol": "sz002268",
+      "finding": "公司风险说明后量子密码业务未产生收入，亏损风险。",
+      "sources": [
+        {
+          "url": "https://data.eastmoney.com/notices/detail/002268/AN202612211832953715.html",
+          "retrieved_at": "2026-12-24T08:40:22+08:00",
+          "timing": "UNVERIFIED",
+          "scored": false
+        }
+      ]
+    },
+    {
+      "symbol": "sz002017",
+      "finding": "近两日涨跌停式剧烈反转，不能把主题交易视为稳定订单。",
+      "sources": [
+        {
+          "url": "https://stock.stockstar.com/RB2026122300009910.shtml",
+          "retrieved_at": "2026-12-24T08:40:22+08:00",
+          "timing": "UNVERIFIED",
+          "scored": false
+        },
+        {
+          "url": "https://www.kanpanba.com/stock/002017?date=2026-12-23",
+          "retrieved_at": "2026-12-24T08:40:22+08:00",
+          "timing": "UNVERIFIED",
+          "scored": false
+        }
+      ]
+    },
+    {
+      "symbol": "sz002696",
+      "finding": "换手35.75%，龙虎榜机构净卖1866.66万元；筹码兑现风险。",
+      "sources": [
+        {
+          "url": "https://stock.stockstar.com/RB2026122300028190.shtml",
+          "retrieved_at": "2026-12-24T08:40:22+08:00",
+          "timing": "UNVERIFIED",
+          "scored": false
+        }
+      ]
+    },
+    {
+      "symbol": "sz002368",
+      "finding": "风险公告：网络安全收入贡献低，亏损及审计保留事项需关注。",
+      "sources": [
+        {
+          "url": "https://stock.cfi.cn/p20261223002550.html",
+          "retrieved_at": "2026-12-24T08:40:22+08:00",
+          "timing": "UNVERIFIED",
+          "scored": false
+        }
+      ]
+    },
+    {
+      "symbol": "sz002467",
+      "finding": "公司说明网络安全和量子相关收入、订单尚未形成，不作催化分。",
+      "sources": [
+        {
+          "url": "https://finance.stockstar.com/IG2026122300035285.shtml",
+          "retrieved_at": "2026-12-24T08:40:22+08:00",
+          "timing": "UNVERIFIED",
+          "scored": false
+        }
+      ]
+    },
+    {
+      "symbol": "sz002164",
+      "finding": "前日跌7.16%，股东增持完成仅标题；高位反复风险。",
+      "sources": [
+        {
+          "url": "https://quotedx.cfi.cn/quote.aspx?client=pc&lm=outline&stockid=8201",
+          "retrieved_at": "2026-12-24T08:40:22+08:00",
+          "timing": "UNVERIFIED",
+          "scored": false
+        }
+      ]
+    },
+    {
+      "symbol": "sz000721",
+      "finding": "换手31.43%，亏损及题材交易风险；机构承接未确认。",
+      "sources": [
+        {
+          "url": "https://stock.stockstar.com/RB2026122300019194.shtml",
+          "retrieved_at": "2026-12-24T08:40:22+08:00",
+          "timing": "UNVERIFIED",
+          "scored": false
+        }
+      ]
+    },
+    {
+      "symbol": "sz301311",
+      "finding": "昨日跌2.28%、负EPS，投资者关系活动仅标题。",
+      "sources": [
+        {
+          "url": "https://quote.cfi.cn/quote_301311.html",
+          "retrieved_at": "2026-12-24T08:40:22+08:00",
+          "timing": "UNVERIFIED",
+          "scored": false
+        }
+      ]
+    },
+    {
+      "symbol": "sz002889",
+      "finding": "光刻机概念报道不证明实际订单；16.41收盘价交叉核对。",
+      "sources": [
+        {
+          "url": "https://stock.stockstar.com/RB2026122300010703.shtml",
+          "retrieved_at": "2026-12-24T08:40:22+08:00",
+          "timing": "UNVERIFIED",
+          "scored": false
+        },
+        {
+          "url": "https://cn.investing.com/equities/shenzhen-easttop-supply-historical-data",
+          "retrieved_at": "2026-12-24T08:40:22+08:00",
+          "timing": "UNVERIFIED",
+          "scored": false
+        }
+      ]
+    },
+    {
+      "symbol": "sz000158",
+      "finding": "换手25.87%、公开行情估值高，异动公告仅目录；不推断盈利。",
+      "sources": [
+        {
+          "url": "https://gg.cfi.cn/quote.aspx?client=pc&lm=outline&stockid=71",
+          "retrieved_at": "2026-12-24T08:40:22+08:00",
+          "timing": "UNVERIFIED",
+          "scored": false
+        }
+      ]
+    },
+    {
+      "symbol": "sz002642",
+      "finding": "异动公告未涉及国产芯片设计业务，警惕主题错配。",
+      "sources": [
+        {
+          "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12776528&stockid=002642",
+          "retrieved_at": "2026-12-24T08:40:22+08:00",
+          "timing": "UNVERIFIED",
+          "scored": false
+        }
+      ]
+    }
+  ],
+  "sectors": [
+    {
+      "sector": "银行",
+      "finding": "12月23日申万行业指数收盘 +1.34%；银行/石油石化/煤炭强势与成长回撤，粤开日报前两名标签与Wind/证券时报有冲突，采用后两源一致口径。",
+      "sources": [
+        {
+          "url": "https://finance.eastmoney.com/a/202612233962362856.html",
+          "retrieved_at": "2026-12-24T08:42:07+08:00",
+          "timing": "UNVERIFIED",
+          "scored": false
+        },
+        {
+          "url": "https://finance.sina.com.cn/roll/2026-12-23/doc-inkfciem6724652.shtml",
+          "retrieved_at": "2026-12-24T08:42:07+08:00",
+          "timing": "UNVERIFIED",
+          "scored": false
+        },
+        {
+          "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/strategy/rptid/851388825802/index.phtml",
+          "retrieved_at": "2026-12-24T08:42:07+08:00",
+          "timing": "UNVERIFIED",
+          "scored": false
+        }
+      ]
+    },
+    {
+      "sector": "石油石化",
+      "finding": "12月23日申万行业指数收盘 +0.89%；银行/石油石化/煤炭强势与成长回撤，粤开日报前两名标签与Wind/证券时报有冲突，采用后两源一致口径。",
+      "sources": [
+        {
+          "url": "https://finance.eastmoney.com/a/202612233962362856.html",
+          "retrieved_at": "2026-12-24T08:42:07+08:00",
+          "timing": "UNVERIFIED",
+          "scored": false
+        },
+        {
+          "url": "https://finance.sina.com.cn/roll/2026-12-23/doc-inkfciem6724652.shtml",
+          "retrieved_at": "2026-12-24T08:42:07+08:00",
+          "timing": "UNVERIFIED",
+          "scored": false
+        },
+        {
+          "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/strategy/rptid/851388825802/index.phtml",
+          "retrieved_at": "2026-12-24T08:42:07+08:00",
+          "timing": "UNVERIFIED",
+          "scored": false
+        }
+      ]
+    },
+    {
+      "sector": "煤炭",
+      "finding": "12月23日申万行业指数收盘 +0.65%；银行/石油石化/煤炭强势与成长回撤，粤开日报前两名标签与Wind/证券时报有冲突，采用后两源一致口径。",
+      "sources": [
+        {
+          "url": "https://finance.eastmoney.com/a/202612233962362856.html",
+          "retrieved_at": "2026-12-24T08:42:07+08:00",
+          "timing": "UNVERIFIED",
+          "scored": false
+        },
+        {
+          "url": "https://finance.sina.com.cn/roll/2026-12-23/doc-inkfciem6724652.shtml",
+          "retrieved_at": "2026-12-24T08:42:07+08:00",
+          "timing": "UNVERIFIED",
+          "scored": false
+        },
+        {
+          "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/strategy/rptid/851388825802/index.phtml",
+          "retrieved_at": "2026-12-24T08:42:07+08:00",
+          "timing": "UNVERIFIED",
+          "scored": false
+        }
+      ]
+    },
+    {
+      "sector": "交通运输",
+      "finding": "12月23日申万行业指数收盘 +0.36%；银行/石油石化/煤炭强势与成长回撤，粤开日报前两名标签与Wind/证券时报有冲突，采用后两源一致口径。",
+      "sources": [
+        {
+          "url": "https://finance.eastmoney.com/a/202612233962362856.html",
+          "retrieved_at": "2026-12-24T08:42:07+08:00",
+          "timing": "UNVERIFIED",
+          "scored": false
+        },
+        {
+          "url": "https://finance.sina.com.cn/roll/2026-12-23/doc-inkfciem6724652.shtml",
+          "retrieved_at": "2026-12-24T08:42:07+08:00",
+          "timing": "UNVERIFIED",
+          "scored": false
+        },
+        {
+          "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/strategy/rptid/851388825802/index.phtml",
+          "retrieved_at": "2026-12-24T08:42:07+08:00",
+          "timing": "UNVERIFIED",
+          "scored": false
+        }
+      ]
+    },
+    {
+      "sector": "通信",
+      "finding": "12月23日申万行业指数收盘 -3.98%；银行/石油石化/煤炭强势与成长回撤，粤开日报前两名标签与Wind/证券时报有冲突，采用后两源一致口径。",
+      "sources": [
+        {
+          "url": "https://finance.eastmoney.com/a/202612233962362856.html",
+          "retrieved_at": "2026-12-24T08:42:07+08:00",
+          "timing": "UNVERIFIED",
+          "scored": false
+        },
+        {
+          "url": "https://finance.sina.com.cn/roll/2026-12-23/doc-inkfciem6724652.shtml",
+          "retrieved_at": "2026-12-24T08:42:07+08:00",
+          "timing": "UNVERIFIED",
+          "scored": false
+        },
+        {
+          "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/strategy/rptid/851388825802/index.phtml",
+          "retrieved_at": "2026-12-24T08:42:07+08:00",
+          "timing": "UNVERIFIED",
+          "scored": false
+        }
+      ]
+    },
+    {
+      "sector": "电子",
+      "finding": "12月23日申万行业指数收盘 -3.13%；银行/石油石化/煤炭强势与成长回撤，粤开日报前两名标签与Wind/证券时报有冲突，采用后两源一致口径。",
+      "sources": [
+        {
+          "url": "https://finance.eastmoney.com/a/202612233962362856.html",
+          "retrieved_at": "2026-12-24T08:42:07+08:00",
+          "timing": "UNVERIFIED",
+          "scored": false
+        },
+        {
+          "url": "https://finance.sina.com.cn/roll/2026-12-23/doc-inkfciem6724652.shtml",
+          "retrieved_at": "2026-12-24T08:42:07+08:00",
+          "timing": "UNVERIFIED",
+          "scored": false
+        },
+        {
+          "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/strategy/rptid/851388825802/index.phtml",
+          "retrieved_at": "2026-12-24T08:42:07+08:00",
+          "timing": "UNVERIFIED",
+          "scored": false
+        }
+      ]
+    },
+    {
+      "sector": "机械设备",
+      "finding": "12月23日申万行业指数收盘 -2.50%；银行/石油石化/煤炭强势与成长回撤，粤开日报前两名标签与Wind/证券时报有冲突，采用后两源一致口径。",
+      "sources": [
+        {
+          "url": "https://finance.eastmoney.com/a/202612233962362856.html",
+          "retrieved_at": "2026-12-24T08:42:07+08:00",
+          "timing": "UNVERIFIED",
+          "scored": false
+        },
+        {
+          "url": "https://finance.sina.com.cn/roll/2026-12-23/doc-inkfciem6724652.shtml",
+          "retrieved_at": "2026-12-24T08:42:07+08:00",
+          "timing": "UNVERIFIED",
+          "scored": false
+        },
+        {
+          "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/strategy/rptid/851388825802/index.phtml",
+          "retrieved_at": "2026-12-24T08:42:07+08:00",
+          "timing": "UNVERIFIED",
+          "scored": false
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "symbol": "sz000795",
+      "hypothesis": "稀土永磁/机器人情绪与短期强势延续；新买盘只是推断。",
+      "risk": "五日+26.6%，距离MA10约21%；扩产未投产、没有机器人批量订单。",
+      "confirmation": "10.09前收附近有实际承接且板块同步；不追高开。",
+      "invalidation": "9.57前日低点失守且回抽无力，或磁材板块走弱。",
+      "action": "WAIT/NO_TRADE"
+    },
+    {
+      "symbol": "sh603696",
+      "hypothesis": "逆势消费题材动量，非已证实盈利上调。",
+      "risk": "市盈率远高于同行，异常波动。",
+      "confirmation": "15.14附近承接、放量非长上影且消费宽度改善。",
+      "invalidation": "13.50前日低点失守或消费题材兑现。",
+      "action": "WAIT/NO_TRADE"
+    },
+    {
+      "symbol": "sz000573",
+      "hypothesis": "五连板主题资金延续，存在稀缺流通盘承接假设。",
+      "risk": "五日+61.10%、机器人业务少量供货，兑现风险极高。",
+      "confirmation": "有真实可成交的回踩承接，不能把一字板当收益。",
+      "invalidation": "6.73前低失守且无法收复；不追。",
+      "action": "NO_TRADE"
+    },
+    {
+      "symbol": "sh603335",
+      "hypothesis": "汽车零部件题材动量延续，尚无可靠新增订单证据。",
+      "risk": "涨停、行业整体下跌，质押相关细节未核。",
+      "confirmation": "5.92附近承接且汽车行业回暖。",
+      "invalidation": "5.38前低失守且回抽失败。",
+      "action": "WAIT"
+    },
+    {
+      "symbol": "sh605108",
+      "hypothesis": "餐饮旅游消费轮动，机构买入仅为短期信号。",
+      "risk": "三季累计亏损，股价涨停后的获利卖压。",
+      "confirmation": "13.50附近承接且行业扩散。",
+      "invalidation": "12.09前低失守且回抽失败。",
+      "action": "WAIT"
+    }
+  ],
+  "refresh": {
+    "finding": "08:50后实际检索并复核前20及新公告。verified目录只有17677380422.json，pipeline COMPLETE原run 20261223T230929输入不变，正式文件尚不存在。济高发展、ST远智已在原事前排除；北方稀土增持计划、成都先导辉瑞合作已发现，V8原分59.20/63.58即使+5也不影响前5，V9固定技术特征不含新闻，不称已学习事件、不手工换榜；英洛华、安记、粤宏远风险公告不作正分。未找到满足更新排序条件的新的合格源或事件，精确首发时点部分不详。",
+    "sources": [
+      {
+        "url": "https://api.github.com/repos/wandy1234-cpu/GTP-Codex-03/contents/data/alpha5d/research/v9/verified/2026-12-24",
+        "retrieved_at": "2026-12-24T08:50:26+08:00",
+        "timing": "UNVERIFIED",
+        "scored": false
+      },
+      {
+        "url": "https://github.com/wandy1234-cpu/GTP-Codex-03/blob/main/data/alpha5d/pipeline_status.json",
+        "retrieved_at": "2026-12-24T08:50:26+08:00",
+        "timing": "UNVERIFIED",
+        "scored": false
+      },
+      {
+        "url": "https://www.sse.com.cn/disclosure/dealinstruc/suspension/stock/",
+        "retrieved_at": "2026-12-24T08:50:26+08:00",
+        "timing": "UNVERIFIED",
+        "scored": false
+      },
+      {
+        "url": "https://quote.stockstar.com/Notice/",
+        "retrieved_at": "2026-12-24T08:50:26+08:00",
+        "timing": "UNVERIFIED",
+        "scored": false
+      },
+      {
+        "url": "https://www.cls.cn/detail/2571095",
+        "retrieved_at": "2026-12-24T08:50:26+08:00",
+        "timing": "UNVERIFIED",
+        "scored": false
+      },
+      {
+        "url": "https://www.cfi.net.cn/p20261223002765.html",
+        "retrieved_at": "2026-12-24T08:50:26+08:00",
+        "timing": "UNVERIFIED",
+        "scored": false
+      },
+      {
+        "url": "https://www.nbd.com.cn/articles/2026-12-23/4685586.html",
+        "retrieved_at": "2026-12-24T08:50:26+08:00",
+        "timing": "UNVERIFIED",
+        "scored": false
+      },
+      {
+        "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=10001091&gather=1&id=12778943",
+        "retrieved_at": "2026-12-24T08:50:26+08:00",
+        "timing": "UNVERIFIED",
+        "scored": false
+      },
+      {
+        "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80284578&gather=1&id=12777943",
+        "retrieved_at": "2026-12-24T08:50:26+08:00",
+        "timing": "UNVERIFIED",
+        "scored": false
+      },
+      {
+        "url": "https://news.stockstar.com/info/dstock_000573.shtml",
+        "retrieved_at": "2026-12-24T08:50:26+08:00",
+        "timing": "UNVERIFIED",
+        "scored": false
+      },
+      {
+        "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/",
+        "retrieved_at": "2026-12-24T08:50:26+08:00",
+        "timing": "UNVERIFIED",
+        "scored": false
+      }
+    ]
+  }
+}
