@@ -1,0 +1,135 @@
+{
+  "status": "BYTES_VERIFIED_PENDING_FINAL_REVIEW",
+  "started_at": "2026-12-24T08:33:26+08:00",
+  "checked_at": "2026-12-24T08:36:32.799474+08:00",
+  "is_0850_live_prediction": false,
+  "evidence": {
+    "forecast_date": "2026-12-24",
+    "previous_session": "2026-12-23",
+    "sessions": [
+      "2026-12-24",
+      "2026-12-25",
+      "2026-12-28",
+      "2026-12-29",
+      "2026-12-30"
+    ],
+    "cutoff": "2026-12-24T08:50:00+08:00",
+    "calendar_source": "https://www.sse.com.cn/disclosure/dealinstruc/closed/c/c_20251222_10802510.shtml",
+    "source_repo_commit": "0006de8a53ca692ec250bf31bd76e8638a137a32",
+    "data_commit": "d38254eef3490f1797267355638def271df8dd41",
+    "producer_run_id": "20261223T230929",
+    "workflow_run_id": 51364638694,
+    "artifact_id": 17677380422,
+    "artifact_sha256": "e1b20a6d62350631cd23bc9de86179f57605b2fbd5c32c9b9eff285ab67cf9c4",
+    "input_sha256": "d945e52473dc4a62fd07981451ef15a4f25056df0780650efff679ee52500bf8",
+    "input_generated_at": "2026-12-23T23:11:28.038493+08:00",
+    "source_files_sha256": {
+      "receipt.json": "8b9ba48668401fb7328219d5f0de88dec6fb57dc9d04282052d66dc74abf84ad",
+      "review.json": "6f16bb5138a835c7473c3df90b4a059e9ab7951a20131a91a6640e2142b02175",
+      "ranking.json": "58e1e6d93cde96f186680dddce191cb0147efe0cf5488eb7c25a8c20f3134016"
+    },
+    "coverage": {
+      "raw": 5223,
+      "eligible": 3529,
+      "history": 5023,
+      "industry": 5013,
+      "samples": 20,
+      "pages": 54
+    },
+    "industry_snapshot_at": "2026-12-22T11:45:44.161606+08:00",
+    "baseline20": [
+      "sh688489",
+      "sh603080",
+      "sz002268",
+      "sz000573",
+      "sz000721"
+    ],
+    "v8_comparison": [
+      "sz002368",
+      "sz300674",
+      "sz300056",
+      "sh603335",
+      "sz000888"
+    ],
+    "eligible_codes_sha256": "1c7511f71a3de64084a16ad42b18cf7759a2ebff02f4b52cc9f6066c65adb5be",
+    "runner_readback_sha256": "9d849e3d89cdce46bc45983bf26e45bad7b5cea7883321551aa13575215d4b5c",
+    "runner_files_verified": 35,
+    "verified_at": "2026-12-23T23:14:29.382051+08:00",
+    "archive_commit": "a2179f6765971ce07de702d54536e0066f99cf78",
+    "archive_files_sha256": {
+      "model.txt": "88e1aa3bef1ff6d9fe3125cbd5135525ca4c47ec2cebea0c02129aaa0c1fddca",
+      "full_ranking.json": "143de2b3aa24b179ee0154cc60a947cdbe2ff02ae2e426e5f14f342e2d303ea9",
+      "training_receipt.json": "e8baf8040e98ab81506dc1ef2ea3b5ebe6584a65e0756a47a53d353a98a2c6e2",
+      "training_rows.csv.gz": "a9868a47c341a451b7045e8ae8bb005369a5bde60c6fcfdff52f5400d6fe579e",
+      "inference_features.csv": "c238ea646758773fce43d368b3a78b48fdf66f5dcec6c24b99ee1f2514fbc643",
+      "features.json": "90fc2929a15c62f17fa67b06a8de83836994ca7d00cdb343aab9919c4dc503b6",
+      "inference_receipt.json": "e3f10dd44caff67f1d39e0491b8c2b6d43672fe4dc2cd8946755264bf6bdcc2e"
+    },
+    "archive_committed_at": "2026-12-23T15:14:30Z",
+    "model_version": "V9.0-poc-1",
+    "model_sha256": "88e1aa3bef1ff6d9fe3125cbd5135525ca4c47ec2cebea0c02129aaa0c1fddca",
+    "candidate_created_at": "2026-12-23T23:14:28.513537+08:00",
+    "candidate_completed_at": "2026-12-23T23:14:28.543312+08:00",
+    "candidate_kind": "advance_candidate",
+    "training_rows": 81514,
+    "training_groups": 22,
+    "retrained": true,
+    "training_latest_d5": "2026-12-23",
+    "training_missing": 56,
+    "replay_rows": 3529,
+    "max_abs_replay_error": 0.0,
+    "top5": [
+      {
+        "rank": 1,
+        "symbol": "sz000795",
+        "name": "英洛华",
+        "sector": "有色金属",
+        "reference_raw_close": 10.09,
+        "v8_score": 80.29365079,
+        "v8_rank": 20,
+        "score": 1.2735010398511255
+      },
+      {
+        "rank": 2,
+        "symbol": "sh603696",
+        "name": "安记食品",
+        "sector": "食品饮料",
+        "reference_raw_close": 15.14,
+        "v8_score": 83.81689342,
+        "v8_rank": 6,
+        "score": 0.8534092513073634
+      },
+      {
+        "rank": 3,
+        "symbol": "sz000573",
+        "name": "粤宏远Ａ",
+        "sector": "房地产",
+        "reference_raw_close": 6.75,
+        "v8_score": 75.9393424,
+        "v8_rank": 67,
+        "score": 0.8189098337486764
+      },
+      {
+        "rank": 4,
+        "symbol": "sh603335",
+        "name": "迪生力",
+        "sector": "汽车",
+        "reference_raw_close": 5.92,
+        "v8_score": 85.33673469,
+        "v8_rank": 4,
+        "score": 0.739220465222869
+      },
+      {
+        "rank": 5,
+        "symbol": "sh605108",
+        "name": "同庆楼",
+        "sector": "社会服务",
+        "reference_raw_close": 13.5,
+        "v8_score": 82.60062358,
+        "v8_rank": 10,
+        "score": 0.7264570509606572
+      }
+    ]
+  },
+  "record_sha256": "148ad8378d135e827996f63e24ee928e796473fb2b4c31f286d9d2c3d84ae4ff"
+}
