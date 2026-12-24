@@ -1,0 +1,369 @@
+{
+  "date": "2026-12-24",
+  "cutoff": "2026-12-24T08:50:00+08:00",
+  "source_commit": "0006de8a53ca692ec250bf31bd76e8638a137a32",
+  "artifact_id": 17677380422,
+  "input_sha256": "d945e52473dc4a62fd07981451ef15a4f25056df0780650efff679ee52500bf8",
+  "publication_commit": "98733038c8d1e13315f925515370e58cd5f9ef07",
+  "market": {
+    "previous_session": "2026-12-23",
+    "raw": 5223,
+    "up": 696,
+    "down": 4477,
+    "flat": 50,
+    "median_pct": -2.389,
+    "ge5": 80,
+    "le5": 564,
+    "amount_cny": 1310469963923,
+    "indices": {
+      "SSE": [
+        3578.63,
+        -0.68
+      ],
+      "SZ": [
+        10437.29,
+        -1.73
+      ],
+      "CHINEXT": [
+        2227.33,
+        -2.52
+      ],
+      "CSI300": [
+        3929.45,
+        -0.68
+      ],
+      "CSI500": [
+        6376.7,
+        -1.67
+      ],
+      "CSI1000": [
+        5994.34,
+        -2.26
+      ],
+      "STAR50": [
+        1246.21,
+        -2.67
+      ]
+    },
+    "score": {
+      "components": [
+        24,
+        12,
+        18,
+        25,
+        65
+      ],
+      "weights": [
+        0.2,
+        0.25,
+        0.2,
+        0.25,
+        0.1
+      ],
+      "weighted_sum": 24.15,
+      "rounded": 24,
+      "light": "RED",
+      "risk_reference": "30%",
+      "basis": "Actual Python sum, subjective evidence-limited component scores from pre-cutoff information; recorded after cutoff, not an 08:50 frozen market score.",
+      "component_evidence": [
+        "index decline and turnover down 1230亿元",
+        "696/5223 advancing, median -2.389%",
+        "80 >=5% vs 564 <=-5%; prior limit-up concentration",
+        "4/31 SW sectors rising; electronic/communication weak",
+        "US/Europe/HK rebounds, high Treasury yield, holiday liquidity and chip policy risks"
+      ]
+    },
+    "sectors": {
+      "strong": [
+        [
+          "银行",
+          1.34
+        ],
+        [
+          "石油石化",
+          0.89
+        ],
+        [
+          "煤炭",
+          0.65
+        ]
+      ],
+      "weak": [
+        [
+          "通信",
+          -3.98
+        ],
+        [
+          "电子",
+          -3.13
+        ],
+        [
+          "机械设备",
+          -2.5
+        ]
+      ],
+      "conflict": "One brokerage report labels first two differently; Wind/Bosera and Securities Times agree, no mixing with Eastmoney ranker taxonomy."
+    },
+    "heat": {
+      "status": "UNVERIFIED",
+      "current_filtered_raw_proxy": {
+        "n": 5021,
+        "up": 658,
+        "down": 4324,
+        "flat": 39,
+        "ge5": 72,
+        "le5": 532,
+        "median_pct": -2.398,
+        "B": 13.493328022306313,
+        "P": 0,
+        "F": 13.141025641025642
+      },
+      "missing": "Historical daily same-scope turnover and point-in-time ST/IPO/adjustment reconciliation; no fabricated H_prev/H_forecast."
+    }
+  },
+  "evaluation": {
+    "forecast_date": "2026-12-17",
+    "d5": "2026-12-23",
+    "basis": "D5 same subsequent adjusted-close vintage proxy from validated current artifact/label matrix, formal total return INCOMPLETE",
+    "coverage": "3623/3625",
+    "missing": [
+      "sh603360",
+      "sz000656"
+    ],
+    "universe_mean_pct": -2.381011413869609,
+    "universe_median_pct": -2.29885057471264,
+    "V9": {
+      "mean": -5.629292593368807,
+      "median": -5.70281124497991,
+      "rows": [
+        [
+          "sh600376",
+          -7.57097791798107,
+          3061
+        ],
+        [
+          "sz002472",
+          3.91723583768581,
+          354
+        ],
+        [
+          "sh600877",
+          -5.70281124497991,
+          2784
+        ],
+        [
+          "sz002692",
+          -16.78657074340527,
+          3574
+        ],
+        [
+          "sh603933",
+          -2.00333889816359,
+          1706
+        ]
+      ],
+      "observed_top5": 0,
+      "observed_top20": 0,
+      "observed_top5pct": 0
+    },
+    "V8": {
+      "mean": -0.7343530637189237,
+      "median": 3.91723583768581,
+      "rows": [
+        [
+          "sh603040",
+          -9.79007988110718,
+          3277
+        ],
+        [
+          "sz002472",
+          3.91723583768581,
+          354
+        ],
+        [
+          "sh603915",
+          -8.31099195710454,
+          3146
+        ],
+        [
+          "sz300258",
+          4.00696864111498,
+          346
+        ],
+        [
+          "sh600256",
+          6.50510204081631,
+          215
+        ]
+      ],
+      "observed_top5": 0,
+      "observed_top20": 0
+    },
+    "MOM20": {
+      "mean": 3.1719731528165864,
+      "median": -0.8595988538682,
+      "rows": [
+        [
+          "sh688489",
+          29.969983837450933,
+          9
+        ],
+        [
+          "sz301316",
+          -19.8285808472062,
+          3606
+        ],
+        [
+          "sz002086",
+          -0.8595988538682,
+          1276
+        ],
+        [
+          "sz002268",
+          13.82663847780127,
+          66
+        ],
+        [
+          "sz003013",
+          -7.248576850094871,
+          3018
+        ]
+      ],
+      "observed_top5": 0,
+      "observed_top20": 1
+    },
+    "missed_winners": [
+      [
+        "sz000573",
+        61.0978520286396,
+        220
+      ],
+      [
+        "sz002368",
+        55.068,
+        2660
+      ],
+      [
+        "sz300056",
+        49.681,
+        1112
+      ],
+      [
+        "sh603080",
+        38.77,
+        57
+      ],
+      [
+        "sz002583",
+        35.537,
+        1701
+      ]
+    ],
+    "missed_winners_note": "Observed return proxy and original V9 rank from immutable Dec17 archive; attribution Rank, not proven feature causality",
+    "partial": [
+      {
+        "date": "2026-12-23",
+        "stage": "D1",
+        "mean": 1.2079364249032112,
+        "median": 0.2243829468960401,
+        "rows": [
+          [
+            "sh603712",
+            2.604920405209832
+          ],
+          [
+            "sz000573",
+            9.934853420195445
+          ],
+          [
+            "sz000796",
+            -2.933985330073341
+          ],
+          [
+            "sh603777",
+            -3.7904893177119203
+          ],
+          [
+            "sh603069",
+            0.2243829468960401
+          ]
+        ]
+      },
+      {
+        "date": "2026-12-22",
+        "stage": "D2",
+        "mean": 8.471862172075074,
+        "median": 6.720430107526876,
+        "rows": [
+          [
+            "sz000573",
+            20.967741935483875
+          ],
+          [
+            "sz000796",
+            6.720430107526876
+          ],
+          [
+            "sz002583",
+            1.7730496453900901
+          ],
+          [
+            "sh603712",
+            12.898089171974526
+          ],
+          [
+            "sz002432",
+            0
+          ]
+        ]
+      },
+      {
+        "date": "2026-12-21",
+        "stage": "D3",
+        "mean": 6.421229692915096,
+        "median": -1.4588235294117569,
+        "rows": [
+          [
+            "sz000573",
+            33.136094674556205
+          ],
+          [
+            "sh600658",
+            -11.600928074245932
+          ],
+          [
+            "sz002031",
+            -9.694793536804314
+          ],
+          [
+            "sh603690",
+            -1.4588235294117569
+          ],
+          [
+            "sz000888",
+            21.724598930481285
+          ]
+        ]
+      }
+    ],
+    "execution": "All fills and actual trade returns UNVERIFIED; original research retained."
+  },
+  "research": {
+    "status": "PROPOSED_NOT_IMPLEMENTED",
+    "hypothesis": "Compare fixed V9 with a preregistered post-breakout/early trend and 20-day sector relative-strength challenge; assess top5/top20 capture, median and net feasible execution, no parameters changed. Existing V9 is not promoted."
+  },
+  "source_urls": [
+    "https://www.stcn.com/quotes/index/sh000905.html",
+    "https://stock.cngold.org/c/2026-12-23/c10963073.html",
+    "https://finance.eastmoney.com/a/202612233962362856.html",
+    "https://finance.sina.com.cn/roll/2026-12-23/doc-inkfciem6724652.shtml",
+    "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/strategy/rptid/851388825802/index.phtml",
+    "https://www.cls.cn/detail/2571095",
+    "https://apnews.com/article/e391baec6e3ee0bff2bbeaaaa1f896dd",
+    "https://www.nhsa.gov.cn/art/2026/12/23/art_104_23732.html",
+    "https://www.cfi.net.cn/p20261223002765.html",
+    "https://www.ndrc.gov.cn/xwdt/tzgg/202612/t20261223_1410784.html",
+    "https://www.sse.com.cn/services/hkexsc/disclo/announ/c/c_20261217_10841110.shtml"
+  ],
+  "private_holdings_in_public": false
+}
