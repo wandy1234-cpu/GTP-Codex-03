@@ -1,0 +1,69 @@
+{
+  "status": "FORMAL_RESEARCH_READBACK_VERIFIED",
+  "forecast_date": "2026-12-24",
+  "publication_commit": "98733038c8d1e13315f925515370e58cd5f9ef07",
+  "publication_committed_at": "2026-12-24T00:52:23Z",
+  "checked_at": "2026-12-24T08:52:32.257990+08:00",
+  "freeze_verified_at": "2026-12-24T08:52:23.368044+08:00",
+  "files_sha256": {
+    "data/alpha5d/cohorts/2026-12-24.json": "1f070683f45171697b864f511d7cbaede5c12700bd95206b358dd2f715568001",
+    "data/alpha5d/publications/2026-12-24-0850-evidence.json": "117dae5b36bc80004067d76db6549a68f83da38b42ee48675f83d9e72becbc51"
+  },
+  "input_sha256": "d945e52473dc4a62fd07981451ef15a4f25056df0780650efff679ee52500bf8",
+  "model_sha256": "88e1aa3bef1ff6d9fe3125cbd5135525ca4c47ec2cebea0c02129aaa0c1fddca",
+  "top5": [
+    {
+      "rank": 1,
+      "symbol": "sz000795",
+      "name": "英洛华",
+      "sector": "有色金属",
+      "reference_raw_close": 10.09,
+      "v8_score": 80.29365079,
+      "v8_rank": 20,
+      "score": 1.2735010398511255
+    },
+    {
+      "rank": 2,
+      "symbol": "sh603696",
+      "name": "安记食品",
+      "sector": "食品饮料",
+      "reference_raw_close": 15.14,
+      "v8_score": 83.81689342,
+      "v8_rank": 6,
+      "score": 0.8534092513073634
+    },
+    {
+      "rank": 3,
+      "symbol": "sz000573",
+      "name": "粤宏远Ａ",
+      "sector": "房地产",
+      "reference_raw_close": 6.75,
+      "v8_score": 75.9393424,
+      "v8_rank": 67,
+      "score": 0.8189098337486764
+    },
+    {
+      "rank": 4,
+      "symbol": "sh603335",
+      "name": "迪生力",
+      "sector": "汽车",
+      "reference_raw_close": 5.92,
+      "v8_score": 85.33673469,
+      "v8_rank": 4,
+      "score": 0.739220465222869
+    },
+    {
+      "rank": 5,
+      "symbol": "sh605108",
+      "name": "同庆楼",
+      "sector": "社会服务",
+      "reference_raw_close": 13.5,
+      "v8_score": 82.60062358,
+      "v8_rank": 10,
+      "score": 0.7264570509606572
+    }
+  ],
+  "delivery_at": null,
+  "experimental": true,
+  "is_0850_live_prediction": true
+}
