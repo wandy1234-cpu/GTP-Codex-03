@@ -1,0 +1,22 @@
+{
+  "adapter_version": "alpha5d-pipeline-1.1.2",
+  "run_id": "20261225T132526",
+  "stage": "market",
+  "started_at": "2026-12-25T13:25:26.992730+08:00",
+  "forecast_date": "2026-12-25",
+  "previous_session": "2026-12-24",
+  "sessions": [
+    "2026-12-25",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
+  ],
+  "calendar_source": "https://www.sse.com.cn/disclosure/dealinstruc/closed/c/c_20251222_10802510.shtml",
+  "status": "INCOMPLETE",
+  "run_kind": "late_research",
+  "failed_stage": "market",
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "formal_top5_allowed": false,
+  "ended_at": "2026-12-25T13:26:10.398457+08:00"
+}

@@ -1,0 +1,38 @@
+{
+  "adapter_version": "alpha5d-pipeline-1.1.2",
+  "run_id": "20261225T132526",
+  "stage": "market",
+  "started_at": "2026-12-25T13:25:26.992730+08:00",
+  "forecast_date": "2026-12-25",
+  "previous_session": "2026-12-24",
+  "sessions": [
+    "2026-12-25",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
+  ],
+  "calendar_source": "https://www.sse.com.cn/disclosure/dealinstruc/closed/c/c_20251222_10802510.shtml",
+  "status": "INCOMPLETE",
+  "run_kind": "late_research",
+  "failed_stage": "market",
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "formal_top5_allowed": false,
+  "ended_at": "2026-12-25T13:26:10.398457+08:00",
+  "retrieval_progress": {
+    "attempted": 0,
+    "succeeded": 0,
+    "failed": 0,
+    "consecutive_failures": 0,
+    "circuit_open": false,
+    "circuit_scope": "per_provider_only",
+    "last_error": null,
+    "recorded_at": "2026-12-25T13:26:10.399079+08:00"
+  },
+  "cached_history_files": 5026,
+  "workflow_run_id": "51731440429",
+  "workflow_run_attempt": "1",
+  "evidence_artifact_name": "alpha5d-public-evidence-51731440429-1",
+  "source_commit": "6b8ebfb6ee2ff3cfc9dcde7fa6bcaccaa29444c7",
+  "persisted_at": "2026-12-25T05:26:56.718429+00:00"
+}
