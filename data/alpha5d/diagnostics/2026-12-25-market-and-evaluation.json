@@ -1,0 +1,226 @@
+{
+  "forecast_date": "2026-12-25",
+  "previous_session": "2026-12-24",
+  "information_cutoff": "2026-12-25T08:50:00+08:00",
+  "review_completed_at": "2026-12-25T08:50:18+08:00",
+  "record_kind": "market_assessment_and_price_proxy_evaluation",
+  "market_prediction": {
+    "score": 55,
+    "weighted_sum": 55.05,
+    "components": [
+      48,
+      55,
+      56,
+      58,
+      60
+    ],
+    "weights": [
+      0.2,
+      0.25,
+      0.2,
+      0.25,
+      0.1
+    ],
+    "component_basis": [
+      "index rises modestly on lower turnover",
+      "52% raw stocks up",
+      "273 strong vs 100 weak tails",
+      "mechanical/auto/computer leadership but concentrated",
+      "US shortened session positive, SOX fell, holiday liquidity"
+    ],
+    "light": "YELLOW",
+    "risk_reference": "60% research risk reference, not personal target",
+    "regime": "Narrow Leadership",
+    "confidence": "MEDIUM",
+    "status": "POST_CUTOFF_RECORDED_PREOPEN_ASSESSMENT"
+  },
+  "market_raw": {
+    "source_artifact_id": 17779546390,
+    "count": 5223,
+    "up": 2717,
+    "down": 2270,
+    "flat": 236,
+    "median_pct": 0.13,
+    "turnover_cny": 1197823018038,
+    "ge_5pct": 273,
+    "le_minus_5pct": 100,
+    "scope": "raw universe incl exclusions; not strict heat",
+    "public_down_count_discrepancy": 1
+  },
+  "heat": {
+    "status": "UNVERIFIED",
+    "reason": "strict same-scope historical turnover median and IPO/halt filtered universe not fully validated",
+    "raw_proxy_components": {
+      "B": 54.279149913842616,
+      "P": 53.25,
+      "F": 72.01017811704835
+    }
+  },
+  "sector": {
+    "taxonomy": "申万一级",
+    "strong": [
+      [
+        "机械设备",
+        2.42
+      ],
+      [
+        "汽车",
+        2.26
+      ],
+      [
+        "计算机",
+        1.61
+      ]
+    ],
+    "weak": [
+      [
+        "煤炭",
+        -1.65
+      ],
+      [
+        "综合",
+        -1.48
+      ],
+      [
+        "石油石化",
+        -1.43
+      ]
+    ],
+    "sources": [
+      "https://finance.sina.com.cn/jjxw/2026-12-24/doc-inkffsnf6948954.shtml",
+      "https://finance.eastmoney.com/a/202612243963457097.html"
+    ]
+  },
+  "market_indices": {
+    "date": "2026-12-24",
+    "SSE": [
+      3583.72,
+      0.14
+    ],
+    "SZSE": [
+      10478.06,
+      0.39
+    ],
+    "CSI300": [
+      3929.5,
+      0
+    ],
+    "ChiNext": [
+      2238.04,
+      0.48
+    ],
+    "STAR50": [
+      1263.06,
+      1.35
+    ],
+    "CSI500": [
+      6411.65,
+      0.55
+    ],
+    "CSI1000": [
+      6064.37,
+      1.17
+    ],
+    "DJIA": [
+      50539.15,
+      0.86
+    ],
+    "SP500": [
+      7430.93,
+      0.71
+    ],
+    "NASDAQ": [
+      25187.15,
+      0.63
+    ],
+    "SOX": [
+      9743.25,
+      -0.9
+    ],
+    "HSI": [
+      22697.41,
+      0.46
+    ],
+    "HSTECH": [
+      3621.78,
+      0.81
+    ]
+  },
+  "news_review": {
+    "sources": [
+      "https://www.yicai.com/brief/103506207.html",
+      "https://finance.eastmoney.com/a/202612253963914950.html",
+      "https://api3.cls.cn/share/article/2572319?app=&os=CailianpressWeb&sv=879",
+      "https://www.cfi.net.cn/p20261224001268.html",
+      "https://www.prnewswire.com/apac/zh/news-releases/retretnsclc-302974742.html"
+    ],
+    "notes": "MLF 2000亿元公告，较4000亿元到期缩量，非全面净投放；央行证监会稳市讨论；经贸安排延期与出口管制并存；复旦张江DLL3 ADC协议首期款1.2亿元有先决条件，4.1亿元为预计研发监管里程碑；科伦博泰RET抑制剂获批；节假日海外交易清淡。医药细分全覆盖未获证实。"
+  },
+  "evaluation": {
+    "basis": "same later adjusted-close price proxy from Dec24 source artifact; 12/17 training group cross-check; not total return or execution",
+    "formal_total_return_status": "INCOMPLETE",
+    "latest_matured": "2026-12-17",
+    "missing_20261218_formal_cohort": true,
+    "dec17": {
+      "coverage": [
+        3623,
+        3625
+      ],
+      "v9_mean_pct": -5.629292593368806,
+      "v9_median_pct": -5.702811244979911,
+      "v8_mean_pct": -0.734353063718922,
+      "mom20_mean_pct": 3.1719731528165855,
+      "pool_mean_pct": -2.381011413869609,
+      "observed_capture_top5": 0,
+      "observed_capture_top20": 0,
+      "observed_top5pct": 0,
+      "observed_ranks": [
+        3061,
+        354,
+        2784,
+        3574,
+        1706
+      ],
+      "actual_top5_symbols": [
+        "sz000573",
+        "sz002368",
+        "sz300056",
+        "sh603080",
+        "sz002583"
+      ],
+      "exact_capture_status": "INCOMPLETE"
+    },
+    "stage": [
+      {
+        "day": "2026-12-21",
+        "D": 4,
+        "mean": 8.370481025373786,
+        "median": -6.642728904847395
+      },
+      {
+        "day": "2026-12-22",
+        "D": 3,
+        "mean": 8.892873772830738,
+        "median": 4.8387096774193505
+      },
+      {
+        "day": "2026-12-23",
+        "D": 2,
+        "mean": 0.3467480030409579,
+        "median": -4.645476772616131
+      },
+      {
+        "day": "2026-12-24",
+        "D": 1,
+        "mean": 1.6875208413661524,
+        "median": 1.1824324324324342
+      }
+    ]
+  },
+  "research_iteration": {
+    "status": "PROPOSED_NOT_IMPLEMENTED",
+    "finding": "Dec17 V9 underperformed 20-day momentum by 8.80pp; all five new selections from prior limit-up and 4/5 exposed to robotics theme (potential thematic concentration). No new production weights. Proposed independent early-start and executable-return challenge with pre-registered windows."
+  },
+  "publication_commit": "bd8fa218ddd97e94830cb0b848e427397d0c76f6",
+  "private_holdings_in_public": false
+}
