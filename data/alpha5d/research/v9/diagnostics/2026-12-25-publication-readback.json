@@ -1,0 +1,69 @@
+{
+  "status": "FORMAL_RESEARCH_READBACK_VERIFIED",
+  "forecast_date": "2026-12-25",
+  "publication_commit": "bd8fa218ddd97e94830cb0b848e427397d0c76f6",
+  "publication_committed_at": "2026-12-25T00:52:22Z",
+  "checked_at": "2026-12-25T08:52:33.828901+08:00",
+  "freeze_verified_at": "2026-12-25T08:52:22.146033+08:00",
+  "files_sha256": {
+    "data/alpha5d/cohorts/2026-12-25.json": "3cbbd38ec0f5227ddffd3e978df5310e2068436698308f0742ced75915a2466f",
+    "data/alpha5d/publications/2026-12-25-0850-evidence.json": "653e2a17c9fcca3029b0766d67187f5639267d1beae743685218fcaf204ae664"
+  },
+  "input_sha256": "c92530d7abccd43c3ff9f6368c7ab36be1c6df2a1445562d2bfe905a67d5cc32",
+  "model_sha256": "88e1aa3bef1ff6d9fe3125cbd5135525ca4c47ec2cebea0c02129aaa0c1fddca",
+  "top5": [
+    {
+      "rank": 1,
+      "symbol": "sz000837",
+      "name": "秦川机床",
+      "sector": "机械设备",
+      "reference_raw_close": 12.43,
+      "v8_score": 85.14354747,
+      "v8_rank": 13,
+      "score": 1.0437559686343816
+    },
+    {
+      "rank": 2,
+      "symbol": "sz002472",
+      "name": "双环传动",
+      "sector": "汽车",
+      "reference_raw_close": 56.9,
+      "v8_score": 87.81324616,
+      "v8_rank": 1,
+      "score": 1.0236650071719082
+    },
+    {
+      "rank": 3,
+      "symbol": "sz000700",
+      "name": "模塑科技",
+      "sector": "汽车",
+      "reference_raw_close": 21.45,
+      "v8_score": 86.71432632,
+      "v8_rank": 3,
+      "score": 0.9442552443698631
+    },
+    {
+      "rank": 4,
+      "symbol": "sz000026",
+      "name": "飞亚达",
+      "sector": "纺织服饰",
+      "reference_raw_close": 31.0,
+      "v8_score": 81.91131325,
+      "v8_rank": 51,
+      "score": 0.9349616217642147
+    },
+    {
+      "rank": 5,
+      "symbol": "sh603112",
+      "name": "华翔股份",
+      "sector": "家用电器",
+      "reference_raw_close": 25.77,
+      "v8_score": 80.39539511,
+      "v8_rank": 81,
+      "score": 0.9150663343481847
+    }
+  ],
+  "delivery_at": null,
+  "experimental": true,
+  "is_0850_live_prediction": true
+}
