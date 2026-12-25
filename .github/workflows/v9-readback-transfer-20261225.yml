@@ -1,0 +1,56 @@
+name: V9 isolated candidate byte transfer 20261225
+on:
+  push:
+    branches: [research/v9-readback-transfer-20261225]
+    paths: ['.github/workflows/v9-readback-transfer-20261225.yml']
+permissions:
+  contents: read
+jobs:
+  transfer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 2707870aed8a3ec91e4cf4f970fd689d88df027b
+          path: original
+          persist-credentials: false
+          sparse-checkout: |
+            data/alpha5d/research/v9/candidates/2026-12-25/17779546390
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          path: independent
+          persist-credentials: false
+          sparse-checkout: |
+            data/alpha5d/research/v9/candidates/2026-12-25/17779546390
+            research/alpha5d_v9/runner_v3
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 530e07b024387c7b465290a61aa8cd1cf7568109
+          path: producer
+          persist-credentials: false
+          sparse-checkout: |
+            data/alpha5d/runs/20261224T230546
+          sparse-checkout-cone-mode: false
+      - name: Transfer original and independent checkouts of public research only
+        shell: bash
+        run: |
+          set -euo pipefail
+          p=data/alpha5d/research/v9/candidates/2026-12-25/17779546390
+          mkdir -p transfer
+          cp -a "original/$p" transfer/original
+          cp -a "independent/$p" transfer/independent
+          diff -qr transfer/original transfer/independent
+          cp -a producer/data/alpha5d/runs/20261224T230546 transfer/producer
+          cp -a independent/research/alpha5d_v9/runner_v3 transfer/runner_v3
+          git -C original rev-parse HEAD > transfer/original_commit.txt
+          git -C independent rev-parse HEAD > transfer/independent_commit.txt
+          git -C producer rev-parse HEAD > transfer/producer_commit.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v9-candidate-transfer-20261225
+          path: transfer
+          retention-days: 1
