@@ -1,0 +1,307 @@
+{
+  "version": "V9.0-poc-1",
+  "runner_version": "V9-quickrefit-20261215",
+  "forecast_date": "2026-12-29",
+  "previous_session": "2026-12-28",
+  "sessions": [
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-04",
+    "2027-01-05"
+  ],
+  "created_at": "2026-12-29T02:14:42.957649+08:00",
+  "run_kind": "scheduled_research",
+  "is_0850_live_prediction": false,
+  "formal_top5_allowed": false,
+  "prediction_timing_status": "PRE_CUTOFF_CANDIDATE_PENDING_PUBLICATION",
+  "input_cutoff": "2026-12-29T08:50:00+08:00",
+  "input_generated_at": "2026-12-29T02:10:51.988746+08:00",
+  "input_sha256": "ab19a89939d3f36e0fd277c5c753a267f26d452c2d29487ab1e84d1c2edbc7fc",
+  "score_semantics": "Uncalibrated LambdaRank ranking score",
+  "validation_status": "EXPERIMENTAL_NOT_VALIDATED",
+  "label_basis": "Same subsequent adjusted-close vintage, certified total return incomplete",
+  "model_sha256": "7d197266c3cbd1331907d96f35b96541aafcaeab0d064193699be1d7c2ae32a7",
+  "features_sha256": "c2425b073127b8ac5496473b330509a0958de1788ba9feb99ddc79f0bff8eb7a",
+  "parameters_sha256": "d9480deaaf29055e32147bf72a6d304dfd72a60c6dd41cc98c67ac953c00f643",
+  "source_sha256": "e2f52d78cd97826d1d39fad4895d4985e24efc54b5e6b5785f45ba617e52c504",
+  "preparer_sha256": "705511499bc15cd7222c325a851d265f392e3005ffcfab639bc1514dac3cfcc5",
+  "retrained": true,
+  "status": "TRAINED_AND_RELOAD_VERIFIED",
+  "started_at": "2026-12-29T02:14:24.586222+08:00",
+  "completed_at": "2026-12-29T02:14:42.983303+08:00",
+  "inference_rows": 3434,
+  "all_eligible_ranked": true,
+  "manifest_sha256": "8fa4e8afb224355cf741afc31e4e1e9a3b5a5aa249b9a85b883b4b683bfeeef7",
+  "inference_features_sha256": "f0fcce105ff8c3d6a6e7ecc34cf883dd97359b43512531300db81c8b5dd13ed7",
+  "training_rows_sha256": "f4c4d0a592e740520d77920315645ce26fdc4ddd8d77aa8b14c3d96c8b130fd9",
+  "full_ranking_sha256": "ad73090120a13619c63b1ab82c3af32ed9bb9a30cca1d423d9b9acac5e0d8c85",
+  "reload_verification": {
+    "rows": 3434,
+    "scores_exactly_equal": true,
+    "order_exactly_equal": true,
+    "max_abs_score_difference": 0.0
+  },
+  "python_version": "3.12.16",
+  "dependencies": {
+    "lightgbm": "4.6.0",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0"
+  },
+  "top5": [
+    {
+      "rank": 1,
+      "symbol": "sz002474",
+      "name": "榕基软件",
+      "sector": "计算机",
+      "reference_raw_close": 6.94,
+      "v8_score": 77.07486164,
+      "v8_rank": 50,
+      "score": 1.275478094629069
+    },
+    {
+      "rank": 2,
+      "symbol": "sz000837",
+      "name": "秦川机床",
+      "sector": "机械设备",
+      "reference_raw_close": 14.62,
+      "v8_score": 79.34648995,
+      "v8_rank": 26,
+      "score": 1.2552223682585715
+    },
+    {
+      "rank": 3,
+      "symbol": "sz002235",
+      "name": "安妮股份",
+      "sector": "轻工制造",
+      "reference_raw_close": 7.99,
+      "v8_score": 84.49155258,
+      "v8_rank": 3,
+      "score": 1.0006255944275244
+    },
+    {
+      "rank": 4,
+      "symbol": "sz000573",
+      "name": "粤宏远Ａ",
+      "sector": "房地产",
+      "reference_raw_close": 7.28,
+      "v8_score": 76.31255462,
+      "v8_rank": 64,
+      "score": 0.9937985475496849
+    },
+    {
+      "rank": 5,
+      "symbol": "sh600868",
+      "name": "梅雁吉祥",
+      "sector": "公用事业",
+      "reference_raw_close": 2.89,
+      "v8_score": 85.32697349,
+      "v8_rank": 2,
+      "score": 0.9926201537657707
+    }
+  ],
+  "publication_status": "NOT_PUBLISHED",
+  "formal_total_return_status": "INCOMPLETE",
+  "new_train_rows": 3563,
+  "new_train_dates": [
+    "2026-12-22"
+  ],
+  "training_status": "TRAINED_AND_RELOAD_VERIFIED",
+  "train_dates": [
+    "2026-11-10",
+    "2026-11-13",
+    "2026-11-16",
+    "2026-11-17",
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-20",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-27",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-04",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-11",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-21",
+    "2026-12-22"
+  ],
+  "train_rows": 88672,
+  "train_date_count": 24,
+  "train_group_sizes": [
+    3857,
+    3806,
+    3795,
+    3777,
+    3771,
+    3756,
+    3747,
+    3734,
+    3729,
+    3695,
+    3696,
+    3699,
+    3695,
+    3644,
+    3646,
+    3652,
+    3656,
+    3638,
+    3635,
+    3638,
+    3625,
+    3623,
+    3595,
+    3563
+  ],
+  "train_latest_d5": "2026-12-28",
+  "train_latest_label_observed_at": "2026-12-29T02:10:51.988746+08:00",
+  "missing_training_labels_by_date": {
+    "2026-11-10": [
+      "sh600185",
+      "sz000635"
+    ],
+    "2026-11-13": [
+      "sh600567"
+    ],
+    "2026-11-16": [
+      "sh600567",
+      "sh603580",
+      "sz000892"
+    ],
+    "2026-11-17": [
+      "sh600567",
+      "sh603580",
+      "sz000892"
+    ],
+    "2026-11-18": [
+      "sh600567",
+      "sz000892",
+      "sz300670"
+    ],
+    "2026-11-19": [
+      "sz000892",
+      "sz300670"
+    ],
+    "2026-11-20": [
+      "sz000892",
+      "sz300670"
+    ],
+    "2026-11-24": [
+      "sh603030",
+      "sh688059",
+      "sz300663",
+      "sz300670"
+    ],
+    "2026-11-25": [
+      "sh603030",
+      "sh688059",
+      "sz300663"
+    ],
+    "2026-11-27": [
+      "sh603030",
+      "sh688059",
+      "sz300663"
+    ],
+    "2026-11-30": [
+      "sh688059",
+      "sz300663"
+    ],
+    "2026-12-01": [
+      "sh603778"
+    ],
+    "2026-12-02": [
+      "sh603778"
+    ],
+    "2026-12-04": [
+      "sh603778",
+      "sz301611"
+    ],
+    "2026-12-07": [
+      "sh603778",
+      "sh688130",
+      "sz301611"
+    ],
+    "2026-12-08": [
+      "sh688130",
+      "sz301611"
+    ],
+    "2026-12-09": [
+      "sh603183",
+      "sh688130",
+      "sh688311",
+      "sz301611"
+    ],
+    "2026-12-11": [
+      "sh603159",
+      "sh688130",
+      "sh688311",
+      "sz301073"
+    ],
+    "2026-12-14": [
+      "sh603159",
+      "sh688311",
+      "sz301073"
+    ],
+    "2026-12-15": [
+      "sh603360",
+      "sh688311",
+      "sz301073"
+    ],
+    "2026-12-16": [
+      "sh603360",
+      "sz000656",
+      "sz301073"
+    ],
+    "2026-12-17": [
+      "sh603360",
+      "sz000656"
+    ],
+    "2026-12-21": [
+      "sh603360",
+      "sz000656"
+    ],
+    "2026-12-22": [
+      "sz000656"
+    ]
+  },
+  "missing_training_labels_total": 59,
+  "feature_importance_gain": {
+    "r1": 304.423706009984,
+    "r3": 6.981543958187103,
+    "r5": 10.878872036933899,
+    "r20": 61.224262684583664,
+    "r60": 400.62104316055775,
+    "accel": 49.30572259426117,
+    "ma10_dist": 1110.3388828486204,
+    "ma20_slope": 72.91824559867382,
+    "breakout20": 18.940959841012955,
+    "drawdown20": 2.7340609580278397,
+    "prior_drawdown": 17.944640934467316,
+    "vol_contraction": 11.178756088018417,
+    "rv20": 159.83431148529053,
+    "range_contraction": 25.318992912769318,
+    "close_pos": 12.62362688779831,
+    "upper_wick": 172.89693802595139,
+    "vol_surge": 22.009285926818848,
+    "amt_ratio": 23.620042011141777,
+    "log_amt20": 52.979074865579605,
+    "up_amount_share": 4.1884119510650635,
+    "sector_r5": 20.657860845327377,
+    "sector_accel": 18.988018959760666,
+    "sector_breadth": 37.00729385018349,
+    "market_breadth": 0.0,
+    "market_median": 0.0,
+    "ignition": 0.27484700083732605,
+    "reversal": 0.37060800194740295,
+    "second_wave": 3.1301470398902893
+  }
+}
