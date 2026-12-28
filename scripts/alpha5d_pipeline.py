@@ -15,14 +15,20 @@ CALENDAR_SOURCE = 'https://www.sse.com.cn/disclosure/announcement/general/c/c_20
 HOLIDAYS_2026 = [('2026-01-01','2026-01-03'),('2026-02-15','2026-02-23'),
  ('2026-04-04','2026-04-06'),('2026-05-01','2026-05-05'),('2026-06-19','2026-06-21'),
  ('2026-09-25','2026-09-27'),('2026-10-01','2026-10-07')]
+# Official SSE notice 2026-12-23; SZSE English calendar agrees.
+CALENDAR_SOURCE_2027 = 'https://www.sse.com.cn/disclosure/announcement/general/c/c_20261223_10841920.shtml'
+HOLIDAYS_2027 = [('2027-01-01','2027-01-03'),('2027-02-05','2027-02-13'),
+ ('2027-04-03','2027-04-05'),('2027-05-01','2027-05-05'),('2027-06-09','2027-06-09'),
+ ('2027-09-15','2027-09-15'),('2027-10-01','2027-10-07')]
+CALENDARS = {2026: HOLIDAYS_2026, 2027: HOLIDAYS_2027}
 SINA = 'https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData'
 HEADERS = {'User-Agent':'Mozilla/5.0','Referer':'https://finance.sina.com.cn/'}
 
 def now(): return dt.datetime.now(TZ)
 def sha(obj): return hashlib.sha256(json.dumps(obj,ensure_ascii=False,sort_keys=True,separators=(',',':'),allow_nan=False).encode()).hexdigest()
 def trading(d):
-    if d.year != 2026: raise ValueError('Calendar year not verified; refresh official calendar')
-    return d.weekday()<5 and not any(a<=d.isoformat()<=b for a,b in HOLIDAYS_2026)
+    if d.year not in CALENDARS: raise ValueError('Calendar year not verified; refresh official calendar')
+    return d.weekday()<5 and not any(a<=d.isoformat()<=b for a,b in CALENDARS[d.year])
 def step(d, direction):
     d += dt.timedelta(days=direction)
     while not trading(d): d += dt.timedelta(days=direction)
@@ -526,7 +532,7 @@ def main():
     asof=step(fday,-1).isoformat();forecast=fday.isoformat();run_id=started.strftime('%Y%m%dT%H%M%S')
     run_dir=root/'runs'/run_id; manifest={'adapter_version':VERSION,'run_id':run_id,'stage':'market','started_at':started.isoformat(),
        'forecast_date':forecast,'previous_session':asof,'sessions':forecast_sessions(fday),
-       'calendar_source':CALENDAR_SOURCE,'status':'RUNNING','run_kind':'late_research' if started.time()>dt.time(8,50) else 'prefetch'}
+       'calendar_source':(CALENDAR_SOURCE_2027 if any(x.startswith('2027-') for x in forecast_sessions(fday)) else CALENDAR_SOURCE),'status':'RUNNING','run_kind':'late_research' if started.time()>dt.time(8,50) else 'prefetch'}
     atomic(root/'pipeline_status.json',manifest)
     try:
         rows=[];cover={}
