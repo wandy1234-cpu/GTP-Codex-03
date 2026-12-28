@@ -57,7 +57,15 @@ class CalendarTest(unittest.TestCase):
     def test_previous(self):self.assertEqual(p.step(dt.date(2026,10,8),-1).isoformat(),'2026-09-30')
     def test_five(self):self.assertEqual(p.forecast_sessions(dt.date(2026,10,9)),['2026-10-09','2026-10-12','2026-10-13','2026-10-14','2026-10-15'])
     def test_unknown_year(self):
-        with self.assertRaises(ValueError):p.trading(dt.date(2027,1,4))
+        with self.assertRaises(ValueError):p.trading(dt.date(2028,1,4))
+    def test_cross_year_five(self):
+        self.assertEqual(p.forecast_sessions(dt.date(2026,12,28)), ['2026-12-28','2026-12-29','2026-12-30','2026-12-31','2027-01-04'])
+        self.assertEqual(p.step(dt.date(2027,1,4),-1), dt.date(2026,12,31))
+    def test_2027_holidays(self):
+        for s in ('2027-01-01','2027-02-05','2027-02-12','2027-04-05','2027-05-05','2027-05-08','2027-06-09','2027-09-15','2027-10-07'):
+            self.assertFalse(p.trading(dt.date.fromisoformat(s)))
+        for s in ('2027-01-04','2027-02-15','2027-04-06','2027-05-06','2027-06-10','2027-09-16','2027-10-08'):
+            self.assertTrue(p.trading(dt.date.fromisoformat(s)))
     def test_morning_close(self):self.assertEqual(p.previous_close_day(dt.datetime(2026,10,9,9,40,tzinfo=p.TZ)).isoformat(),'2026-10-08')
     def test_after_close(self):self.assertEqual(p.previous_close_day(dt.datetime(2026,10,8,16,0,tzinfo=p.TZ)).isoformat(),'2026-10-08')
 class TransportTest(unittest.TestCase):
