@@ -1,0 +1,213 @@
+{
+  "forecast_date": "2026-12-29",
+  "previous_session": "2026-12-28",
+  "cutoff": "2026-12-29T08:50:00+08:00",
+  "reviewed_at": "2026-12-29T08:50:22+08:00",
+  "status": "POST_CUTOFF_RECORDED_PREOPEN_ASSESSMENT",
+  "source_commit": "7cf4581cf11dafaeb3c9fd6bd9b4b37d387444ed",
+  "artifact_id": 18073849022,
+  "input_sha256": "ab19a89939d3f36e0fd277c5c753a267f26d452c2d29487ab1e84d1c2edbc7fc",
+  "market": {
+    "raw_count": 5224,
+    "up": 1907,
+    "down": 3139,
+    "flat": 178,
+    "median_pct": -0.5105,
+    "up_at_least_5pct": 143,
+    "down_at_least_5pct": 193,
+    "amount_cny": 1134094835313,
+    "close_indices": {
+      "SSE": 3553.67,
+      "SZSE": 10274.88,
+      "CSI300": 3899.96,
+      "ChiNext": 2194.4,
+      "STAR50": 1212.07,
+      "CSI500": 6311.96,
+      "CSI1000": 5897.71
+    },
+    "previous_close_amount_change_pct_secondary": -7.49,
+    "source_scope": "raw SSE/SZSE source snapshot; secondary counts differ by one; not Heat eligible universe"
+  },
+  "market_prediction": {
+    "score": 36,
+    "weighted_sum": 36.2,
+    "components": [
+      36,
+      38,
+      35,
+      36,
+      35
+    ],
+    "weights": [
+      0.2,
+      0.25,
+      0.2,
+      0.25,
+      0.1
+    ],
+    "component_evidence": [
+      "Major indices mixed, CSI500 and STAR weak, turnover down 7.49%",
+      "1907/5224 up, 3139 down, median negative",
+      "143 >=5% vs 193 <=-5%; reported 54 limit up and 60 limit down",
+      "15/31 Shenwan industries up, construction materials/communications/steel leading; electronics and computer estimated outflow",
+      "US and HK tech weaker, SOX higher and A50 overnight rebound offset partially"
+    ],
+    "light": "RED_YELLOW",
+    "regime": "Narrow Leadership",
+    "confidence": "MEDIUM",
+    "risk_reference": "30% conservative research reference",
+    "uncalibrated": true
+  },
+  "sector": {
+    "classification": "Shenwan level 1, public data; separate from Eastmoney model taxonomy",
+    "up_count": 15,
+    "total_count": 31,
+    "strong": [
+      [
+        "建筑材料",
+        1.5
+      ],
+      [
+        "通信",
+        1.34
+      ],
+      [
+        "钢铁",
+        1.28
+      ]
+    ],
+    "weak": [
+      [
+        "汽车",
+        -1.59
+      ],
+      [
+        "农林牧渔",
+        -1.37
+      ],
+      [
+        "社会服务",
+        -1.37
+      ]
+    ],
+    "sector_capture": "PASS targeted top3 review, no extra event score"
+  },
+  "heat": {
+    "version": "Heat-v0.1",
+    "H_prev": "UNVERIFIED",
+    "H_forecast": "UNVERIFIED",
+    "reason": "strict non-ST/IPO/halt same-scope market denominator and 20-session turnover median not verified; no imputed value"
+  },
+  "evaluation": {
+    "status": "INCOMPLETE_CERTIFIED_TOTAL_RETURN_AND_EXACT_CAPTURE",
+    "basis": "Same subsequent adjusted-close vintage label_proxy from independently readback training matrix, not transaction P&L or certified total return",
+    "forecast_date": "2026-12-22",
+    "d5": "2026-12-28",
+    "coverage": {
+      "observed": 3563,
+      "eligible": 3564,
+      "missing_codes": [
+        "sz000656"
+      ]
+    },
+    "v9": {
+      "mean_pct": -2.223201288496094,
+      "median_pct": -12.64137437365783,
+      "returns_pct": {
+        "sz000573": 30.4659,
+        "sz000796": -15.0538,
+        "sz002583": -19.8582,
+        "sh603712": 5.9713,
+        "sz002432": -12.6414
+      },
+      "observed_ranks": {
+        "sz000573": 3,
+        "sz000796": 3264,
+        "sz002583": 3491,
+        "sh603712": 131,
+        "sz002432": 2961
+      },
+      "observed_top5": 1,
+      "observed_top20": 1
+    },
+    "v8": {
+      "mean_pct": -2.1538479853281816,
+      "median_pct": 2.46360582306832
+    },
+    "momentum20": {
+      "mean_pct": -9.271314284454288
+    },
+    "pool": {
+      "mean_pct": -6.423857653743131,
+      "median_pct": -6.9078947368421
+    },
+    "missed_winners": [
+      {
+        "symbol": "sz300488",
+        "old_v9_rank": 102,
+        "proxy_pct": 36.9079
+      },
+      {
+        "symbol": "sz000837",
+        "old_v9_rank": 498,
+        "proxy_pct": 34.375
+      },
+      {
+        "symbol": "sz000888",
+        "old_v9_rank": 11,
+        "proxy_pct": 29.1009
+      },
+      {
+        "symbol": "sz000795",
+        "old_v9_rank": 3052,
+        "proxy_pct": 27.458
+      }
+    ],
+    "stage": [
+      {
+        "forecast_date": "2026-12-23",
+        "day": "D4",
+        "mean_pct": -7.983869,
+        "median_pct": -9.993108
+      },
+      {
+        "forecast_date": "2026-12-24",
+        "day": "D3",
+        "mean_pct": -3.629353,
+        "median_pct": -6.869221
+      },
+      {
+        "forecast_date": "2026-12-25",
+        "day": "D2",
+        "mean_pct": 1.229384,
+        "median_pct": -1.548387
+      }
+    ],
+    "dec28_cohort": "NOT_FOUND on main at current read, no fabricated D1",
+    "actual_fills": "UNVERIFIED"
+  },
+  "iteration": {
+    "status": "PROPOSED_NOT_IMPLEMENTED",
+    "finding": "12/22 observed top5/20 1/5, but median loss 12.64%; today's four limit-up names remain highly concentrated in short-term momentum risk. V9 did not beat V8 on this observed cohort, did beat MOM20 and equal-weight pool; one cohort is insufficient. No weight change.",
+    "hypothesis": "Shadow evaluate net executable return/turnover, early ignition versus post-limit continuation by market regime, compare fixed V8,V9,MOM20 on date blocks and no look-ahead; keep research objective and old immutable results."
+  },
+  "source_urls": [
+    "https://m.21jingji.com/article/20261228/herald/5688316c5555bf41227fc816e3a8c4df.html",
+    "https://finance.eastmoney.com/a/202612283965700720.html",
+    "https://stcn.com/article/detail/4398498.html",
+    "https://finance.eastmoney.com/a/202612283965678029.html",
+    "https://finance.sina.com.cn/stock/cpbd/2026-12-29/doc-inkftyru1355259.shtml",
+    "https://api3.cls.cn/share/article/2575050?app=&os=CailianpressWeb&sv=831",
+    "https://m.cls.cn/telegraph?id=1233266",
+    "https://gss.mof.gov.cn/gzdt/zhengcejiedu/202612/t20261228_4007459.htm",
+    "https://news.bjd.com.cn/2026/12/28/12084461.shtml",
+    "https://www.cfi.net.cn/p20261228003165.html",
+    "https://ca.investing.com/news/stock-market-news/us-removes-cxmt-from-pentagons-list-chinese-military-companies-notice-shows-5029784",
+    "https://aqygzj.mofcom.gov.cn/zhxx/art/2026/art_03fdc8fcba2344d696edeece69518770.html",
+    "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80419778&gather=1&id=12786280",
+    "https://www.sec.gov/Archives/edgar/data/1713863/000121390026132785/ea031662901ex99-1.htm"
+  ],
+  "publication_commit": "43696cf58629f84aafad3a850a4109daf3e1abdc",
+  "confirm_commit": "b2409bbd445ab02f34c99eb1e50570450d602751",
+  "private_holdings_in_public": false
+}
