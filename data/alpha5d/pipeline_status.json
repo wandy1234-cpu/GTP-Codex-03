@@ -1,8 +1,8 @@
 {
   "adapter_version": "alpha5d-pipeline-1.1.2",
-  "run_id": "20261231T113147",
+  "run_id": "20261231T134623",
   "stage": "industry",
-  "started_at": "2026-12-31T11:31:47.981741+08:00",
+  "started_at": "2026-12-31T13:46:23.569571+08:00",
   "forecast_date": "2026-12-31",
   "previous_session": "2026-12-30",
   "sessions": [
@@ -428,7 +428,7 @@
   "failed_stage": "industry",
   "error": "ValueError: All coherent industry sources incomplete: [{\"source\": \"Eastmoney first-level industry\", \"error\": \"Industry/profile access failed: [{'url': 'https://82.push2.eastmoney.com/api/qt/clist/get?pn=3&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90+t%3A2+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://79.push2.eastmoney.com/api/qt/clist/get?pn=3&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90+t%3A2+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'RemoteDisconnected: Remote end closed connection without response'}, {'url': 'https://push2.eastmoney.com/api/qt/clist/get?pn=3&pz=100&po=0&np=1&fltt=2&invt=2&fid=f12&fs=m%3A90+t%3A2+f%3A%2150&fields=f12%2Cf13%2Cf14', 'error': 'HTTPError: HTTP Error 502: Bad Gateway'}]\"}, {\"source\": \"Sina industry\", \"error\": \"Industry map incomplete: 2633 missing; first=['sh600025', 'sh600032', 'sh600071', 'sh600158', 'sh600392', 'sh600661', 'sh600679', 'sh600901', 'sh600903', 'sh600905', 'sh600906', 'sh600908', 'sh600909', 'sh600916', 'sh600918', 'sh600919', 'sh600925', 'sh600926', 'sh600927', 'sh600928']\"}]",
   "formal_top5_allowed": false,
-  "ended_at": "2026-12-31T11:32:10.364429+08:00",
+  "ended_at": "2026-12-31T13:46:49.509097+08:00",
   "retrieval_progress": {
     "attempted": 9,
     "succeeded": 9,
@@ -437,12 +437,12 @@
     "circuit_open": false,
     "circuit_scope": "per_provider_only",
     "last_error": null,
-    "recorded_at": "2026-12-31T11:32:10.365157+08:00"
+    "recorded_at": "2026-12-31T13:46:49.510046+08:00"
   },
   "cached_history_files": 5029,
-  "workflow_run_id": "52894255700",
+  "workflow_run_id": "52910749162",
   "workflow_run_attempt": "1",
-  "evidence_artifact_name": "alpha5d-public-evidence-52894255700-1",
-  "source_commit": "e6e4d4ce54ee320fbaacd70fc9e99d82a42d01ad",
-  "persisted_at": "2026-12-31T03:33:58.818681+00:00"
+  "evidence_artifact_name": "alpha5d-public-evidence-52910749162-1",
+  "source_commit": "6b1ac4ad191ecfbe1891e5fa19ae02099b2f96d6",
+  "persisted_at": "2026-12-31T05:48:43.631387+00:00"
 }
