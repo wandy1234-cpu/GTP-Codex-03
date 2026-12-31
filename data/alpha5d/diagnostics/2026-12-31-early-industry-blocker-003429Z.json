@@ -1,0 +1,106 @@
+{
+  "forecast_date": "2026-12-31",
+  "previous_session": "2026-12-30",
+  "sessions": [
+    "2026-12-31",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06",
+    "2027-01-07"
+  ],
+  "actual_start": "2026-12-31T08:30:29+08:00",
+  "observed_at": "2026-12-31T08:34:29+08:00",
+  "cutoff": "2026-12-31T08:50:00+08:00",
+  "cutoff_reached": false,
+  "run_kind": "scheduled_attempt_unfinished_before_cutoff",
+  "is_0850_live_prediction": false,
+  "formal_top5": "NO RANK 0/5 in this attempt; final cutoff state unknown",
+  "source_repo_commit": "c3230eba255ce7bbdfc5a2d8a88a77c499cb9348",
+  "workflow_run_id": 52781330331,
+  "workflow_run_attempt": 1,
+  "retry": {
+    "accepted": true,
+    "attempt": 2,
+    "last_status": "in_progress"
+  },
+  "coverage": {
+    "raw": 5224,
+    "pages": 54,
+    "missing_pages": 0,
+    "frozen_samples": 20,
+    "history": 5029,
+    "industry_required": 5020,
+    "sina_missing": 2633,
+    "eligible": null
+  },
+  "failure": {
+    "stage": "industry",
+    "reason": "Eastmoney BK1216 p6, BK1206 p2, BK1205 p6, BK1201 p4 RemoteDisconnected or HTTP502; latest published complete snapshot 2026-12-22 expired; direct web retrieval unavailable; verified directory, ranking/review and formal publication not found",
+    "code_changed": false
+  },
+  "market": {
+    "components": [
+      48,
+      23,
+      22,
+      37,
+      25
+    ],
+    "weights": [
+      0.2,
+      0.25,
+      0.2,
+      0.25,
+      0.1
+    ],
+    "weighted_sum": 31.5,
+    "score": 32,
+    "light": "RED",
+    "status": "EARLY_ASSESSMENT_NOT_0850_FROZEN",
+    "breadth": {
+      "up": 1304,
+      "down": 3837,
+      "flat": 83,
+      "median": -1.7875,
+      "ge5": 109,
+      "le5": 473,
+      "amount_cny": 1249793243890
+    },
+    "sources": [
+      "https://www.stcn.com/quotes/index/sh000001.html",
+      "https://www.jiemian.com/article/15505658.html",
+      "https://finance.eastmoney.com/a/202612303967964748.html",
+      "https://finance.ifeng.com/c/8zIO3fL5p9F",
+      "https://www.xinhuanet.com/20261230/b39dd34c8cb04628bc356beae50f70d6/c.html"
+    ],
+    "heat": "UNVERIFIED strict filter and same-scope 20-day turnover"
+  },
+  "evaluation": {
+    "date": "2026-12-24",
+    "basis": "RAW_CLOSE_PROXY_NOT_TOTAL_RETURN",
+    "source_dates": [
+      "2026-12-23",
+      "2026-12-30"
+    ],
+    "eligible": 3529,
+    "observed": 3529,
+    "v9_mean": -1.8781421248,
+    "v9_median": -2.027027027,
+    "v8_mean": -2.5282853727,
+    "mom20_mean": 1.6307071012,
+    "pool_mean": -3.30978617,
+    "v9_observed_ranks": [
+      61,
+      3151,
+      212,
+      1386,
+      3450
+    ],
+    "top5": 0,
+    "top20": 0,
+    "formal_total_return": "INCOMPLETE",
+    "dec25_D4": 2.0032997386,
+    "dec29_D2": 0.8086199732
+  },
+  "private_holdings_in_public": false
+}
