@@ -1,107 +1,11 @@
 {
   "schema_version": "2.6.0",
-  "generated_at_beijing": "2026-12-31T16:16:44.458141+08:00",
-  "run_id": "52929613269",
-  "commit": "cdb27f6adc5806582fd415ba275d56da391b80c9",
+  "generated_at_beijing": "2026-12-31T16:48:08.979910+08:00",
+  "run_id": "52933871934",
+  "commit": "d51d94f2d7ad6fd6b85daa8a1002ad50ec461293",
   "market_phase": "CLOSED",
   "personal_candidate_gates": {},
   "watch_candidate_gates": {
-    "sh589720": {
-      "health": "NOT_LIVE",
-      "market_phase": "CLOSED",
-      "minute_gate": {
-        "security_date": "20261231",
-        "last_continuous_minute": "2026-12-31T15:00:00+08:00",
-        "fresh_for_live": false,
-        "vwap": 0.71838611,
-        "volume_unit": "lot_100_shares",
-        "amount_unit": "CNY",
-        "excluded_out_of_session_rows": [
-          "1506",
-          "1507",
-          "1508",
-          "1509",
-          "1510",
-          "1511",
-          "1512",
-          "1513",
-          "1514",
-          "1515",
-          "1516",
-          "1517",
-          "1518",
-          "1519",
-          "1520",
-          "1521",
-          "1522",
-          "1523",
-          "1524",
-          "1525",
-          "1526",
-          "1527",
-          "1528",
-          "1529",
-          "1530"
-        ],
-        "anomalies": [],
-        "sampled_prices_are_not_true_intraminute_ohlc": true
-      },
-      "independent_quote_agrees": true,
-      "true_5m_15m_ohlc_ready": true,
-      "daily_sequence_ready": true,
-      "live_action_allowed": false,
-      "official_iopv_verified": null,
-      "premium_action_allowed": null,
-      "true_5m_15m_ohlc_time_verified": false
-    },
-    "sh518880": {
-      "health": "NOT_LIVE",
-      "market_phase": "CLOSED",
-      "minute_gate": {
-        "security_date": "20261231",
-        "last_continuous_minute": "2026-12-31T15:00:00+08:00",
-        "fresh_for_live": false,
-        "vwap": 7.25763633,
-        "volume_unit": "lot_100_shares",
-        "amount_unit": "CNY",
-        "excluded_out_of_session_rows": [
-          "1506",
-          "1507",
-          "1508",
-          "1509",
-          "1510",
-          "1511",
-          "1512",
-          "1513",
-          "1514",
-          "1515",
-          "1516",
-          "1517",
-          "1518",
-          "1519",
-          "1520",
-          "1521",
-          "1522",
-          "1523",
-          "1524",
-          "1525",
-          "1526",
-          "1527",
-          "1528",
-          "1529",
-          "1530"
-        ],
-        "anomalies": [],
-        "sampled_prices_are_not_true_intraminute_ohlc": true
-      },
-      "independent_quote_agrees": true,
-      "true_5m_15m_ohlc_ready": true,
-      "daily_sequence_ready": true,
-      "live_action_allowed": false,
-      "official_iopv_verified": false,
-      "premium_action_allowed": false,
-      "true_5m_15m_ohlc_time_verified": false
-    },
     "sh688331": {
       "health": "NOT_LIVE",
       "market_phase": "CLOSED",
@@ -144,8 +48,56 @@
         ],
         "sampled_prices_are_not_true_intraminute_ohlc": true
       },
-      "independent_quote_agrees": true,
-      "true_5m_15m_ohlc_ready": true,
+      "independent_quote_agrees": false,
+      "true_5m_15m_ohlc_ready": false,
+      "daily_sequence_ready": true,
+      "live_action_allowed": false,
+      "official_iopv_verified": null,
+      "premium_action_allowed": null,
+      "true_5m_15m_ohlc_time_verified": false
+    },
+    "sh603993": {
+      "health": "NOT_LIVE",
+      "market_phase": "CLOSED",
+      "minute_gate": {
+        "security_date": "20261231",
+        "last_continuous_minute": "2026-12-31T15:00:00+08:00",
+        "fresh_for_live": false,
+        "vwap": 13.09338173,
+        "volume_unit": "lot_100_shares",
+        "amount_unit": "CNY",
+        "excluded_out_of_session_rows": [
+          "1506",
+          "1507",
+          "1508",
+          "1509",
+          "1510",
+          "1511",
+          "1512",
+          "1513",
+          "1514",
+          "1515",
+          "1516",
+          "1517",
+          "1518",
+          "1519",
+          "1520",
+          "1521",
+          "1522",
+          "1523",
+          "1524",
+          "1525",
+          "1526",
+          "1527",
+          "1528",
+          "1529",
+          "1530"
+        ],
+        "anomalies": [],
+        "sampled_prices_are_not_true_intraminute_ohlc": true
+      },
+      "independent_quote_agrees": false,
+      "true_5m_15m_ohlc_ready": false,
       "daily_sequence_ready": true,
       "live_action_allowed": false,
       "official_iopv_verified": null,
@@ -192,70 +144,22 @@
         "anomalies": [],
         "sampled_prices_are_not_true_intraminute_ohlc": true
       },
-      "independent_quote_agrees": true,
-      "true_5m_15m_ohlc_ready": true,
+      "independent_quote_agrees": false,
+      "true_5m_15m_ohlc_ready": false,
       "daily_sequence_ready": true,
       "live_action_allowed": false,
       "official_iopv_verified": false,
       "premium_action_allowed": false,
       "true_5m_15m_ohlc_time_verified": false
     },
-    "sh603993": {
+    "sh589720": {
       "health": "NOT_LIVE",
       "market_phase": "CLOSED",
       "minute_gate": {
         "security_date": "20261231",
         "last_continuous_minute": "2026-12-31T15:00:00+08:00",
         "fresh_for_live": false,
-        "vwap": 13.09338173,
-        "volume_unit": "lot_100_shares",
-        "amount_unit": "CNY",
-        "excluded_out_of_session_rows": [
-          "1506",
-          "1507",
-          "1508",
-          "1509",
-          "1510",
-          "1511",
-          "1512",
-          "1513",
-          "1514",
-          "1515",
-          "1516",
-          "1517",
-          "1518",
-          "1519",
-          "1520",
-          "1521",
-          "1522",
-          "1523",
-          "1524",
-          "1525",
-          "1526",
-          "1527",
-          "1528",
-          "1529",
-          "1530"
-        ],
-        "anomalies": [],
-        "sampled_prices_are_not_true_intraminute_ohlc": true
-      },
-      "independent_quote_agrees": true,
-      "true_5m_15m_ohlc_ready": true,
-      "daily_sequence_ready": true,
-      "live_action_allowed": false,
-      "official_iopv_verified": null,
-      "premium_action_allowed": null,
-      "true_5m_15m_ohlc_time_verified": false
-    },
-    "sz002493": {
-      "health": "NOT_LIVE",
-      "market_phase": "CLOSED",
-      "minute_gate": {
-        "security_date": "20261231",
-        "last_continuous_minute": "2026-12-31T15:00:00+08:00",
-        "fresh_for_live": false,
-        "vwap": 11.52489057,
+        "vwap": 0.71838611,
         "volume_unit": "lot_100_shares",
         "amount_unit": "CNY",
         "excluded_out_of_session_rows": [
@@ -296,14 +200,62 @@
       "premium_action_allowed": null,
       "true_5m_15m_ohlc_time_verified": false
     },
-    "sz300779": {
+    "sh518880": {
       "health": "NOT_LIVE",
       "market_phase": "CLOSED",
       "minute_gate": {
         "security_date": "20261231",
         "last_continuous_minute": "2026-12-31T15:00:00+08:00",
         "fresh_for_live": false,
-        "vwap": 33.38907536,
+        "vwap": 7.25763633,
+        "volume_unit": "lot_100_shares",
+        "amount_unit": "CNY",
+        "excluded_out_of_session_rows": [
+          "1506",
+          "1507",
+          "1508",
+          "1509",
+          "1510",
+          "1511",
+          "1512",
+          "1513",
+          "1514",
+          "1515",
+          "1516",
+          "1517",
+          "1518",
+          "1519",
+          "1520",
+          "1521",
+          "1522",
+          "1523",
+          "1524",
+          "1525",
+          "1526",
+          "1527",
+          "1528",
+          "1529",
+          "1530"
+        ],
+        "anomalies": [],
+        "sampled_prices_are_not_true_intraminute_ohlc": true
+      },
+      "independent_quote_agrees": false,
+      "true_5m_15m_ohlc_ready": false,
+      "daily_sequence_ready": true,
+      "live_action_allowed": false,
+      "official_iopv_verified": false,
+      "premium_action_allowed": false,
+      "true_5m_15m_ohlc_time_verified": false
+    },
+    "sz002493": {
+      "health": "NOT_LIVE",
+      "market_phase": "CLOSED",
+      "minute_gate": {
+        "security_date": "20261231",
+        "last_continuous_minute": "2026-12-31T15:00:00+08:00",
+        "fresh_for_live": false,
+        "vwap": 11.52489057,
         "volume_unit": "lot_100_shares",
         "amount_unit": "CNY",
         "excluded_out_of_session_rows": [
@@ -391,12 +343,60 @@
       "official_iopv_verified": null,
       "premium_action_allowed": null,
       "true_5m_15m_ohlc_time_verified": false
+    },
+    "sz300779": {
+      "health": "NOT_LIVE",
+      "market_phase": "CLOSED",
+      "minute_gate": {
+        "security_date": "20261231",
+        "last_continuous_minute": "2026-12-31T15:00:00+08:00",
+        "fresh_for_live": false,
+        "vwap": 33.38907536,
+        "volume_unit": "lot_100_shares",
+        "amount_unit": "CNY",
+        "excluded_out_of_session_rows": [
+          "1506",
+          "1507",
+          "1508",
+          "1509",
+          "1510",
+          "1511",
+          "1512",
+          "1513",
+          "1514",
+          "1515",
+          "1516",
+          "1517",
+          "1518",
+          "1519",
+          "1520",
+          "1521",
+          "1522",
+          "1523",
+          "1524",
+          "1525",
+          "1526",
+          "1527",
+          "1528",
+          "1529",
+          "1530"
+        ],
+        "anomalies": [],
+        "sampled_prices_are_not_true_intraminute_ohlc": true
+      },
+      "independent_quote_agrees": false,
+      "true_5m_15m_ohlc_ready": false,
+      "daily_sequence_ready": true,
+      "live_action_allowed": false,
+      "official_iopv_verified": null,
+      "premium_action_allowed": null,
+      "true_5m_15m_ohlc_time_verified": false
     }
   },
   "coverage": {
     "universe": {
       "schema_version": "2.6.0",
-      "captured_at_beijing": "2026-12-31T16:15:30.826969+08:00",
+      "captured_at_beijing": "2026-12-31T16:46:32.639165+08:00",
       "nodes": {
         "sh_a": {
           "successful_pages": [
@@ -489,143 +489,83 @@
       "stratified_checks": [
         {
           "symbol": "sh688033",
-          "tencent_time": "2026-12-31T16:14:42+08:00",
-          "sina_ticktime": "15:00:00",
-          "same_time_gate": false,
-          "price_agrees": true
+          "refresh_required": true
         },
         {
           "symbol": "sh600007",
-          "tencent_time": "2026-12-31T16:14:59+08:00",
-          "sina_ticktime": "15:00:02",
-          "same_time_gate": false,
-          "price_agrees": true
+          "refresh_required": true
         },
         {
           "symbol": "sh605298",
-          "tencent_time": "2026-12-31T16:14:50+08:00",
-          "sina_ticktime": "15:00:02",
-          "same_time_gate": false,
-          "price_agrees": true
+          "refresh_required": true
         },
         {
           "symbol": "sh600396",
-          "tencent_time": "2026-12-31T16:14:55+08:00",
-          "sina_ticktime": "15:34:58",
-          "same_time_gate": false,
-          "price_agrees": true
+          "refresh_required": true
         },
         {
           "symbol": "sh603325",
-          "tencent_time": "2026-12-31T16:14:34+08:00",
-          "sina_ticktime": "15:00:01",
-          "same_time_gate": false,
-          "price_agrees": true
+          "refresh_required": true
         },
         {
           "symbol": "sh601890",
-          "tencent_time": "2026-12-31T16:14:46+08:00",
-          "sina_ticktime": "15:34:58",
-          "same_time_gate": false,
-          "price_agrees": true
+          "refresh_required": true
         },
         {
           "symbol": "sh600783",
-          "tencent_time": "2026-12-31T16:14:46+08:00",
-          "sina_ticktime": "15:34:58",
-          "same_time_gate": false,
-          "price_agrees": true
+          "refresh_required": true
         },
         {
           "symbol": "sh603160",
-          "tencent_time": "2026-12-31T16:14:53+08:00",
-          "sina_ticktime": "15:34:58",
-          "same_time_gate": false,
-          "price_agrees": true
+          "refresh_required": true
         },
         {
           "symbol": "sh601238",
-          "tencent_time": "2026-12-31T16:14:49+08:00",
-          "sina_ticktime": "15:34:58",
-          "same_time_gate": false,
-          "price_agrees": true
+          "refresh_required": true
         },
         {
           "symbol": "sh688607",
-          "tencent_time": "2026-12-31T16:15:00+08:00",
-          "sina_ticktime": "15:34:58",
-          "same_time_gate": false,
-          "price_agrees": true
+          "refresh_required": true
         },
         {
           "symbol": "sz300044",
-          "tencent_time": "2026-12-31T16:14:18+08:00",
-          "sina_ticktime": "15:35:15",
-          "same_time_gate": false,
-          "price_agrees": true
+          "refresh_required": true
         },
         {
           "symbol": "sz300791",
-          "tencent_time": "2026-12-31T16:14:54+08:00",
-          "sina_ticktime": "15:35:30",
-          "same_time_gate": false,
-          "price_agrees": true
+          "refresh_required": true
         },
         {
           "symbol": "sz002612",
-          "tencent_time": "2026-12-31T16:14:21+08:00",
-          "sina_ticktime": "15:35:15",
-          "same_time_gate": false,
-          "price_agrees": true
+          "refresh_required": true
         },
         {
           "symbol": "sz000860",
-          "tencent_time": "2026-12-31T16:14:27+08:00",
-          "sina_ticktime": "15:35:15",
-          "same_time_gate": false,
-          "price_agrees": true
+          "refresh_required": true
         },
         {
           "symbol": "sz001896",
-          "tencent_time": "2026-12-31T16:14:30+08:00",
-          "sina_ticktime": "15:35:30",
-          "same_time_gate": false,
-          "price_agrees": true
+          "refresh_required": true
         },
         {
           "symbol": "sz000663",
-          "tencent_time": "2026-12-31T16:14:30+08:00",
-          "sina_ticktime": "15:35:30",
-          "same_time_gate": false,
-          "price_agrees": true
+          "refresh_required": true
         },
         {
           "symbol": "sz002364",
-          "tencent_time": "2026-12-31T16:14:45+08:00",
-          "sina_ticktime": "15:35:45",
-          "same_time_gate": false,
-          "price_agrees": true
+          "refresh_required": true
         },
         {
           "symbol": "sz001270",
-          "tencent_time": "2026-12-31T16:14:30+08:00",
-          "sina_ticktime": "15:35:30",
-          "same_time_gate": false,
-          "price_agrees": true
+          "refresh_required": true
         },
         {
           "symbol": "sz000681",
-          "tencent_time": "2026-12-31T16:14:21+08:00",
-          "sina_ticktime": "15:35:15",
-          "same_time_gate": false,
-          "price_agrees": true
+          "refresh_required": true
         },
         {
           "symbol": "sz301698",
-          "tencent_time": "2026-12-31T16:14:45+08:00",
-          "sina_ticktime": "15:35:15",
-          "same_time_gate": false,
-          "price_agrees": true
+          "refresh_required": true
         }
       ],
       "security_dates_from_samples": [
@@ -634,8 +574,82 @@
       "complete_pagination": true,
       "stock_pick_gate": "VERIFIED_CLOSED_DATASET",
       "point_in_time_note": "Consumer must verify dataset security date and cutoff; retrieval time is not trade time.",
+      "pagination_recovery": {
+        "started_at_beijing": "2026-12-31T16:48:09.069403+08:00",
+        "completed_at_beijing": "2026-12-31T16:48:23.173178+08:00",
+        "recovered_pages": [
+          {
+            "node": "sz_a",
+            "page": 18,
+            "row_count": 100
+          },
+          {
+            "node": "sz_a",
+            "page": 19,
+            "row_count": 100
+          },
+          {
+            "node": "sz_a",
+            "page": 20,
+            "row_count": 100
+          },
+          {
+            "node": "sz_a",
+            "page": 21,
+            "row_count": 100
+          },
+          {
+            "node": "sz_a",
+            "page": 22,
+            "row_count": 100
+          },
+          {
+            "node": "sz_a",
+            "page": 23,
+            "row_count": 100
+          },
+          {
+            "node": "sz_a",
+            "page": 24,
+            "row_count": 100
+          },
+          {
+            "node": "sz_a",
+            "page": 25,
+            "row_count": 100
+          },
+          {
+            "node": "sz_a",
+            "page": 26,
+            "row_count": 100
+          },
+          {
+            "node": "sz_a",
+            "page": 27,
+            "row_count": 100
+          },
+          {
+            "node": "sz_a",
+            "page": 28,
+            "row_count": 100
+          },
+          {
+            "node": "sz_a",
+            "page": 29,
+            "row_count": 100
+          },
+          {
+            "node": "sz_a",
+            "page": 30,
+            "row_count": 7
+          }
+        ],
+        "same_stable_window": true,
+        "original_capture_time_preserved": true,
+        "independent_frozen_checks_required": true
+      },
       "frozen_verification": {
-        "checked_at_beijing": "2026-12-31T16:16:50.214123+08:00",
+        "checked_at_beijing": "2026-12-31T16:48:27.816745+08:00",
         "cutoff_hhmm": "1500",
         "security_date": "20261231",
         "sample_count": 20,
@@ -652,7 +666,7 @@
             "daily_close": 21.69,
             "daily_close_checked": true,
             "daily_close_agrees": true,
-            "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh600007&_ts=1798705005597",
+            "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh600007&_ts=1798706903912",
             "symbol": "sh600007",
             "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sh600007,day,,,5,qfq",
             "tencent_snapshot_update_time": "2026-12-31T16:14:59+08:00"
@@ -668,7 +682,7 @@
             "daily_close": 7.15,
             "daily_close_checked": true,
             "daily_close_agrees": true,
-            "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh600396&_ts=1798705005598",
+            "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh600396&_ts=1798706903912",
             "symbol": "sh600396",
             "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sh600396,day,,,5,qfq",
             "tencent_snapshot_update_time": "2026-12-31T16:14:55+08:00"
@@ -684,7 +698,7 @@
             "daily_close": 11.61,
             "daily_close_checked": true,
             "daily_close_agrees": true,
-            "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh600783&_ts=1798705005598",
+            "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh600783&_ts=1798706903913",
             "symbol": "sh600783",
             "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sh600783,day,,,5,qfq",
             "tencent_snapshot_update_time": "2026-12-31T16:14:46+08:00"
@@ -700,7 +714,7 @@
             "daily_close": 4.2,
             "daily_close_checked": true,
             "daily_close_agrees": true,
-            "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh601238&_ts=1798705007148",
+            "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh601238&_ts=1798706905428",
             "symbol": "sh601238",
             "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sh601238,day,,,5,qfq",
             "tencent_snapshot_update_time": "2026-12-31T16:14:49+08:00"
@@ -716,7 +730,7 @@
             "daily_close": 7.79,
             "daily_close_checked": true,
             "daily_close_agrees": true,
-            "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh601890&_ts=1798705005598",
+            "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh601890&_ts=1798706903913",
             "symbol": "sh601890",
             "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sh601890,day,,,5,qfq",
             "tencent_snapshot_update_time": "2026-12-31T16:14:46+08:00"
@@ -732,7 +746,7 @@
             "daily_close": 51.37,
             "daily_close_checked": true,
             "daily_close_agrees": true,
-            "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh603160&_ts=1798705005599",
+            "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh603160&_ts=1798706903913",
             "symbol": "sh603160",
             "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sh603160,day,,,5,qfq",
             "tencent_snapshot_update_time": "2026-12-31T16:14:53+08:00"
@@ -748,7 +762,7 @@
             "daily_close": 45.4,
             "daily_close_checked": true,
             "daily_close_agrees": true,
-            "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh603325&_ts=1798705005598",
+            "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh603325&_ts=1798706903913",
             "symbol": "sh603325",
             "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sh603325,day,,,5,qfq",
             "tencent_snapshot_update_time": "2026-12-31T16:14:34+08:00"
@@ -764,7 +778,7 @@
             "daily_close": 33.36,
             "daily_close_checked": true,
             "daily_close_agrees": true,
-            "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh605298&_ts=1798705005597",
+            "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh605298&_ts=1798706903912",
             "symbol": "sh605298",
             "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sh605298,day,,,5,qfq",
             "tencent_snapshot_update_time": "2026-12-31T16:14:50+08:00"
@@ -780,7 +794,7 @@
             "daily_close": 1.88,
             "daily_close_checked": true,
             "daily_close_agrees": true,
-            "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh688033&_ts=1798705005597",
+            "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh688033&_ts=1798706903912",
             "symbol": "sh688033",
             "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sh688033,day,,,5,qfq",
             "tencent_snapshot_update_time": "2026-12-31T16:14:42+08:00"
@@ -796,7 +810,7 @@
             "daily_close": 42.23,
             "daily_close_checked": true,
             "daily_close_agrees": true,
-            "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh688607&_ts=1798705007155",
+            "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sh688607&_ts=1798706905429",
             "symbol": "sh688607",
             "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sh688607,day,,,5,qfq",
             "tencent_snapshot_update_time": "2026-12-31T16:15:00+08:00"
@@ -812,7 +826,7 @@
             "daily_close": 4.08,
             "daily_close_checked": true,
             "daily_close_agrees": true,
-            "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz000663&_ts=1798705007165",
+            "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz000663&_ts=1798706905434",
             "symbol": "sz000663",
             "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sz000663,day,,,5,qfq",
             "tencent_snapshot_update_time": "2026-12-31T16:14:30+08:00"
@@ -828,7 +842,7 @@
             "daily_close": 13.74,
             "daily_close_checked": true,
             "daily_close_agrees": true,
-            "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz000681&_ts=1798705008700",
+            "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz000681&_ts=1798706906761",
             "symbol": "sz000681",
             "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sz000681,day,,,5,qfq",
             "tencent_snapshot_update_time": "2026-12-31T16:14:21+08:00"
@@ -844,7 +858,7 @@
             "daily_close": 10.36,
             "daily_close_checked": true,
             "daily_close_agrees": true,
-            "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz000860&_ts=1798705007158",
+            "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz000860&_ts=1798706905431",
             "symbol": "sz000860",
             "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sz000860,day,,,5,qfq",
             "tencent_snapshot_update_time": "2026-12-31T16:14:27+08:00"
@@ -860,7 +874,7 @@
             "daily_close": 79.53,
             "daily_close_checked": true,
             "daily_close_agrees": true,
-            "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz001270&_ts=1798705008698",
+            "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz001270&_ts=1798706906761",
             "symbol": "sz001270",
             "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sz001270,day,,,5,qfq",
             "tencent_snapshot_update_time": "2026-12-31T16:14:30+08:00"
@@ -876,7 +890,7 @@
             "daily_close": 7.12,
             "daily_close_checked": true,
             "daily_close_agrees": true,
-            "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz001896&_ts=1798705007164",
+            "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz001896&_ts=1798706905432",
             "symbol": "sz001896",
             "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sz001896,day,,,5,qfq",
             "tencent_snapshot_update_time": "2026-12-31T16:14:30+08:00"
@@ -892,7 +906,7 @@
             "daily_close": 20.78,
             "daily_close_checked": true,
             "daily_close_agrees": true,
-            "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz002364&_ts=1798705008698",
+            "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz002364&_ts=1798706906755",
             "symbol": "sz002364",
             "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sz002364,day,,,5,qfq",
             "tencent_snapshot_update_time": "2026-12-31T16:14:45+08:00"
@@ -908,7 +922,7 @@
             "daily_close": 17.28,
             "daily_close_checked": true,
             "daily_close_agrees": true,
-            "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz002612&_ts=1798705007158",
+            "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz002612&_ts=1798706905431",
             "symbol": "sz002612",
             "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sz002612,day,,,5,qfq",
             "tencent_snapshot_update_time": "2026-12-31T16:14:21+08:00"
@@ -924,7 +938,7 @@
             "daily_close": 0.3,
             "daily_close_checked": true,
             "daily_close_agrees": true,
-            "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz300044&_ts=1798705007156",
+            "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz300044&_ts=1798706905429",
             "symbol": "sz300044",
             "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sz300044,day,,,5,qfq",
             "tencent_snapshot_update_time": "2026-12-31T16:14:18+08:00"
@@ -940,7 +954,7 @@
             "daily_close": 14.64,
             "daily_close_checked": true,
             "daily_close_agrees": true,
-            "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz300791&_ts=1798705007157",
+            "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz300791&_ts=1798706905430",
             "symbol": "sz300791",
             "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sz300791,day,,,5,qfq",
             "tencent_snapshot_update_time": "2026-12-31T16:14:54+08:00"
@@ -956,7 +970,7 @@
             "daily_close": 31.13,
             "daily_close_checked": true,
             "daily_close_agrees": true,
-            "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz301698&_ts=1798705008702",
+            "minute_source_url": "https://web.ifzq.gtimg.cn/appstock/app/minute/query?code=sz301698&_ts=1798706906762",
             "symbol": "sz301698",
             "daily_source_url": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param=sz301698,day,,,5,qfq",
             "tencent_snapshot_update_time": "2026-12-31T16:14:45+08:00"
@@ -982,5 +996,5 @@
   "iopv_verified": false,
   "actual_agent_execution_not_proved_by_relay": true,
   "raw_shard_count": 54,
-  "finalized_at_beijing": "2026-12-31T16:16:50.282175+08:00"
+  "finalized_at_beijing": "2026-12-31T16:48:27.894089+08:00"
 }
